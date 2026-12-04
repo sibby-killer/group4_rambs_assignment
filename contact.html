@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       GROUP M — DIGITAL PORTFOLIO (Web Technology 1 · CAT 2)
+       Page 3 of 4: contact.html (Contact & Shared Interests)
+       Primary owner: Member 5 (Forms & Contact Developer)
+       Frame section co-owned by: Member 7 (Frames Lead)
+       Links co-owned by: Member 6 (Media & Links Specialist)
+       ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Group M, explore our shared technology interests, send feedback through our HTML form, vote in our GET poll and view our embedded weekly schedule frame.">
+  <meta name="author" content="Group M — Web Technology 1">
+  <title>Group M | Contact &amp; Interests</title>
+
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header">
+    <nav class="nav-bar container" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="Group M logo" width="44" height="44" class="brand-logo">
+        <span class="brand-text">
+          <strong>Group M</strong>
+          <small>Web Technology 1 · CAT 2</small>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="site-nav" aria-expanded="false">
+        Menu &#9776;
+      </button>
+
+      <div class="site-nav" id="site-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact &amp; Interests</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== PAGE INTRO ==================== -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Get in Touch &amp; Collaborate</span>
+        <h1>Contact Group M &amp; Explore Our Interests</h1>
+        <p class="lead">
+          Have a question about our CAT 2 project, an idea for a group collaboration, or
+          feedback on our HTML code? Reach out below — or jump straight to our
+          <a href="#schedule-frame-section">embedded weekly schedule frame</a>.
+        </p>
+      </div>
+    </section>
+
+    <div class="container section">
+      <div class="layout-with-aside">
+        <!-- ==================== MAIN COLUMN: FORM + FRAME + LINKS ==================== -->
+        <div>
+          <!-- ==================== CONTACT FORM (method="post") ==================== -->
+          <section id="contact-form-section" aria-labelledby="contact-form-heading">
+            <h2 id="contact-form-heading">Send Us a Message</h2>
+            <p>
+              Fields marked with an asterisk (<strong>*</strong>) are <code>required</code>.
+              The browser validates your input automatically using HTML5 attributes before
+              accepting the form.
+            </p>
+
+            <div class="form-card">
+              <!--
+                HTML5 FORM EXPLAINED:
+                - action: fallback destination (opens an email draft if JS is disabled).
+                - method="post": sends data in the request body, NOT in the URL.
+                - With JS enabled, js/main.js validates and shows a live summary below.
+              -->
+              <form id="contact-form" action="mailto:groupm.webtech@example.com" method="post" enctype="text/plain">
+                <!-- FIELDSET 1: Sender details -->
+                <fieldset>
+                  <legend>1. Your Contact Details</legend>
+                  <div class="form-grid">
+                    <div class="form-group">
+                      <label for="full_name">Full Name *</label>
+                      <input type="text" id="full_name" name="full_name" required minlength="2"
+                             placeholder="e.g. Amina Yusuf" autocomplete="name">
+                    </div>
+
+                    <div class="form-group">
+                      <label for="email">Email Address *</label>
+                      <input type="email" id="email" name="email" required
+                             placeholder="you@example.com" autocomplete="email">
+                      <small class="hint">Must contain a valid email format (with @).</small>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="phone">Phone Number (optional)</label>
+                      <input type="tel" id="phone" name="phone" pattern="\+?[0-9\s\-]{9,15}"
+                             placeholder="+254 700 000 000" autocomplete="tel">
+                      <small class="hint">9–15 digits; spaces, hyphens and a leading + allowed.</small>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="preferred_date">Preferred Meeting Date (optional)</label>
+                      <input type="date" id="preferred_date" name="preferred_date">
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- FIELDSET 2: Recipient & sender type -->
+                <fieldset>
+                  <legend>2. Routing &amp; Sender Type</legend>
+                  <div class="form-group">
+                    <label for="recipient">Who should receive this message? *</label>
+                    <!-- SELECT + OPTGROUP: drop-down list grouped into categories -->
+                    <select id="recipient" name="recipient" required>
+                      <optgroup label="General">
+                        <option value="group" selected>Whole Group — Group M</option>
+                      </optgroup>
+                      <optgroup label="Individual Group Members">
+                        <option value="member1@groupm.example.com">Member 1 — Group Leader</option>
+                        <option value="member2@groupm.example.com">Member 2 — Homepage Developer</option>
+                        <option value="member3@groupm.example.com">Member 3 — About Page Developer</option>
+                        <option value="member4@groupm.example.com">Member 4 — Tables &amp; Data Lead</option>
+                        <option value="member5@groupm.example.com">Member 5 — Forms &amp; Contact Developer</option>
+                        <option value="member6@groupm.example.com">Member 6 — Media &amp; Links Specialist</option>
+                        <option value="member7@groupm.example.com">Member 7 — Frames Lead</option>
+                        <option value="member8@groupm.example.com">Member 8 — CSS &amp; QA Lead</option>
+                      </optgroup>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <p class="group-label">
+                      I am contacting you as a:
+                    </p>
+                    <!-- RADIO BUTTONS: share name="sender_type" so ONLY ONE can be selected -->
+                    <div class="choice-group">
+                      <label class="choice-item">
+                        <input type="radio" id="type-student" name="sender_type" value="Student" checked> Student
+                      </label>
+                      <label class="choice-item">
+                        <input type="radio" id="type-lecturer" name="sender_type" value="Lecturer"> Lecturer
+                      </label>
+                      <label class="choice-item">
+                        <input type="radio" id="type-collaborator" name="sender_type" value="Collaborator"> Collaborator
+                      </label>
+                      <label class="choice-item">
+                        <input type="radio" id="type-recruiter" name="sender_type" value="Recruiter"> Recruiter
+                      </label>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- FIELDSET 3: Interests & message -->
+                <fieldset>
+                  <legend>3. Interests &amp; Message</legend>
+                  <div class="form-group">
+                    <p class="group-label">
+                      Topics you are interested in (select any):
+                    </p>
+                    <!-- CHECKBOXES: share name="interests" so MULTIPLE can be selected -->
+                    <div class="choice-group">
+                      <label class="choice-item">
+                        <input type="checkbox" id="int-html" name="interests" value="HTML & CSS"> HTML &amp; CSS
+                      </label>
+                      <label class="choice-item">
+                        <input type="checkbox" id="int-js" name="interests" value="JavaScript"> JavaScript
+                      </label>
+                      <label class="choice-item">
+                        <input type="checkbox" id="int-uiux" name="interests" value="UI/UX Design"> UI/UX Design
+                      </label>
+                      <label class="choice-item">
+                        <input type="checkbox" id="int-cyber" name="interests" value="Cybersecurity"> Cybersecurity
+                      </label>
+                      <label class="choice-item">
+                        <input type="checkbox" id="int-data" name="interests" value="Data Science"> Data Science
+                      </label>
+                      <label class="choice-item">
+                        <input type="checkbox" id="int-net" name="interests" value="Networking"> Networking
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" rows="5" required minlength="10"
+                              placeholder="Write your question, feedback or collaboration idea (at least 10 characters)..."></textarea>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="consent-row">
+                      <input type="checkbox" id="consent" name="consent" value="yes" required>
+                      <span>I agree that Group M may use these details to reply to my message. *</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Send Message</button>
+                  <button type="reset" class="btn btn-outline">Clear Form</button>
+                </div>
+              </form>
+
+              <!-- Confirmation panel filled by js/main.js after HTML5 validation passes -->
+              <div id="form-result" class="form-result" role="status" tabindex="-1" hidden>
+                <h3>Message Validated &amp; Ready!</h3>
+                <p>Here is what the form captured from your inputs:</p>
+                <dl class="info-list">
+                  <dt>From:</dt>
+                  <dd id="result-name"></dd>
+                  <dt>Contact:</dt>
+                  <dd id="result-email"></dd>
+                  <dt>To:</dt>
+                  <dd id="result-recipient"></dd>
+                  <dt>Details:</dt>
+                  <dd id="result-type"></dd>
+                  <dt>Interests:</dt>
+                  <dd id="result-interests"></dd>
+                </dl>
+                <p class="mt-1"><strong>Your message:</strong></p>
+                <p id="result-message"></p>
+                <a id="mailto-link" href="mailto:groupm.webtech@example.com" class="btn btn-sm btn-primary">
+                  Open in Email App to Send
+                </a>
+                <small class="hint">
+                  Note: A static HTML site has no backend database, so JavaScript displays this
+                  confirmation and prepares a real email draft via <code>mailto:</code>.
+                </small>
+              </div>
+            </div>
+          </section>
+
+          <!-- ==================== EMBEDDED FRAME (<iframe>) ==================== -->
+          <section class="section" id="schedule-frame-section" aria-labelledby="frame-heading">
+            <h2 id="frame-heading">Embedded Group Schedule (<code>&lt;iframe&gt;</code>)</h2>
+            <p>
+              An <strong>inline frame</strong> (<code>&lt;iframe&gt;</code>) displays one complete
+              HTML document inside another. Below, <code>contact.html</code> loads our fourth page,
+              <code>schedule.html</code>. Because it is a local file, it works even without internet.
+            </p>
+
+            <div class="frame-wrapper">
+              <iframe src="schedule.html"
+                      title="Group M weekly study schedule and CAT 2 pre-submission checklist"
+                      width="900"
+                      height="440"
+                      loading="lazy"
+                      class="schedule-frame"></iframe>
+              <small class="hint">
+                Framed source: <code>schedule.html</code> &middot;
+                <a href="schedule.html" target="_blank" rel="noopener">Open frame page in a new tab &#8599;</a>
+              </small>
+            </div>
+          </section>
+
+          <!-- ==================== EXTERNAL LINKS ==================== -->
+          <section class="section" id="external-resources" aria-labelledby="resources-heading">
+            <h2 id="resources-heading">External HTML Learning Resources</h2>
+            <p>
+              These are <strong>absolute (external) URLs</strong>. They open in a new tab using
+              <code>target=&quot;_blank&quot;</code> together with
+              <code>rel=&quot;noopener noreferrer&quot;</code> for security.
+            </p>
+            <ul class="check-list">
+              <li>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+                  MDN Web Docs — HTML Reference
+                </a>: official, detailed documentation for every HTML element.
+              </li>
+              <li>
+                <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">
+                  W3Schools — HTML Tutorial
+                </a>: beginner-friendly examples and interactive &quot;Try it Yourself&quot; editor.
+              </li>
+              <li>
+                <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">
+                  W3C Markup Validation Service
+                </a>: checks whether your HTML code follows official web standards.
+              </li>
+              <li>
+                <a href="https://www.freecodecamp.org/learn/2022/responsive-web-design/" target="_blank" rel="noopener noreferrer">
+                  freeCodeCamp — Responsive Web Design
+                </a>: free hands-on HTML and CSS practice projects.
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- ==================== ASIDE: CONTACT INFO, INTERESTS & GET POLL ==================== -->
+        <aside aria-label="Group contact information and shared interests">
+          <div class="sidebar-box">
+            <h2>Group Contact Details</h2>
+            <!-- EDIT: Replace campus, email and phone with Group M's real details -->
+            <dl class="info-list">
+              <dt>Email:</dt>
+              <dd><a href="mailto:groupm.webtech@example.com">groupm.webtech@example.com</a></dd>
+              <dt>Phone:</dt>
+              <dd><a href="tel:+254700000000">+254&nbsp;700&nbsp;000&nbsp;000</a></dd>
+              <dt>Campus:</dt>
+              <dd>[University / Campus Name]</dd>
+              <dt>Location:</dt>
+              <dd>Nairobi, Kenya</dd>
+              <dt>Hours:</dt>
+              <dd>Mon – Fri, 15:00 – 17:30</dd>
+            </dl>
+
+            <!-- <details> + <summary>: native HTML collapsible widget (no JS needed) -->
+            <details>
+              <summary>View all 8 member emails</summary>
+              <ul>
+                <li><a href="mailto:member1@groupm.example.com">1. [Member 1 Full Name]</a></li>
+                <li><a href="mailto:member2@groupm.example.com">2. [Member 2 Full Name]</a></li>
+                <li><a href="mailto:member3@groupm.example.com">3. [Member 3 Full Name]</a></li>
+                <li><a href="mailto:member4@groupm.example.com">4. [Member 4 Full Name]</a></li>
+                <li><a href="mailto:member5@groupm.example.com">5. [Member 5 Full Name]</a></li>
+                <li><a href="mailto:member6@groupm.example.com">6. [Member 6 Full Name]</a></li>
+                <li><a href="mailto:member7@groupm.example.com">7. [Member 7 Full Name]</a></li>
+                <li><a href="mailto:member8@groupm.example.com">8. [Member 8 Full Name]</a></li>
+              </ul>
+            </details>
+          </div>
+
+          <div class="sidebar-box">
+            <h2>Our Shared Interests</h2>
+            <p>Outside CAT 2, Group M members enjoy exploring:</p>
+            <ul>
+              <li>Front-end web development &amp; UI design</li>
+              <li>Campus hackathons and coding meetups</li>
+              <li>Git, GitHub and open-source collaboration</li>
+              <li>Artificial intelligence &amp; data analytics</li>
+              <li>Mobile app prototyping and tech entrepreneurship</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-box" id="poll-section">
+            <h2>Quick Topic Poll (<code>method=&quot;get&quot;</code>)</h2>
+            <p>
+              Which topic should Group M practise next? This second form uses
+              <code>method=&quot;get&quot;</code> — watch the browser address bar when you submit!
+            </p>
+
+            <div id="poll-result" class="callout" role="status" hidden>
+              <p id="poll-message" class="mb-0"></p>
+            </div>
+
+            <form action="contact.html" method="get">
+              <div class="form-group">
+                <label for="voter_name">Your first name (optional)</label>
+                <input type="text" id="voter_name" name="voter_name" placeholder="e.g. Brian">
+              </div>
+              <div class="form-group">
+                <label for="next_topic">Next topic to learn *</label>
+                <select id="next_topic" name="next_topic" required>
+                  <option value="">— Choose a topic —</option>
+                  <option value="CSS Grid and Flexbox">CSS Grid &amp; Flexbox</option>
+                  <option value="JavaScript Basics">JavaScript Basics</option>
+                  <option value="Responsive Web Design">Responsive Web Design</option>
+                  <option value="Web Accessibility">Web Accessibility</option>
+                  <option value="Git and GitHub Pages">Git &amp; GitHub Pages</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-sm btn-primary">Submit Vote</button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h5>Group M Portfolio</h5>
+          <p>
+            A collaborative digital portfolio created by 8 students for Web Technology 1 (CAT 2),
+            demonstrating fundamental HTML tags and semantic page structure.
+          </p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Homepage</a></li>
+            <li><a href="about.html">About Group M</a></li>
+            <li><a href="contact.html">Contact &amp; Interests</a></li>
+            <li><a href="schedule.html" target="_blank" rel="noopener">Weekly Schedule (Frame Page)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h6>Document Information</h6>
+          <p>
+            Course: Web Technology 1<br>
+            Assessment: CAT 2<br>
+            Group: M (8 Members)
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Group M. Built for learning with semantic HTML5.</p>
+        <p><a href="#top">Back to top &#8593;</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

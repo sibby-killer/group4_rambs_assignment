@@ -1,10 +1,10 @@
 # Group M — Teammate Guide & HTML Tag Walkthrough
 
 **Unit:** Web Technology 1 · CAT 2 (*My Digital Portfolio*)  
-**Website:** Pure HTML group portfolio (4 HTML pages + `images/` folder)  
+**Website folder to submit:** `Group_M_Portfolio/` (4 HTML pages + `images/` folder — pure HTML only)  
 **Purpose of this file:** Show every member what to edit (names, registration numbers, photos) and explain **every HTML tag used in our website and where it appears**, so anyone on the team can explain the code confidently.
 
-> This guide is **only for your team**. Nothing in this file appears on the website — the website itself is clean and ready to submit once you replace names and photos.
+> This guide stays **outside** `Group_M_Portfolio/` and is **only for your team**. Submit **only** the `Group_M_Portfolio/` folder once you replace names and photos.
 
 ---
 
@@ -12,7 +12,7 @@
 
 1. [How to Open the Website](#1-how-to-open-the-website)
 2. [Editing Names, Registration Numbers & Group Details](#2-editing-names-registration-numbers--group-details)
-3. [Adding Real Photos (`images/` Folder)](#3-adding-real-photos-images-folder)
+3. [Adding Real Photos (`Group_M_Portfolio/images/` Folder)](#3-adding-real-photos-group_m_portfolioimages-folder)
 4. [What Each Page Contains & How Pages Link Together](#4-what-each-page-contains--how-pages-link-together)
 5. [Every HTML Tag Used in Our Website (Grouped into 8 Lessons)](#5-every-html-tag-used-in-our-website-grouped-into-8-lessons)
 6. [Dividing the Explanation Among All 8 Members](#6-dividing-the-explanation-among-all-8-members)
@@ -23,16 +23,32 @@
 
 ## 1. How to Open the Website
 
-- **To view:** Double-click **`index.html`**. It opens in Chrome, Edge, Firefox or Safari. No internet or installation is needed.
-- **To edit:** Open the `.html` files in **VS Code**, **Notepad++**, **Sublime Text**, or even Windows **Notepad**. Edit text between tags, save (`Ctrl + S`), then refresh the browser (`F5` or `Ctrl + F5`).
-- **Important:** Keep all 4 `.html` files in the same main folder, and keep all photos inside `images/`. Do not rename the HTML files because the menu links point to those exact names.
+Everything in the repository is organised like this:
+
+```text
+group4_rambs_assignment/
+├── Group_M_Portfolio/          # ✅ SUBMIT ONLY THIS FOLDER (complete pure-HTML website)
+│   ├── index.html              # Homepage
+│   ├── about.html              # About Group M & 8 member profiles
+│   ├── contact.html            # Contacts, interests, iframe timetable & forms
+│   ├── timetable.html          # Study timetable page embedded in contact.html
+│   └── images/                 # group.jpg + member1.jpg … member8.jpg
+├── README.md                   # Short repo overview (do NOT submit)
+├── GROUP_GUIDE.md              # This teammate guide (do NOT submit)
+├── Group_M_Member_Guide.docx   # Word copy of this guide for WhatsApp (do NOT submit)
+└── Web Design Assignment.docx  # Original CAT 2 brief (do NOT submit)
+```
+
+- **To view:** Open `Group_M_Portfolio/` and double-click **`index.html`**. It opens in Chrome, Edge, Firefox or Safari. No internet or installation is needed.
+- **To edit:** Open the `.html` files inside `Group_M_Portfolio/` in **VS Code**, **Notepad++**, **Sublime Text**, or Windows **Notepad**. Edit text between tags, save (`Ctrl + S`), then refresh the browser (`F5` or `Ctrl + F5`).
+- **Important:** Keep all 4 `.html` files together inside `Group_M_Portfolio/`, and keep all photos inside `Group_M_Portfolio/images/`. Do not rename the HTML files because the menu links point to those exact names.
 
 ---
 
 ## 2. Editing Names, Registration Numbers & Group Details
 
 The fastest way is **Find and Replace** in VS Code:
-1. Open the whole folder in VS Code.
+1. Open the **`Group_M_Portfolio/`** folder in VS Code.
 2. Press **`Ctrl + Shift + H`** (Replace in Files).
 3. Type the placeholder in **Find**, type the real detail in **Replace**, and click **Replace All**.
 
@@ -75,13 +91,13 @@ Each member's profile is marked with comments in `about.html`:
 
 ---
 
-## 3. Adding Real Photos (`images/` Folder)
+## 3. Adding Real Photos (`Group_M_Portfolio/images/` Folder)
 
-The HTML already points to `.jpg` files inside `images/`. **You do NOT need to edit any `<img>` code** — just overwrite the placeholder files with real photos using the **exact same file names**.
+The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **You do NOT need to edit any `<img>` code** — just overwrite the placeholder files with real photos using the **exact same file names**.
 
 ### 3.1 Exact File Names to Use
 
-| Photo | Save inside `images/` as | Where it shows on the site |
+| Photo | Save inside `Group_M_Portfolio/images/` as | Where it shows on the site |
 | :--- | :--- | :--- |
 | Group photo (all 8 of you) | **`group.jpg`** | Homepage (`index.html`) |
 | Member 1 headshot | **`member1.jpg`** | Homepage table + About profile 1 |
@@ -98,7 +114,7 @@ The HTML already points to `.jpg` files inside `images/`. **You do NOT need to e
 1. **Use lowercase `.jpg`:** `member1.jpg` works; `Member1.JPG` or `member1.png` will **not** match `src="images/member1.jpg"`.
    - If your phone saves `.png`, `.jpeg` or `.heic`: open the photo in **Paint** (Windows) or **Preview/Photos**, choose **Save As / Export → JPEG (`.jpg`)**, and type the exact name above. On WhatsApp/Web, any free *"PNG/HEIC to JPG converter"* also works.
    - In Windows File Explorer, turn on **View → File name extensions** so you don't accidentally name a file `member1.jpg.png`.
-2. **Confirm overwrite:** When copying into `images/`, choose **Replace the file in the destination**.
+2. **Confirm overwrite:** When copying into `Group_M_Portfolio/images/`, choose **Replace the file in the destination**.
 3. **Orientation & size:** Portrait or square headshots look best for members; landscape looks best for `group.jpg`. Only `width` is set in the HTML, so the browser keeps your photo's natural proportions (no stretching). Resize very large phone photos to around 800–1200 px wide so pages load fast.
 4. **Refresh:** Press `Ctrl + F5` in the browser after replacing a photo to bypass the cached placeholder.
 
@@ -123,7 +139,7 @@ timetable.html (Weekly Study Timetable — shown INSIDE contact.html)
 
 | Page | Sections on the page | Main HTML requirements demonstrated |
 | :--- | :--- | :--- |
-| **`index.html`** | Header & nav; Welcome + group `<figure>` photo; Group at a Glance (`<dl>`); Membership Directory table (8 rows + photos); Group Activities (`<ul>`); Footer | Document structure, `h1`–`h3`, `h5`–`h6`, image, description list, unordered list, full table (`thead`/`tbody`/`tfoot`/`colspan`), internal & cross-page anchor links, download link |
+| **`index.html`** | Header & nav; Welcome + group `<figure>` photo; Group at a Glance (`<dl>`); Membership Directory table (8 rows + photos); Group Activities (`<ul>`); Footer | Document structure, `h1`–`h3`, `h5`–`h6`, image, description list, unordered list, full table (`thead`/`tbody`/`tfoot`/`colspan`), internal & cross-page anchor links |
 | **`about.html`** | Who We Are; Mission (`<blockquote>`); Goals (`<ol>`); Core Values (nested `<ul>`); 8 member `<article>` profiles with photos, bios, skills & emails; Footer | Blockquote, ordered list, nested list, `<article>` + `id` anchors, `h3`/`h4`, `<br>`, `<hr>`, `mailto:` links |
 | **`contact.html`** | `<address>` contact block; member email `<ol>`; Shared Interests `<ul>`; External learning links; `<iframe>` timetable; Main contact `<form>`; Quick Feedback `<form>` | `address`, external links (`target="_blank"`), `<iframe>`, forms (`post` and `get`), `fieldset`, `legend`, `label`, all input types, `select`/`optgroup`, `textarea`, `button`, `<aside>` |
 | **`timetable.html`** | Study Timetable table + links | Standalone HTML page embedded via `<iframe>`, second `<table>` example |
@@ -274,7 +290,7 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 
 `<img>` is a **void element** (no `</img>`). Paths like `images/member1.jpg` are **relative paths** — they start from the folder containing `index.html` and look inside `images/`.
 
-#### B. Links (`<a href="…"> … </a>`) — All 8 Types We Use
+#### B. Links (`<a href="…"> … </a>`) — All 7 Types We Use
 
 | Link type | Real example from our code |
 | :--- | :--- |
@@ -283,9 +299,8 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 | 3. Cross-page anchor link | `<a href="about.html#member1">View Profile</a>` on `index.html` → opens About **and** scrolls to `id="member1"` |
 | 4. Email link | `<a href="mailto:member1@example.com">member1@example.com</a>` → opens email app |
 | 5. Telephone link | `<a href="tel:+254700000000">+254 700 000 000</a>` → starts a call on phones (no spaces in `tel:`) |
-| 6. Download link | `<a href="Web%20Design%20Assignment.docx" download>Download Assignment Brief</a>` → downloads the brief (`%20` represents spaces in the file name) |
-| 7. External link (new tab) | `<a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a>` → `target="_blank"` opens a new tab; `rel="noopener noreferrer"` protects our original tab |
-| 8. Frame page link | `<a href="timetable.html" target="_blank" rel="noopener">Open timetable in a new tab</a>` |
+| 6. External link (new tab) | `<a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a>` → `target="_blank"` opens a new tab; `rel="noopener noreferrer"` protects our original tab |
+| 7. Frame page link (new tab) | `<a href="timetable.html" target="_blank" rel="noopener">Open timetable in a new tab</a>` |
 
 ### Lesson 7 — Forms: Structure, Labels & Methods
 
@@ -347,7 +362,7 @@ Each member learns **one lesson above** and shows where it appears on screen (~1
 | **Member 3** | **Lesson 3** (Headings `h1`–`h6`, `p`, `strong`, `blockquote`, `small`, `br`, `hr`, entities) | Show single `h1` per page, Mission `<blockquote>`, member detail line breaks, footer `h5`/`h6` |
 | **Member 4** | **Lesson 4** (Lists: `ul`, `ol`, nested `ul`, `dl`/`dt`/`dd`) | *Group at a Glance* (`dl`) on Home; *Goals* (`ol`) & nested *Core Values* on About |
 | **Member 5** | **Lesson 5** (Tables: `table`, `border`, `cellpadding`, `caption`, `thead`/`tbody`/`tfoot`, `th scope`, `td`, `colspan`) | Membership Directory on Home + Study Timetable; point out *Total Members* `colspan="5"` |
-| **Member 6** | **Lesson 6** (Images `img`/`figure`/`figcaption` & all 8 link types) | Group photo & thumbnails; click a *View Profile* anchor, a `mailto:` link, and an external W3Schools link |
+| **Member 6** | **Lesson 6** (Images `img`/`figure`/`figcaption` & all 7 link types) | Group photo & thumbnails; click a *View Profile* anchor, a `mailto:` link, and an external W3Schools link |
 | **Member 7** | **Lesson 7** (Forms: `form`, `action`, `method` GET vs POST, `enctype`, `fieldset`/`legend`, `label for`/`id`, `name`) | Contact form boxes; submit **Quick Feedback** to show `?heard_from=…` appear in the URL |
 | **Member 8** | **Lesson 8** (Input types, radio vs checkbox, `select`/`optgroup`, `textarea`, validation, `<iframe>`) + close | Click *Send Message* on empty form to show `required` validation; fill valid sample & send; scroll inside the timetable `<iframe>` |
 
@@ -408,8 +423,8 @@ HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields i
 - [ ] Search for `REG/2026/` → **0 results** (all 8 real registration numbers entered).
 - [ ] `[University Name]`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
 - [ ] `groupm@example.com`, `member1@example.com` … `member8@example.com`, and phone number updated in `contact.html` (and `about.html`).
-- [ ] Real `group.jpg` and `member1.jpg` … `member8.jpg` dropped into `images/` (lowercase `.jpg`, placeholders overwritten).
-- [ ] Open `index.html` and click every menu link, all 8 *View Profile* links, and *Back to top*.
+- [ ] Real `group.jpg` and `member1.jpg` … `member8.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).
+- [ ] Open `Group_M_Portfolio/index.html` and click every menu link, all 8 *View Profile* links, and *Back to top*.
 - [ ] Scroll `contact.html` to confirm the timetable appears inside the `<iframe>`.
 - [ ] Test the contact form: empty submit shows validation; valid submit opens email app.
-- [ ] Submit the folder with all 4 `.html` files **and** the `images/` folder together (zip the folder if uploading).
+- [ ] Submit **only the `Group_M_Portfolio/` folder** (it holds the 4 `.html` files + `images/`). Right-click `Group_M_Portfolio` → **Send to → Compressed (zipped) folder** if uploading. Keep this guide and `README.md` outside.

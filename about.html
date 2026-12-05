@@ -1,672 +1,318 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- ============================================================
-       GROUP M — DIGITAL PORTFOLIO (Web Technology 1 · CAT 2)
-       Page 2 of 4: about.html (About the Group & All 8 Members)
-       Primary owner: Member 3 (About Page Developer)
-       Tables on this page co-owned by: Member 4 (Tables & Data Lead)
-       ============================================================ -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn about Group M: our mission, vision, core values, CAT 2 work plan, HTML page structure and the individual profiles of all 8 group members.">
-  <meta name="author" content="Group M — Web Technology 1">
-  <title>Group M | About Us &amp; Member Profiles</title>
-
-  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/main.js" defer></script>
+  <meta name="description" content="About Group M — our mission, goals, values and the profiles of all eight members.">
+  <title>Group M | About Us &amp; Members</title>
 </head>
-
 <body id="top">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- ==================== HEADER & NAVIGATION ==================== -->
-  <header class="site-header">
-    <nav class="nav-bar container" aria-label="Main navigation">
-      <a href="index.html" class="brand">
-        <img src="images/logo.svg" alt="Group M logo" width="44" height="44" class="brand-logo">
-        <span class="brand-text">
-          <strong>Group M</strong>
-          <small>Web Technology 1 · CAT 2</small>
-        </span>
-      </a>
-
-      <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="site-nav" aria-expanded="false">
-        Menu &#9776;
-      </button>
-
-      <div class="site-nav" id="site-nav">
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active" aria-current="page">About Us</a></li>
-          <li><a href="contact.html">Contact &amp; Interests</a></li>
-        </ul>
-      </div>
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header>
+    <h1>About Group M</h1>
+    <p><strong>Web Technology 1</strong> &middot; [University Name]</p>
+    <nav>
+      <a href="index.html">Home</a> &nbsp;|&nbsp;
+      <a href="about.html"><strong>About Us &amp; Members</strong></a> &nbsp;|&nbsp;
+      <a href="contact.html">Contact &amp; Interests</a>
     </nav>
+    <hr>
   </header>
 
-  <main id="main-content">
-    <!-- ==================== PAGE INTRO & MEMBER JUMP MENU ==================== -->
-    <section class="hero">
-      <div class="container">
-        <span class="eyebrow">Who We Are</span>
-        <h1>About Group M</h1>
-        <p class="lead">
-          Group M brings together <strong>8 students</strong> with different strengths —
-          from content writing and data organisation to interface styling and testing.
-          Together we planned, coded and documented this portfolio as one team.
-        </p>
+  <main>
+    <!-- ================= GROUP INTRODUCTION ================= -->
+    <section id="who-we-are">
+      <h2>Who We Are</h2>
+      <p>
+        Group M is a study and project group made up of <strong>eight students</strong> at
+        [University Name]. We believe that we learn faster when we share knowledge openly,
+        divide responsibilities fairly, and encourage every member to contribute their strengths.
+      </p>
 
-        <!-- SAME-PAGE ANCHOR NAVIGATION: jumps to each member's <article id="member-X"> below -->
-        <nav class="card" aria-label="Jump to a member profile">
-          <h2>Jump Directly to a Member Profile</h2>
-          <ul class="tag-list">
-            <li><a href="#member-1">1. Group Leader</a></li>
-            <li><a href="#member-2">2. Homepage Dev</a></li>
-            <li><a href="#member-3">3. About Page Dev</a></li>
-            <li><a href="#member-4">4. Tables Lead</a></li>
-            <li><a href="#member-5">5. Forms Dev</a></li>
-            <li><a href="#member-6">6. Media &amp; Links</a></li>
-            <li><a href="#member-7">7. Frames Lead</a></li>
-            <li><a href="#member-8">8. CSS &amp; QA Lead</a></li>
+      <h3>Our Mission</h3>
+      <blockquote>
+        &quot;To grow together as confident, ethical and skilled technology students by
+        supporting one another in classwork, practical projects and personal development.&quot;
+      </blockquote>
+
+      <!-- ORDERED LIST: our group goals in priority order -->
+      <h3>Our Goals</h3>
+      <ol>
+        <li>Build a strong foundation in web technologies and practical computing skills.</li>
+        <li>Support every member to achieve excellent academic results.</li>
+        <li>Complete collaborative projects that solve real campus and community problems.</li>
+        <li>Prepare members for internships, tech communities and future careers.</li>
+      </ol>
+
+      <!-- NESTED UNORDERED LIST: values with examples -->
+      <h3>Our Core Values</h3>
+      <ul>
+        <li>
+          <strong>Teamwork</strong>
+          <ul>
+            <li>Every member's idea is heard and respected.</li>
+            <li>We share tasks according to each person's strengths.</li>
           </ul>
-        </nav>
-      </div>
+        </li>
+        <li>
+          <strong>Integrity</strong>
+          <ul>
+            <li>We submit honest, original work and reference our sources.</li>
+            <li>We keep our commitments and meet agreed deadlines.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Continuous Learning</strong>
+          <ul>
+            <li>We practise new tools beyond the classroom.</li>
+            <li>We treat mistakes as opportunities to improve.</li>
+          </ul>
+        </li>
+      </ul>
     </section>
 
-    <!-- ==================== MISSION, VISION & NESTED LISTS ==================== -->
-    <section class="section" id="mission-vision" aria-labelledby="mission-heading">
-      <div class="container">
-        <div class="grid grid-2">
-          <div>
-            <h2 id="mission-heading">Our Mission &amp; Vision</h2>
-            <h3>Mission</h3>
-            <blockquote>
-              &quot;To learn by building: applying fundamental HTML concepts to create an
-              accessible, well-structured and easy-to-navigate digital group portfolio.&quot;
-            </blockquote>
-            <h3>Vision</h3>
-            <p>
-              To grow from understanding basic HTML tags into confident web developers who
-              can plan, collaborate on GitHub, and deliver complete real-world web projects.
-            </p>
-          </div>
+    <hr>
 
-          <div>
-            <h2>Our Core Values &amp; Learning Focus</h2>
-            <!-- NESTED UNORDERED LIST: a <ul> placed inside an <li> -->
-            <ul>
-              <li>
-                <strong>Teamwork &amp; Accountability</strong>
-                <ul>
-                  <li>Every member owns a specific file or feature.</li>
-                  <li>We review each other's code before submission.</li>
-                </ul>
-              </li>
-              <li>
-                <strong>Clean, Valid HTML</strong>
-                <ul>
-                  <li>One <code>&lt;h1&gt;</code> per page and logical heading order (<code>h1</code>–<code>h6</code>).</li>
-                  <li>Semantic elements such as <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code> and <code>&lt;footer&gt;</code>.</li>
-                </ul>
-              </li>
-              <li>
-                <strong>Accessibility for Everyone</strong>
-                <ul>
-                  <li>Descriptive <code>alt</code> text on every image.</li>
-                  <li>Labels linked to every form input with <code>for</code> and <code>id</code>.</li>
-                </ul>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== HTML STRUCTURE DIAGRAM (Images + Headings) ==================== -->
-    <section class="section section-alt" id="document-structure" aria-labelledby="structure-heading">
-      <div class="container">
-        <div class="layout-with-aside">
-          <figure>
-            <img src="images/html-structure.svg" width="760" height="420" class="diagram-img"
-                 alt="Diagram showing DOCTYPE, html, head with meta and title, and body split into header, nav, main, section, article, aside and footer">
-            <figcaption>Figure 2: The HTML5 document structure used on every page of this portfolio.</figcaption>
-          </figure>
-
-          <aside class="sidebar-box" aria-labelledby="structure-notes-heading">
-            <h2 id="structure-notes-heading">How Our Pages Are Structured</h2>
-            <h4>1. Invisible Metadata (<code>&lt;head&gt;</code>)</h4>
-            <p>Character encoding (<code>UTF-8</code>), mobile viewport settings, page description, tab title, CSS link and deferred script.</p>
-            <h4>2. Visible Content (<code>&lt;body&gt;</code>)</h4>
-            <p>Everything a visitor sees is grouped into meaningful landmarks so browsers and screen readers understand the layout.</p>
-            <h4>Why Semantic Tags?</h4>
-            <p>Instead of using generic <code>&lt;div&gt;</code> boxes everywhere, tags like <code>&lt;nav&gt;</code> and <code>&lt;article&gt;</code> describe the <em>meaning</em> of the content.</p>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== PROJECT WORK PLAN TABLE ==================== -->
-    <section class="section" id="work-plan" aria-labelledby="workplan-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="workplan-heading">Our CAT 2 Work Plan</h2>
-          <p>
-            Member 4 (Tables &amp; Data Lead) structured our project schedule below.
-            Notice how the footer row uses <code>colspan=&quot;4&quot;</code> to stretch one
-            cell across four columns.
-          </p>
-        </div>
-
-        <div class="table-wrapper">
-          <table>
-            <caption>Table 2: Group M Project Phases, Owners and Status</caption>
-            <thead>
-              <tr>
-                <th scope="col">Phase</th>
-                <th scope="col">Task / Deliverable</th>
-                <th scope="col">Lead Member(s)</th>
-                <th scope="col">Timeline</th>
-                <th scope="col">Status</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">1. Planning</th>
-                <td>Analyse the CAT 2 brief, create GitHub repo and assign 8 roles</td>
-                <td>Member 1 (All members)</td>
-                <td>Week 1</td>
-                <td><span class="status status-done">Completed</span></td>
-              </tr>
-              <tr>
-                <th scope="row">2. Core Pages</th>
-                <td>Build <code>index.html</code>, <code>about.html</code> and shared header/footer</td>
-                <td>Members 2 &amp; 3</td>
-                <td>Week 1–2</td>
-                <td><span class="status status-done">Completed</span></td>
-              </tr>
-              <tr>
-                <th scope="row">3. Tables &amp; Media</th>
-                <td>Add directory/timeline tables, local images and all hyperlinks</td>
-                <td>Members 4 &amp; 6</td>
-                <td>Week 2</td>
-                <td><span class="status status-done">Completed</span></td>
-              </tr>
-              <tr>
-                <th scope="row">4. Forms &amp; Frame</th>
-                <td>Build contact form, GET poll, <code>schedule.html</code> and <code>&lt;iframe&gt;</code></td>
-                <td>Members 5 &amp; 7</td>
-                <td>Week 2–3</td>
-                <td><span class="status status-done">Completed</span></td>
-              </tr>
-              <tr>
-                <th scope="row">5. Styling &amp; QA</th>
-                <td>Apply CSS, test mobile layout, personalise names/photos &amp; rehearse demo</td>
-                <td>Members 8 &amp; 1 (All)</td>
-                <td>Week 3</td>
-                <!-- EDIT: Change to "Completed" once real names & photos are added -->
-                <td><span class="status status-review">Personalising</span></td>
-              </tr>
-            </tbody>
-            <tfoot>
-              <tr>
-                <td colspan="4">Current Milestone</td>
-                <td>Replace placeholder names/photos, then submit &amp; present</td>
-              </tr>
-            </tfoot>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <div class="container">
+    <!-- ================= INDIVIDUAL MEMBER PROFILES ================= -->
+    <section id="member-profiles">
+      <h2>Meet Our Members</h2>
+      <p>
+        Jump to a member:
+        <a href="#member1">1</a> &middot;
+        <a href="#member2">2</a> &middot;
+        <a href="#member3">3</a> &middot;
+        <a href="#member4">4</a> &middot;
+        <a href="#member5">5</a> &middot;
+        <a href="#member6">6</a> &middot;
+        <a href="#member7">7</a> &middot;
+        <a href="#member8">8</a>
+      </p>
       <hr>
-    </div>
 
-    <!-- ==================== INDIVIDUAL MEMBER PROFILES (8 ARTICLES) ==================== -->
-    <section class="section" id="member-profiles" aria-labelledby="profiles-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="profiles-heading">Individual Member Profiles</h2>
-          <p>
-            Each profile below is a self-contained <code>&lt;article&gt;</code> with a unique
-            <code>id</code> (<code>member-1</code> to <code>member-8</code>), an image, headings
-            (<code>h3</code> and <code>h4</code>), a biography, a skills list and an email link.
-          </p>
-          <div class="callout callout-warning">
-            <strong>For Group M members:</strong> Search for <code>MEMBER 1 START</code> through
-            <code>MEMBER 8 START</code> in your editor. Replace the bracketed name, registration
-            number, biography and skills with your real details, and swap the image in
-            <code>images/</code>. Full steps are in <code>GROUP_GUIDE.md</code>.
-          </div>
-        </div>
+      <!-- ===== MEMBER 1 START: edit name, reg number, course, bio and skills ===== -->
+      <article id="member1">
+        <h3>1. [Member 1 Full Name]</h3>
+        <img src="images/member1.jpg" alt="Photo of [Member 1 Full Name]" width="180">
+        <p>
+          <strong>Registration Number:</strong> REG/2026/001<br>
+          <strong>Group Role:</strong> Group Leader<br>
+          <strong>Programme:</strong> [Degree Programme]<br>
+          <strong>Email:</strong> <a href="mailto:member1@example.com">member1@example.com</a>
+        </p>
+        <h4>About Me</h4>
+        <p>
+          I enjoy coordinating team activities, keeping everyone organised and making sure
+          group tasks are completed on time. Outside class, I am interested in leadership,
+          technology communities and mentoring fellow students.
+        </p>
+        <h4>Skills &amp; Interests</h4>
+        <ul>
+          <li>Leadership and team coordination</li>
+          <li>HTML and basic web design</li>
+          <li>Public speaking and event planning</li>
+        </ul>
+        <p><a href="#member-profiles">Back to member list</a></p>
+      </article>
+      <!-- ===== MEMBER 1 END ===== -->
+      <hr>
 
-        <!-- ==================== MEMBER 1 START ==================== -->
-        <article class="profile-card" id="member-1" aria-labelledby="member-1-name">
-          <div>
-            <img src="images/member-1.svg" width="160" height="160" alt="Portrait of [Member 1 Full Name]">
-          </div>
-          <div>
-            <span class="badge">Member 1 · Group Leader &amp; Project Coordinator</span>
-            <h3 id="member-1-name">[Member 1 Full Name]</h3>
-            <p class="reg-number">Registration No: REG/2026/001</p>
+      <!-- ===== MEMBER 2 START: edit name, reg number, course, bio and skills ===== -->
+      <article id="member2">
+        <h3>2. [Member 2 Full Name]</h3>
+        <img src="images/member2.jpg" alt="Photo of [Member 2 Full Name]" width="180">
+        <p>
+          <strong>Registration Number:</strong> REG/2026/002<br>
+          <strong>Group Role:</strong> Assistant Group Leader<br>
+          <strong>Programme:</strong> [Degree Programme]<br>
+          <strong>Email:</strong> <a href="mailto:member2@example.com">member2@example.com</a>
+        </p>
+        <h4>About Me</h4>
+        <p>
+          I support our group leader in planning meetings and following up on tasks. I like
+          solving problems step by step and helping classmates understand new web concepts.
+        </p>
+        <h4>Skills &amp; Interests</h4>
+        <ul>
+          <li>Problem-solving and peer tutoring</li>
+          <li>Web page structure and navigation</li>
+          <li>Football and outdoor activities</li>
+        </ul>
+        <p><a href="#member-profiles">Back to member list</a></p>
+      </article>
+      <!-- ===== MEMBER 2 END ===== -->
+      <hr>
 
-            <h4>About Me</h4>
-            <p>
-              EDIT BIO: I am a Web Technology 1 student who enjoys organising teams, breaking
-              big assignments into clear tasks and making sure everyone's work fits together on time.
-            </p>
+      <!-- ===== MEMBER 3 START: edit name, reg number, course, bio and skills ===== -->
+      <article id="member3">
+        <h3>3. [Member 3 Full Name]</h3>
+        <img src="images/member3.jpg" alt="Photo of [Member 3 Full Name]" width="180">
+        <p>
+          <strong>Registration Number:</strong> REG/2026/003<br>
+          <strong>Group Role:</strong> Secretary<br>
+          <strong>Programme:</strong> [Degree Programme]<br>
+          <strong>Email:</strong> <a href="mailto:member3@example.com">member3@example.com</a>
+        </p>
+        <h4>About Me</h4>
+        <p>
+          I keep clear notes of our group discussions, track action points and organise our
+          shared documents. I enjoy writing, editing and presenting information clearly.
+        </p>
+        <h4>Skills &amp; Interests</h4>
+        <ul>
+          <li>Minute-taking and technical writing</li>
+          <li>Document formatting and proofreading</li>
+          <li>Reading and creative writing</li>
+        </ul>
+        <p><a href="#member-profiles">Back to member list</a></p>
+      </article>
+      <!-- ===== MEMBER 3 END ===== -->
+      <hr>
 
-            <h4>Skills &amp; Interests</h4>
-            <ul class="skill-list">
-              <li>Team leadership and task coordination</li>
-              <li>Git &amp; GitHub repository management</li>
-              <li>HTML document planning and code review</li>
-            </ul>
+      <!-- ===== MEMBER 4 START: edit name, reg number, course, bio and skills ===== -->
+      <article id="member4">
+        <h3>4. [Member 4 Full Name]</h3>
+        <img src="images/member4.jpg" alt="Photo of [Member 4 Full Name]" width="180">
+        <p>
+          <strong>Registration Number:</strong> REG/2026/004<br>
+          <strong>Group Role:</strong> Treasurer<br>
+          <strong>Programme:</strong> [Degree Programme]<br>
+          <strong>Email:</strong> <a href="mailto:member4@example.com">member4@example.com</a>
+        </p>
+        <h4>About Me</h4>
+        <p>
+          I manage group contributions, printing budgets and records of shared expenses. I
+          enjoy working with numbers, spreadsheets and well-organised tables of data.
+        </p>
+        <h4>Skills &amp; Interests</h4>
+        <ul>
+          <li>Budgeting and record keeping</li>
+          <li>Spreadsheets and data tables</li>
+          <li>Personal finance and entrepreneurship</li>
+        </ul>
+        <p><a href="#member-profiles">Back to member list</a></p>
+      </article>
+      <!-- ===== MEMBER 4 END ===== -->
+      <hr>
 
-            <h4>My Contribution to This Project</h4>
-            <p>
-              Set up the repository and folder structure, divided the CAT 2 requirements among all
-              8 members, reviewed pull requests/commits, and prepared <code>README.md</code> and
-              the <code>GROUP_GUIDE.md</code> coordination plan.
-            </p>
-            <p>
-              <a href="mailto:member1@groupm.example.com">Email Member 1</a> &middot;
-              <a href="#member-profiles">Back to profiles &#8593;</a>
-            </p>
-          </div>
-        </article>
-        <!-- ==================== MEMBER 1 END ==================== -->
+      <!-- ===== MEMBER 5 START: edit name, reg number, course, bio and skills ===== -->
+      <article id="member5">
+        <h3>5. [Member 5 Full Name]</h3>
+        <img src="images/member5.jpg" alt="Photo of [Member 5 Full Name]" width="180">
+        <p>
+          <strong>Registration Number:</strong> REG/2026/005<br>
+          <strong>Group Role:</strong> Technical Lead<br>
+          <strong>Programme:</strong> [Degree Programme]<br>
+          <strong>Email:</strong> <a href="mailto:member5@example.com">member5@example.com</a>
+        </p>
+        <h4>About Me</h4>
+        <p>
+          I enjoy the technical side of our projects, from writing HTML forms to testing how
+          pages behave in different browsers. I like experimenting with new software tools.
+        </p>
+        <h4>Skills &amp; Interests</h4>
+        <ul>
+          <li>HTML forms and web troubleshooting</li>
+          <li>Programming fundamentals</li>
+          <li>Cybersecurity and computer networks</li>
+        </ul>
+        <p><a href="#member-profiles">Back to member list</a></p>
+      </article>
+      <!-- ===== MEMBER 5 END ===== -->
+      <hr>
 
-        <!-- ==================== MEMBER 2 START ==================== -->
-        <article class="profile-card" id="member-2" aria-labelledby="member-2-name">
-          <div>
-            <img src="images/member-2.svg" width="160" height="160" alt="Portrait of [Member 2 Full Name]">
-          </div>
-          <div>
-            <span class="badge">Member 2 · Homepage Developer</span>
-            <h3 id="member-2-name">[Member 2 Full Name]</h3>
-            <p class="reg-number">Registration No: REG/2026/002</p>
+      <!-- ===== MEMBER 6 START: edit name, reg number, course, bio and skills ===== -->
+      <article id="member6">
+        <h3>6. [Member 6 Full Name]</h3>
+        <img src="images/member6.jpg" alt="Photo of [Member 6 Full Name]" width="180">
+        <p>
+          <strong>Registration Number:</strong> REG/2026/006<br>
+          <strong>Group Role:</strong> Communications &amp; Media Lead<br>
+          <strong>Programme:</strong> [Degree Programme]<br>
+          <strong>Email:</strong> <a href="mailto:member6@example.com">member6@example.com</a>
+        </p>
+        <h4>About Me</h4>
+        <p>
+          I handle group announcements, photos and visual materials. I enjoy photography,
+          design and making sure our messages reach every member clearly and on time.
+        </p>
+        <h4>Skills &amp; Interests</h4>
+        <ul>
+          <li>Photography and image editing</li>
+          <li>Visual communication and design</li>
+          <li>Music and digital media</li>
+        </ul>
+        <p><a href="#member-profiles">Back to member list</a></p>
+      </article>
+      <!-- ===== MEMBER 6 END ===== -->
+      <hr>
 
-            <h4>About Me</h4>
-            <p>
-              EDIT BIO: I enjoy turning ideas into welcoming, easy-to-read web pages and
-              paying attention to how visitors move from one section to the next.
-            </p>
+      <!-- ===== MEMBER 7 START: edit name, reg number, course, bio and skills ===== -->
+      <article id="member7">
+        <h3>7. [Member 7 Full Name]</h3>
+        <img src="images/member7.jpg" alt="Photo of [Member 7 Full Name]" width="180">
+        <p>
+          <strong>Registration Number:</strong> REG/2026/007<br>
+          <strong>Group Role:</strong> Research Coordinator<br>
+          <strong>Programme:</strong> [Degree Programme]<br>
+          <strong>Email:</strong> <a href="mailto:member7@example.com">member7@example.com</a>
+        </p>
+        <h4>About Me</h4>
+        <p>
+          I gather learning resources, compare references and organise our study timetable.
+          I enjoy reading documentation and finding reliable answers to technical questions.
+        </p>
+        <h4>Skills &amp; Interests</h4>
+        <ul>
+          <li>Online research and referencing</li>
+          <li>Time management and study planning</li>
+          <li>Data analysis and science</li>
+        </ul>
+        <p><a href="#member-profiles">Back to member list</a></p>
+      </article>
+      <!-- ===== MEMBER 7 END ===== -->
+      <hr>
 
-            <h4>Skills &amp; Interests</h4>
-            <ul class="skill-list">
-              <li>Semantic HTML5 page structure</li>
-              <li>Headings, paragraphs and text formatting</li>
-              <li>Clear content writing and navigation design</li>
-            </ul>
-
-            <h4>My Contribution to This Project</h4>
-            <p>
-              Developed <code>index.html</code>: wrote the hero welcome section, project overview
-              ordered list (<code>&lt;ol&gt;</code>), project details description list
-              (<code>&lt;dl&gt;</code>), and the 8-card team grid linking to each member's profile.
-            </p>
-            <p>
-              <a href="mailto:member2@groupm.example.com">Email Member 2</a> &middot;
-              <a href="#member-profiles">Back to profiles &#8593;</a>
-            </p>
-          </div>
-        </article>
-        <!-- ==================== MEMBER 2 END ==================== -->
-
-        <!-- ==================== MEMBER 3 START ==================== -->
-        <article class="profile-card" id="member-3" aria-labelledby="member-3-name">
-          <div>
-            <img src="images/member-3.svg" width="160" height="160" alt="Portrait of [Member 3 Full Name]">
-          </div>
-          <div>
-            <span class="badge">Member 3 · About Page Developer</span>
-            <h3 id="member-3-name">[Member 3 Full Name]</h3>
-            <p class="reg-number">Registration No: REG/2026/003</p>
-
-            <h4>About Me</h4>
-            <p>
-              EDIT BIO: I am curious about how well-organised information helps people learn,
-              and I like structuring biographies, stories and group documentation clearly.
-            </p>
-
-            <h4>Skills &amp; Interests</h4>
-            <ul class="skill-list">
-              <li>Nested unordered lists and heading hierarchy (<code>h1</code>–<code>h6</code>)</li>
-              <li>Semantic <code>&lt;article&gt;</code> and <code>&lt;section&gt;</code> elements</li>
-              <li>Technical writing and editing</li>
-            </ul>
-
-            <h4>My Contribution to This Project</h4>
-            <p>
-              Developed <code>about.html</code>: wrote the group mission and vision, created the
-              nested core-values list, built all 8 member <code>&lt;article&gt;</code> profiles
-              with anchor IDs, and compiled the CAT 2 requirements checklist.
-            </p>
-            <p>
-              <a href="mailto:member3@groupm.example.com">Email Member 3</a> &middot;
-              <a href="#member-profiles">Back to profiles &#8593;</a>
-            </p>
-          </div>
-        </article>
-        <!-- ==================== MEMBER 3 END ==================== -->
-
-        <!-- ==================== MEMBER 4 START ==================== -->
-        <article class="profile-card" id="member-4" aria-labelledby="member-4-name">
-          <div>
-            <img src="images/member-4.svg" width="160" height="160" alt="Portrait of [Member 4 Full Name]">
-          </div>
-          <div>
-            <span class="badge">Member 4 · Tables &amp; Data Lead</span>
-            <h3 id="member-4-name">[Member 4 Full Name]</h3>
-            <p class="reg-number">Registration No: REG/2026/004</p>
-
-            <h4>About Me</h4>
-            <p>
-              EDIT BIO: I like working with structured information, schedules and numbers,
-              and presenting data so that anyone can compare details at a glance.
-            </p>
-
-            <h4>Skills &amp; Interests</h4>
-            <ul class="skill-list">
-              <li>HTML tables: <code>thead</code>, <code>tbody</code>, <code>tfoot</code></li>
-              <li>Cell spanning with <code>colspan</code> and header association with <code>scope</code></li>
-              <li>Spreadsheets, schedules and data organisation</li>
-            </ul>
-
-            <h4>My Contribution to This Project</h4>
-            <p>
-              Built and verified all tables in the project: Table 1 (member directory on
-              <code>index.html</code>), Table 2 (work plan on <code>about.html</code>),
-              Table 3 (requirements checklist) and the weekly timetable in <code>schedule.html</code>.
-            </p>
-            <p>
-              <a href="mailto:member4@groupm.example.com">Email Member 4</a> &middot;
-              <a href="#member-profiles">Back to profiles &#8593;</a>
-            </p>
-          </div>
-        </article>
-        <!-- ==================== MEMBER 4 END ==================== -->
-
-        <!-- ==================== MEMBER 5 START ==================== -->
-        <article class="profile-card" id="member-5" aria-labelledby="member-5-name">
-          <div>
-            <img src="images/member-5.svg" width="160" height="160" alt="Portrait of [Member 5 Full Name]">
-          </div>
-          <div>
-            <span class="badge">Member 5 · Forms &amp; Contact Developer</span>
-            <h3 id="member-5-name">[Member 5 Full Name]</h3>
-            <p class="reg-number">Registration No: REG/2026/005</p>
-
-            <h4>About Me</h4>
-            <p>
-              EDIT BIO: I enjoy interactive parts of websites — text boxes, drop-down menus,
-              radio buttons and anything that lets a visitor communicate with a page.
-            </p>
-
-            <h4>Skills &amp; Interests</h4>
-            <ul class="skill-list">
-              <li>HTML forms, <code>fieldset</code>, <code>legend</code> and <code>label</code></li>
-              <li>Input types: text, email, tel, date, radio, checkbox, select and textarea</li>
-              <li>Client-side validation (<code>required</code>, <code>minlength</code>, <code>pattern</code>)</li>
-            </ul>
-
-            <h4>My Contribution to This Project</h4>
-            <p>
-              Built <code>contact.html</code>: designed the main contact form (using
-              <code>method=&quot;post&quot;</code> with instant on-page feedback) and the quick
-              topic poll (using <code>method=&quot;get&quot;</code> to show query strings in the URL).
-            </p>
-            <p>
-              <a href="mailto:member5@groupm.example.com">Email Member 5</a> &middot;
-              <a href="#member-profiles">Back to profiles &#8593;</a>
-            </p>
-          </div>
-        </article>
-        <!-- ==================== MEMBER 5 END ==================== -->
-
-        <!-- ==================== MEMBER 6 START ==================== -->
-        <article class="profile-card" id="member-6" aria-labelledby="member-6-name">
-          <div>
-            <img src="images/member-6.svg" width="160" height="160" alt="Portrait of [Member 6 Full Name]">
-          </div>
-          <div>
-            <span class="badge">Member 6 · Media &amp; Links Specialist</span>
-            <h3 id="member-6-name">[Member 6 Full Name]</h3>
-            <p class="reg-number">Registration No: REG/2026/006</p>
-
-            <h4>About Me</h4>
-            <p>
-              EDIT BIO: I enjoy visual design and making websites inclusive, ensuring images
-              load fast and every image and link makes sense to all users.
-            </p>
-
-            <h4>Skills &amp; Interests</h4>
-            <ul class="skill-list">
-              <li>Images with <code>&lt;img&gt;</code>, <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code></li>
-              <li>Relative file paths and SVG/PNG/JPG optimisation</li>
-              <li>Accessible <code>alt</code> text and safe external links</li>
-            </ul>
-
-            <h4>My Contribution to This Project</h4>
-            <p>
-              Created and organised the <code>images/</code> folder (logo, hero banner, structure
-              diagram and 8 avatars), wrote descriptive <code>alt</code> attributes, and checked
-              all internal, anchor, <code>mailto:</code>, <code>tel:</code>, download and external links.
-            </p>
-            <p>
-              <a href="mailto:member6@groupm.example.com">Email Member 6</a> &middot;
-              <a href="#member-profiles">Back to profiles &#8593;</a>
-            </p>
-          </div>
-        </article>
-        <!-- ==================== MEMBER 6 END ==================== -->
-
-        <!-- ==================== MEMBER 7 START ==================== -->
-        <article class="profile-card" id="member-7" aria-labelledby="member-7-name">
-          <div>
-            <img src="images/member-7.svg" width="160" height="160" alt="Portrait of [Member 7 Full Name]">
-          </div>
-          <div>
-            <span class="badge">Member 7 · Frames &amp; Embedded Content Lead</span>
-            <h3 id="member-7-name">[Member 7 Full Name]</h3>
-            <p class="reg-number">Registration No: REG/2026/007</p>
-
-            <h4>About Me</h4>
-            <p>
-              EDIT BIO: I like figuring out how separate pieces of a system connect, such as
-              displaying one complete HTML document inside another web page.
-            </p>
-
-            <h4>Skills &amp; Interests</h4>
-            <ul class="skill-list">
-              <li>Embedding documents using <code>&lt;iframe&gt;</code></li>
-              <li>Frame sizing, <code>title</code> accessibility and lazy loading</li>
-              <li>Cross-page testing and browser troubleshooting</li>
-            </ul>
-
-            <h4>My Contribution to This Project</h4>
-            <p>
-              Created <code>schedule.html</code> (Group M's weekly study timetable and CAT 2
-              checklist) and embedded it into <code>contact.html</code> using an accessible
-              <code>&lt;iframe&gt;</code> with an accessible <code>title</code> and an &quot;open in new tab&quot; link.
-            </p>
-            <p>
-              <a href="mailto:member7@groupm.example.com">Email Member 7</a> &middot;
-              <a href="#member-profiles">Back to profiles &#8593;</a>
-            </p>
-          </div>
-        </article>
-        <!-- ==================== MEMBER 7 END ==================== -->
-
-        <!-- ==================== MEMBER 8 START ==================== -->
-        <article class="profile-card" id="member-8" aria-labelledby="member-8-name">
-          <div>
-            <img src="images/member-8.svg" width="160" height="160" alt="Portrait of [Member 8 Full Name]">
-          </div>
-          <div>
-            <span class="badge">Member 8 · CSS, QA &amp; Presentation Lead</span>
-            <h3 id="member-8-name">[Member 8 Full Name]</h3>
-            <p class="reg-number">Registration No: REG/2026/008</p>
-
-            <h4>About Me</h4>
-            <p>
-              EDIT BIO: I care about how a website looks and feels on both laptops and phones,
-              and I enjoy presenting our team's work confidently to an audience.
-            </p>
-
-            <h4>Skills &amp; Interests</h4>
-            <ul class="skill-list">
-              <li>External CSS, variables, Flexbox and CSS Grid</li>
-              <li>Responsive media queries and print styles</li>
-              <li>Quality assurance (QA) testing and public speaking</li>
-            </ul>
-
-            <h4>My Contribution to This Project</h4>
-            <p>
-              Authored <code>css/styles.css</code>, linked it in every page's <code>&lt;head&gt;</code>,
-              tested the site on desktop and mobile screen sizes, coordinated final QA with Member 1,
-              and prepared the group's presentation flow from <code>GROUP_GUIDE.md</code>.
-            </p>
-            <p>
-              <a href="mailto:member8@groupm.example.com">Email Member 8</a> &middot;
-              <a href="#member-profiles">Back to profiles &#8593;</a>
-            </p>
-          </div>
-        </article>
-        <!-- ==================== MEMBER 8 END ==================== -->
-      </div>
-    </section>
-
-    <!-- ==================== CAT 2 REQUIREMENTS CHECKLIST ==================== -->
-    <section class="section section-alt" id="requirements-checklist" aria-labelledby="checklist-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="checklist-heading">How This Website Answers Every CAT 2 Requirement</h2>
-          <p>
-            Use this table during marking or our presentation to jump straight to each
-            required HTML feature.
-          </p>
-        </div>
-
-        <div class="table-wrapper">
-          <table>
-            <caption>Table 3: Mapping the Assignment Brief to Our Code</caption>
-            <thead>
-              <tr>
-                <th scope="col">Requirement</th>
-                <th scope="col">HTML Tags Demonstrated</th>
-                <th scope="col">Where It Appears (Click to View)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">At least 3 HTML pages</th>
-                <td><code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code></td>
-                <td>
-                  <a href="index.html">index.html</a>, <a href="about.html">about.html</a>,
-                  <a href="contact.html">contact.html</a> + bonus <a href="schedule.html">schedule.html</a>
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Headings</th>
-                <td><code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code></td>
-                <td>
-                  Every page has one <code>h1</code>; <code>h2</code>–<code>h4</code> organise sections/profiles;
-                  <code>h5</code> and <code>h6</code> appear in the <a href="#top">footer and sidebars</a>
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Lists</th>
-                <td><code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code>, nested lists, <code>&lt;dl&gt;</code>/<code>&lt;dt&gt;</code>/<code>&lt;dd&gt;</code></td>
-                <td>
-                  <a href="index.html#project-overview">Ordered &amp; description lists (Home)</a>;
-                  <a href="#mission-vision">Nested list (About)</a>;
-                  <a href="#member-profiles">Skills lists</a>
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Table</th>
-                <td><code>&lt;table&gt;</code>, <code>&lt;caption&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code>, <code>colspan</code>, <code>scope</code></td>
-                <td>
-                  <a href="index.html#directory">Member directory (Home)</a>,
-                  <a href="#work-plan">Work plan (About)</a>, this checklist
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Forms</th>
-                <td><code>&lt;form&gt;</code>, <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;select&gt;</code>, <code>&lt;optgroup&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;button&gt;</code></td>
-                <td>
-                  <a href="contact.html#contact-form-section">Contact form (POST)</a> and
-                  <a href="contact.html#poll-section">Topic poll (GET)</a>
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Frame</th>
-                <td><code>&lt;iframe&gt;</code> with <code>src</code>, <code>title</code>, <code>width</code>, <code>height</code>, <code>loading</code></td>
-                <td>
-                  <a href="contact.html#schedule-frame-section">Embedded weekly schedule on Contact page</a>
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Images</th>
-                <td><code>&lt;img&gt;</code> (<code>src</code>, <code>alt</code>, <code>width</code>, <code>height</code>), <code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code></td>
-                <td>
-                  <a href="index.html#main-content">Hero banner &amp; avatars</a>,
-                  <a href="#document-structure">HTML structure diagram</a>
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Links</th>
-                <td><code>&lt;a href&gt;</code> (internal, anchor, external, <code>mailto:</code>, <code>tel:</code>, <code>download</code>, <code>target=&quot;_blank&quot;</code>)</td>
-                <td>
-                  <a href="index.html#top">Navigation, download &amp; back-to-top</a>,
-                  <a href="contact.html#external-resources">External learning links</a>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
+      <!-- ===== MEMBER 8 START: edit name, reg number, course, bio and skills ===== -->
+      <article id="member8">
+        <h3>8. [Member 8 Full Name]</h3>
+        <img src="images/member8.jpg" alt="Photo of [Member 8 Full Name]" width="180">
+        <p>
+          <strong>Registration Number:</strong> REG/2026/008<br>
+          <strong>Group Role:</strong> Social &amp; Welfare Coordinator<br>
+          <strong>Programme:</strong> [Degree Programme]<br>
+          <strong>Email:</strong> <a href="mailto:member8@example.com">member8@example.com</a>
+        </p>
+        <h4>About Me</h4>
+        <p>
+          I look out for member welfare, encourage participation and help organise group
+          bonding and presentations. I enjoy bringing people together and keeping morale high.
+        </p>
+        <h4>Skills &amp; Interests</h4>
+        <ul>
+          <li>Team building and peer support</li>
+          <li>Presentation and audience engagement</li>
+          <li>Community service and sports</li>
+        </ul>
+        <p><a href="#member-profiles">Back to member list</a></p>
+      </article>
+      <!-- ===== MEMBER 8 END ===== -->
     </section>
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h5>Group M Portfolio</h5>
-          <p>
-            A collaborative digital portfolio created by 8 students for Web Technology 1 (CAT 2),
-            demonstrating fundamental HTML tags and semantic page structure.
-          </p>
-        </div>
-        <div>
-          <h5>Quick Links</h5>
-          <ul class="footer-links">
-            <li><a href="index.html">Homepage</a></li>
-            <li><a href="about.html">About Group M</a></li>
-            <li><a href="contact.html">Contact &amp; Interests</a></li>
-            <li><a href="schedule.html" target="_blank" rel="noopener">Weekly Schedule (Frame Page)</a></li>
-          </ul>
-        </div>
-        <div>
-          <h6>Document Information</h6>
-          <p>
-            Course: Web Technology 1<br>
-            Assessment: CAT 2<br>
-            Group: M (8 Members)
-          </p>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span data-current-year>2026</span> Group M. Built for learning with semantic HTML5.</p>
-        <p><a href="#top">Back to top &#8593;</a></p>
-      </div>
-    </div>
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <hr>
+    <h5>Quick Links</h5>
+    <ul>
+      <li><a href="index.html">Homepage</a></li>
+      <li><a href="contact.html">Contact &amp; Interests</a></li>
+      <li><a href="timetable.html" target="_blank" rel="noopener">Weekly Study Timetable</a></li>
+      <li><a href="Web%20Design%20Assignment.docx" download>Download Assignment Brief</a></li>
+    </ul>
+    <h6>Web Technology 1 &middot; Group M Portfolio</h6>
+    <p>&copy; 2026 Group M &middot; <a href="#top">Back to top</a></p>
   </footer>
+
 </body>
 </html>

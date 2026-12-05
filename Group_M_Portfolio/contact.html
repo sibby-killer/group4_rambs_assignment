@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Group M, see our shared interests, weekly study timetable and send us a message.">
+  <title>Group M | Contact &amp; Interests</title>
+</head>
+<body id="top">
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header>
+    <h1>Contact Group M &amp; Our Interests</h1>
+    <p><strong>Web Technology 1</strong> &middot; [University Name]</p>
+    <nav>
+      <a href="index.html">Home</a> &nbsp;|&nbsp;
+      <a href="about.html">About Us &amp; Members</a> &nbsp;|&nbsp;
+      <a href="contact.html"><strong>Contact &amp; Interests</strong></a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <!-- ================= GROUP CONTACT DETAILS ================= -->
+    <section id="contact-details">
+      <h2>Reach Us</h2>
+      <!-- EDIT: Replace group email, phone and university below -->
+      <address>
+        <strong>Group M — Web Technology 1</strong><br>
+        [University Name], Nairobi, Kenya<br>
+        Email: <a href="mailto:groupm@example.com">groupm@example.com</a><br>
+        Phone / WhatsApp: <a href="tel:+254700000000">+254&nbsp;700&nbsp;000&nbsp;000</a><br>
+        Available: Monday to Friday, 14:00 &ndash; 17:00
+      </address>
+
+      <h3>Contact a Member Directly</h3>
+      <ol>
+        <li><a href="mailto:member1@example.com">[Member 1 Full Name]</a> — Group Leader</li>
+        <li><a href="mailto:member2@example.com">[Member 2 Full Name]</a> — Assistant Group Leader</li>
+        <li><a href="mailto:member3@example.com">[Member 3 Full Name]</a> — Secretary</li>
+        <li><a href="mailto:member4@example.com">[Member 4 Full Name]</a> — Treasurer</li>
+        <li><a href="mailto:member5@example.com">[Member 5 Full Name]</a> — Technical Lead</li>
+        <li><a href="mailto:member6@example.com">[Member 6 Full Name]</a> — Communications &amp; Media Lead</li>
+        <li><a href="mailto:member7@example.com">[Member 7 Full Name]</a> — Research Coordinator</li>
+        <li><a href="mailto:member8@example.com">[Member 8 Full Name]</a> — Social &amp; Welfare Coordinator</li>
+      </ol>
+    </section>
+
+    <hr>
+
+    <!-- ================= SHARED INTERESTS & EXTERNAL LINKS ================= -->
+    <section id="interests">
+      <h2>Our Shared Interests</h2>
+      <p>When we are not working on class tasks, Group M members enjoy:</p>
+      <ul>
+        <li>Web design and building small websites</li>
+        <li>Campus hackathons, coding clubs and tech meetups</li>
+        <li>Artificial intelligence and data science</li>
+        <li>Cybersecurity and computer networking</li>
+        <li>Photography, football, music and volunteering</li>
+      </ul>
+
+      <h3>Websites We Learn From</h3>
+      <ul>
+        <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs — HTML Reference</a></li>
+        <li><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a></li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- ================= EMBEDDED FRAME (IFRAME) ================= -->
+    <section id="study-timetable">
+      <h2>Our Weekly Study Timetable</h2>
+      <p>Below is our regular group study schedule, displayed inside this page:</p>
+
+      <iframe src="timetable.html" title="Group M Weekly Study Timetable" width="700" height="380"></iframe>
+      <p><a href="timetable.html" target="_blank" rel="noopener">Open timetable in a new tab</a></p>
+    </section>
+
+    <hr>
+
+    <!-- ================= CONTACT FORM ================= -->
+    <section id="contact-form">
+      <h2>Send Us a Message</h2>
+      <p>Fields marked with * must be filled in before sending.</p>
+
+      <!-- Pure HTML form: validates in the browser, then opens the visitor's email app -->
+      <form action="mailto:groupm@example.com" method="post" enctype="text/plain">
+        <fieldset>
+          <legend><strong>Your Details</strong></legend>
+
+          <label for="fullname">Full Name: *</label><br>
+          <input type="text" id="fullname" name="Full_Name" required minlength="2" size="40" placeholder="Enter your full name">
+          <br><br>
+
+          <label for="email">Email Address: *</label><br>
+          <input type="email" id="email" name="Email" required size="40" placeholder="you@example.com">
+          <br><br>
+
+          <label for="phone">Phone Number (optional):</label><br>
+          <input type="tel" id="phone" name="Phone" size="40" placeholder="+254 700 000 000">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend><strong>Your Message</strong></legend>
+
+          <label for="recipient">Who would you like to contact?</label><br>
+          <select id="recipient" name="Recipient">
+            <optgroup label="General">
+              <option value="Whole Group" selected>Whole Group (Group M)</option>
+            </optgroup>
+            <optgroup label="Individual Members">
+              <option value="Member 1">Member 1 — Group Leader</option>
+              <option value="Member 2">Member 2 — Assistant Group Leader</option>
+              <option value="Member 3">Member 3 — Secretary</option>
+              <option value="Member 4">Member 4 — Treasurer</option>
+              <option value="Member 5">Member 5 — Technical Lead</option>
+              <option value="Member 6">Member 6 — Communications &amp; Media</option>
+              <option value="Member 7">Member 7 — Research Coordinator</option>
+              <option value="Member 8">Member 8 — Social &amp; Welfare</option>
+            </optgroup>
+          </select>
+          <br><br>
+
+          <p><strong>I am a:</strong></p>
+          <label><input type="radio" name="Sender_Type" value="Student" checked> Student</label>
+          <label><input type="radio" name="Sender_Type" value="Lecturer"> Lecturer</label>
+          <label><input type="radio" name="Sender_Type" value="Collaborator"> Collaborator</label>
+          <label><input type="radio" name="Sender_Type" value="Other"> Other</label>
+
+          <p><strong>Topics you are interested in (tick any):</strong></p>
+          <label><input type="checkbox" name="Interest" value="Web Design"> Web Design</label>
+          <label><input type="checkbox" name="Interest" value="Group Study"> Group Study</label>
+          <label><input type="checkbox" name="Interest" value="Project Collaboration"> Project Collaboration</label>
+          <label><input type="checkbox" name="Interest" value="Tech Events"> Tech Events</label>
+          <br><br>
+
+          <label for="subject">Subject:</label><br>
+          <input type="text" id="subject" name="Subject" size="40" placeholder="e.g. Study session invitation">
+          <br><br>
+
+          <label for="message">Message: *</label><br>
+          <textarea id="message" name="Message" rows="6" cols="50" required minlength="10" placeholder="Write your message here (at least 10 characters)..."></textarea>
+        </fieldset>
+
+        <br>
+        <button type="submit">Send Message</button>
+        <button type="reset">Clear Form</button>
+      </form>
+      <p><small>Clicking <strong>Send Message</strong> checks your entries and opens your email application with the message ready to send to Group M.</small></p>
+    </section>
+
+    <hr>
+
+    <!-- ================= QUICK FEEDBACK FORM (GET) ================= -->
+    <aside id="quick-feedback">
+      <h3>Quick Feedback</h3>
+      <p>How did you hear about Group M?</p>
+      <form action="contact.html" method="get">
+        <label for="source">Select one option:</label>
+        <select id="source" name="heard_from" required>
+          <option value="">-- Choose --</option>
+          <option value="Classmate">Classmate</option>
+          <option value="Lecturer">Lecturer</option>
+          <option value="Campus Event">Campus Event</option>
+          <option value="Social Media">Social Media</option>
+        </select>
+        <button type="submit">Submit</button>
+      </form>
+    </aside>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <hr>
+    <h5>Quick Links</h5>
+    <ul>
+      <li><a href="index.html">Homepage</a></li>
+      <li><a href="about.html">About Group M</a></li>
+      <li><a href="timetable.html" target="_blank" rel="noopener">Weekly Study Timetable</a></li>
+    </ul>
+    <h6>Web Technology 1 &middot; Group M Portfolio</h6>
+    <p>&copy; 2026 Group M &middot; <a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>

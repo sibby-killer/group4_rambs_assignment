@@ -63,7 +63,7 @@ The fastest way is **Find and Replace** in VS Code:
 | 3 | `[Member 3 Full Name]` | `REG/2026/003` | `member3@example.com` | Secretary |
 | 4 | `[Member 4 Full Name]` | `REG/2026/004` | `member4@example.com` | Treasurer |
 | 5 | `[Member 5 Full Name]` | `REG/2026/005` | `member5@example.com` | Technical Lead |
-| 6 | `[Member 6 Full Name]` | `REG/2026/006` | `member6@example.com` | Communications & Media Lead |
+| 6 | `[Member 6 Full Name]` | `SIT/B/01-60122/2026` | `humphreybruton9@gmail.com` | Communications & Media Lead |
 | 7 | `[Member 7 Full Name]` | `REG/2026/007` | `member7@example.com` | Research Coordinator |
 | 8 | `[Member 8 Full Name]` | `REG/2026/008` | `member8@example.com` | Social & Welfare Coordinator |
 
@@ -107,7 +107,7 @@ The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **Yo
 | Member 3 headshot | **`member3.jpg`** | Homepage table + About profile 3 |
 | Member 4 headshot | **`member4.jpg`** | Homepage table + About profile 4 |
 | Member 5 headshot | **`member5.jpg`** | Homepage table + About profile 5 |
-| Member 6 headshot | **`member6.jpg`** | Homepage table + About profile 6 |
+| Member 6 headshot | **`Spydah.jpg`** | Homepage table + About profile 6 |
 | Member 7 headshot | **`member7.jpg`** | Homepage table + About profile 7 |
 | Member 8 headshot | **`Alfred.jpg`** | Homepage table + About profile 8 |
 

@@ -50,6 +50,6 @@ Open **`Group_M_Portfolio/`** and double-click **`index.html`** in any browser.
 3. **Group details:** Replace `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, `[Degree Programme]`, `groupm@example.com`, `+254 700 000 000`, and `member1@example.com` … `member8@example.com`.
 4. **Photos:** Drop real photos into **`Group_M_Portfolio/images/`** and overwrite the placeholders using these **exact lowercase `.jpg` names** (no HTML edits needed):
    - Group photo → `group.jpg`
-   - Members 1–8 → `member1.jpg`, `member2.jpg`, `member3.jpg`, `member4.jpg`, `member5.jpg`, `member6.jpg`, `member7.jpg`, `Alfred.jpg`
+   - Members 1–8 → `member1.jpg`, `member2.jpg`, `member3.jpg`, `member4.jpg`, `member5.jpg`, `Spydah.jpg`, `member7.jpg`, `Alfred.jpg`
 
 > Full instructions and tag-by-tag explanations are in **[`GROUP_GUIDE.md`](GROUP_GUIDE.md)** (and **`Group_M_Member_Guide.docx`**). Keep those guide files outside — submit **only `Group_M_Portfolio/`**.

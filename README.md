@@ -2,6 +2,28 @@
 
 A complete **pure HTML** group portfolio website for **8 members** — no CSS, no JavaScript, no installation and no internet needed to view it.
 
+## 🌐 Live Website (GitHub Pages)
+
+**Live link:** **[https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/](https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/)**
+
+All website files are already on `main` inside `Group_M_Portfolio/`, and every internal link/image uses relative paths, so **no build step or workflow file is needed**.
+
+### Turn on hosting (one-time, ~30 seconds — repo owner)
+> GitHub blocks automation tokens without Pages administration access from flipping this switch (`403 Resource not accessible by integration`), so do this once while signed in to GitHub:
+
+1. Open **[Settings → Pages](https://github.com/sibby-killer/group4_rambs_assignment/settings/pages)**.
+2. Under **Build and deployment → Source**, select **Deploy from a branch**.
+3. Under **Branch**, select **`main`** and folder **`/ (root)`**, then click **Save**.
+4. Wait ~1 minute, then open **https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/** (check **[Actions](https://github.com/sibby-killer/group4_rambs_assignment/actions)** for the `pages build and deployment` run).
+
+After that, every push or merged PR to `main` updates the live site automatically.
+
+### Show the live link in the repo's "About" box (one-time)
+On the [repository page](https://github.com/sibby-killer/group4_rambs_assignment), click the **⚙️ next to About** (top-right), paste the URL below into **Website**, and click **Save changes**:
+```text
+https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/
+```
+
 ## Repository Layout
 
 ```text
@@ -12,7 +34,7 @@ group4_rambs_assignment/
 │   ├── contact.html            # Contacts, shared interests, <iframe> timetable & forms
 │   ├── timetable.html          # Weekly study timetable (shown inside contact.html)
 │   └── images/                 # group.jpg + member1.jpg … member8.jpg
-├── README.md                   # This file — quick overview (outside the submission folder)
+├── README.md                   # This file — live link & quick overview (outside the submission folder)
 ├── GROUP_GUIDE.md              # Teammate guide: editing steps + every HTML tag explained
 ├── Group_M_Member_Guide.docx   # Word copy of the guide (share on WhatsApp / print)
 └── Web Design Assignment.docx  # Original CAT 2 assignment brief

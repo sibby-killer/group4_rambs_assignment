@@ -34,7 +34,7 @@ group4_rambs_assignment/
 │   ├── about.html              # About Group M & 8 member profiles
 │   ├── contact.html            # Contacts, interests, iframe timetable & forms
 │   ├── timetable.html          # Study timetable page embedded in contact.html
-│   └── images/                 # group.jpg + member1.jpg … member8.jpg
+│   └── images/                 # group.jpg + member1.jpg … Alfred.jpg
 ├── README.md                   # Short repo overview (do NOT submit)
 ├── GROUP_GUIDE.md              # This teammate guide (do NOT submit)
 ├── Group_M_Member_Guide.docx   # Word copy of this guide for WhatsApp (do NOT submit)
@@ -84,7 +84,7 @@ Each member's profile is marked with comments in `about.html`:
 
 | Placeholder | Where it appears | Replace with |
 | :--- | :--- | :--- |
-| `[University Name]` | Header of `index.html`, `about.html`, `contact.html`; group facts on `index.html`; `address` on `contact.html` | Your university/college name |
+| `Masinde Muliro University of Sciance and Technology` | Header of `index.html`, `about.html`, `contact.html`; group facts on `index.html`; `address` on `contact.html` | Your university/college name |
 | `[Lecturer Name]` | `index.html` (*Group at a Glance*) | Your lecturer's name |
 | `groupm@example.com` | `contact.html` (`mailto:` link and form `action`) | Group leader's real email |
 | `+254 700 000 000` / `tel:+254700000000` | `contact.html` | Leader's phone (`tel:` must have **no spaces**, e.g. `tel:+254712345678`) |
@@ -109,7 +109,7 @@ The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **Yo
 | Member 5 headshot | **`member5.jpg`** | Homepage table + About profile 5 |
 | Member 6 headshot | **`member6.jpg`** | Homepage table + About profile 6 |
 | Member 7 headshot | **`member7.jpg`** | Homepage table + About profile 7 |
-| Member 8 headshot | **`member8.jpg`** | Homepage table + About profile 8 |
+| Member 8 headshot | **`Alfred.jpg`** | Homepage table + About profile 8 |
 
 ### 3.2 Photo Rules So Nothing Breaks
 
@@ -287,7 +287,7 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 
 | Tag | Attributes we use | Where it appears |
 | :--- | :--- | :--- |
-| `<img>` | `src` (file path), `alt` (alternative text for screen readers / broken images), `width` (display width in pixels: `700` for group photo, `70` for homepage thumbnails, `180` for About profiles) | 17 images total: `images/group.jpg` on Home; `images/member1.jpg` … `member8.jpg` on Home and About |
+| `<img>` | `src` (file path), `alt` (alternative text for screen readers / broken images), `width` (display width in pixels: `700` for group photo, `70` for homepage thumbnails, `180` for About profiles) | 17 images total: `images/group.jpg` on Home; `images/member1.jpg` … `Alfred.jpg` on Home and About |
 | `<figure>` + `<figcaption>` | Wraps an image together with its visible caption | Group photo on `index.html` (lines ~34–38) |
 
 `<img>` is a **void element** (no `</img>`). Paths like `images/member1.jpg` are **relative paths** — they start from the folder containing `index.html` and look inside `images/`.
@@ -423,9 +423,9 @@ HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields i
 
 - [ ] Search for `[Member` → **0 results** (all 8 real names entered).
 - [ ] Search for `REG/2026/` → **0 results** (all 8 real registration numbers entered).
-- [ ] `[University Name]`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
+- [ ] `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
 - [ ] `groupm@example.com`, `member1@example.com` … `member8@example.com`, and phone number updated in `contact.html` (and `about.html`).
-- [ ] Real `group.jpg` and `member1.jpg` … `member8.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).
+- [ ] Real `group.jpg` and `member1.jpg` … `Alfred.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).
 - [ ] Open `Group_M_Portfolio/index.html` and click every menu link, all 8 *View Profile* links, and *Back to top*.
 - [ ] Scroll `contact.html` to confirm the timetable appears inside the `<iframe>`.
 - [ ] Test the contact form: empty submit shows validation; valid submit opens email app.

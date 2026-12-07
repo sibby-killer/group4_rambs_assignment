@@ -5,6 +5,8 @@
 **Purpose of this file:** Show every member what to edit (names, registration numbers, photos) and explain **every HTML tag used in our website and where it appears**, so anyone on the team can explain the code confidently.
 
 > This guide stays **outside** `Group_M_Portfolio/` and is **only for your team**. Submit **only** the `Group_M_Portfolio/` folder once you replace names and photos.
+>
+> **Live website:** [https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/](https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/) — hosted free on GitHub Pages. To switch hosting on once: repo **Settings → Pages** → Source: **Deploy from a branch** → Branch: **`main` / `/ (root)`** → **Save** (~1 minute to go live; future merges to `main` update it automatically).
 
 ---
 

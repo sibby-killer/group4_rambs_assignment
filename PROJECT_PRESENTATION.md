@@ -4,7 +4,7 @@
 **Institution:** Masinde Muliro University of Science and Technology  
 **Group:** Group M — **8 Members**  
 **Website folder & hosting:** `Group_M_Portfolio/` — deployed on **Vercel** (Root Directory: `Group_M_Portfolio`; share your Vercel site link)  
-**Technology:** **Pure HTML5 only** (4 HTML pages + local `Group_M_Portfolio/images/` folder; no CSS, no JavaScript, no frameworks)
+**Technology:** **HTML5 + inline CSS** (4 HTML pages + local `Group_M_Portfolio/images/` folder; `style` attributes + an in-page `<style>` block for `@media` rules; **no external CSS files, no JavaScript, no frameworks**)
 
 > **Use this one document** to understand the project and present it to the class. It explains what the website does, how each page and feature works, where every CAT 2 requirement is demonstrated, and what each of the 8 members says during the presentation.
 
@@ -14,11 +14,11 @@
 
 The **Group M Digital Portfolio** is a four-page website that introduces our group with a group photo and member directory, presents all **eight members**, shares our common technology interests and weekly study timetable, and gives visitors a way to contact us.
 
-We built it entirely with **fundamental HTML5 tags and semantic document structure**, directly answering the CAT 2 brief:
+We built it on **fundamental HTML5 tags and semantic document structure**, directly answering the CAT 2 brief, then added **inline CSS** so the same pages adapt cleanly to phones, tablets and desktops:
 - **Pages:** `index.html`, `about.html`, `contact.html`, plus `timetable.html` (embedded inside `contact.html`).
 - **Elements demonstrated:** headings `<h1>`–`<h6>`, lists (`<ul>`, `<ol>`, nested lists, `<dl>`), tables, forms, an inline frame (`<iframe>`), images, and hyperlinks.
 
-Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser — offline or through our Vercel deployment.
+Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser — offline or through our Vercel deployment — with all styling contained inside the four `.html` files.
 
 ---
 
@@ -32,7 +32,7 @@ Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser 
 | 4 | **Samuel Ogachi** | `SIT/B/01-60213/2026` | Treasurer |
 | 5 | **Albert Wekesa** | `SIT/B/01-60123/2026` | Technical Lead |
 | 6 | **Humphrey Amuko** | `SIT/B/01-60122/2026` | Communications & Media Lead |
-| 7 | **Beldine Akoth** | `SIT/B/01-60122/2026` *(confirm — matches #6 on `main`)* | Research Coordinator |
+| 7 | **Beldine Akoth** | `[Confirm Reg No.]` *(awaiting her number — removed copy of #6's)* | Research Coordinator |
 | 8 | **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About page: `SIT/B/01-60173/2026` — confirm prefix)* | Social & Welfare Coordinator |
 
 ---
@@ -89,7 +89,7 @@ Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser 
 - **Shared Interests (`<ul>`):** Web design, hackathons, AI & data science, cybersecurity, and hobbies.
 - **Websites We Learn From:** External links to W3Schools, MDN Web Docs and freeCodeCamp using `target="_blank"` with `rel="noopener noreferrer"`.
 - **Weekly Study Timetable (`<iframe>`):** Embeds our fourth page, `timetable.html`, directly inside `contact.html`, with an *Open timetable in a new tab* link.
-- **Send Us a Message (`<form method="post">`):** Two `<fieldset>` groups (*Your Details* and *Your Message*) with labels, text/email/tel inputs, grouped `<select>` recipient list (`<optgroup>`), radio buttons, checkboxes, subject, `<textarea>`, and **Send** / **Clear** buttons, plus a `<small>` note explaining email delivery.
+- **Send Us a Message (`<form method="post">`):** Two `<fieldset>` groups (*Your Details* and *Your Message*) with labels, text/email/tel inputs, grouped `<select>` recipient list (`<optgroup>`) showing each member's real name and email, radio buttons, uniquely named checkboxes, subject, `<textarea>`, and **Send** / **Clear** buttons, plus `<small>` notes explaining email delivery.
 - **Quick Feedback (`<aside>` + `<form method="get">`):** Small *How did you hear about Group M?* form that shows its answer in the URL query string.
 
 ### 3.4 `timetable.html` — Weekly Study Timetable (Embedded Page)
@@ -117,11 +117,17 @@ All pictures are local files inside `Group_M_Portfolio/images/`:
 ### 4.3 Contact Form Without a Backend (Pure HTML)
 - **Built-in HTML5 validation:** `required` blocks empty mandatory fields, `type="email"` checks for `@` format, and `minlength` checks minimum text length (`2` for full name, `10` for the message) — all handled by the browser without JavaScript.
 - **Sending:** Once valid, `action="mailto:groupm@example.com"` with `method="post"` and `enctype="text/plain"` opens the visitor's email application with their answers formatted as plain text ready to send.
-- **Radio vs checkbox:** The four *I am a* radios share `name="Sender_Type"`, so **only one** can be picked; the interest checkboxes (`name="Interest"`) allow **multiple** selections.
+- **Radio vs checkbox:** The four *I am a* radios share `name="Sender_Type"`, so **only one** can be picked; the interest checkboxes allow **multiple** selections and each has its own `name` (`Interest_Web_Design`, `Interest_Group_Study`, `Interest_Project_Collaboration`, `Interest_Tech_Events`) so every ticked topic submits as a clear readable line without duplicate-name warnings.
 - **GET comparison:** The *Quick Feedback* form uses `method="get"` on `contact.html`, so submitting appends `?heard_from=Classmate` to the address bar — a live visual contrast with `post`.
 
 ### 4.4 Embedded Frame (`<iframe>`)
 `<iframe src="timetable.html" title="Group M Weekly Study Timetable" width="700" height="380"></iframe>` creates a window inside `contact.html` that displays another complete HTML page. We frame our own local page so it works reliably even offline; `title` names the frame for screen readers.
+
+### 4.5 Responsive Inline CSS (Phone, Tablet & Desktop)
+- **Inline `style` attributes** set the visual theme (navy `#16294d` / blue `#0b57a4`, white cards, soft `#eef2f7` page background), fluid widths (`width:100%`, `max-width`) and scalable spacing/headings via `clamp()`.
+- **In-page `<style>` blocks** add what inline attributes cannot: `@media (max-width:700px)` / `640px` / `520px` breakpoints, `:focus-visible` outlines, `box-sizing:border-box`, zebra table rows, flex-wrapping `.site-nav` & `.choice-list`, `.facts-grid` stacking under `520px`, and desktop-only portrait floating inside `display:flow-root` member cards.
+- **Tables stay semantic:** both tables keep `border`, `cellpadding`, `cellspacing`, `scope` and `colspan="5"`; `.table-wrap` (`overflow-x:auto`) adds smooth sideways scrolling with a small swipe hint on narrow screens.
+- **Forms & frame never overflow:** `fieldset` uses `min-width:0`, inputs/selects/textarea use `width:100%` with `box-sizing:border-box`, buttons keep `≥44px` tap height, and `.timetable-frame` scales to `width:100%` (`timetable.html` responds to the frame's own width).
 
 ---
 
@@ -137,6 +143,7 @@ All pictures are local files inside `Group_M_Portfolio/images/`:
 | **Frame** | `<iframe src title width height>` (1) | Contact → *Our Weekly Study Timetable* loads `timetable.html` |
 | **Images** | `<img src alt width>` (**17 total**), `<figure>`, `<figcaption>` | Home: 1 group photo (`group.jpg`, `700`px) + 8 member thumbnails (`70`px); About: 8 member portraits (`180`px) |
 | **Links** | `<a href>`: internal, same-page `#id`, cross-page `about.html#memberX`, `mailto:`, `tel:`, external `target="_blank" rel="noopener noreferrer"`, new-tab frame link | Top menu, *View Profile* links, jump menu & *Back to top*, member emails, phone link, learning resources, timetable in new tab |
+| **Responsive inline CSS** | `style="…"` on **176** elements + in-page `<style>` (`@media (max-width:700px)`, `clamp()`, flex/grid, `.table-wrap`, `max-width:100%`) | All 4 pages: fluid photos & `<iframe>`, wrapping pill menu & option chips, full-width form controls, sideways-scrolling tables on phones |
 
 ---
 
@@ -151,7 +158,8 @@ All pictures are local files inside `Group_M_Portfolio/images/`:
 | **Tables** | `<table>`, `<caption>`, `<thead>`, `<tbody>`, `<tfoot>`, `<tr>`, `<th>`, `<td>` | Rows and columns of data; `border="1"` shows grid lines, `cellpadding` adds inner spacing, `cellspacing="0"` joins borders, `scope` links headers to rows/columns, `colspan="5"` merges five of the six columns in the totals row. |
 | **Media & links** | `<img>`, `<figure>`, `<figcaption>`, `<a>` | Local images with `alt` text and proportional `width` (`700` group, `70` thumbnails, `180` portraits); figure with caption for `group.jpg`; anchors for pages, `#id` jumps, `mailto:`, `tel:` and safe new-tab external links. |
 | **Forms** | `<form>`, `<fieldset>`, `<legend>`, `<label>`, `<input>`, `<select>`, `<optgroup>`, `<option>`, `<textarea>`, `<button>` | Collects and validates visitor input (`required`, `type="email"`, `minlength`) and groups controls clearly; `id` pairs with `<label for>` while `name` submits the value. |
-| **Frame** | `<iframe>` | Displays `timetable.html` inside `contact.html` with an accessible `title`. |
+| **Frame** | `<iframe>` | Displays `timetable.html` inside `contact.html` with an accessible `title`; fluid `width:100%` with `380px` / `420px` responsive height. |
+| **Presentation** | `style` attribute, `<style>` in `<head>` | Inline colours, cards and fluid sizes, plus `@media` breakpoints, `:focus-visible` outlines, `.table-wrap` overflow scrolling and `prefers-reduced-motion` support — no external `.css` file or JS. |
 | **Entities & comments** | `&amp;`, `&middot;`, `&nbsp;`, `&copy;`, `&mdash;`, `<!-- … -->` | Safely write `&`, `·`, non-breaking spaces, `©`, `—`; comments explain code (like `MEMBER 1 START`) without showing on the page. |
 
 ---
@@ -162,12 +170,12 @@ Open **`Group_M_Portfolio/index.html`** in a browser before starting. Each membe
 
 | Order | Speaker | Show on screen | What to say |
 | :-: | :--- | :--- | :--- |
-| **1** | **Member 1 — Joy Akoli** (Group Leader) | `index.html` top + page-source view (`Ctrl+U`) | *"We are Group M, eight Web Technology 1 students. Our CAT 2 project is a four-page digital group portfolio built purely with HTML5 — no CSS or JavaScript. Every page starts with `<!DOCTYPE html>`, separates invisible metadata in `<head>` from visible content in `<body>`, and uses exactly one `<h1>`."* |
+| **1** | **Member 1 — Joy Akoli** (Group Leader) | `index.html` top + page-source view (`Ctrl+U`) | *"We are Group M, eight Web Technology 1 students. Our CAT 2 project is a four-page digital group portfolio built on semantic HTML5, with inline CSS inside each page for a responsive layout and no JavaScript or external stylesheets. Every page starts with `<!DOCTYPE html>`, separates metadata and the in-page `<style>` block in `<head>` from visible content in `<body>`, and uses exactly one `<h1>`."* |
 | **2** | **Member 2 — Brenda Amondi** (Assistant Leader) | Top menu → click **About** → **Contact** → **Home** | *"We organised each page with semantic HTML5 landmarks: `<header>` for our banner, `<nav>` for the shared menu, `<main>` for unique content, `<section>` for topics, `<article>` for each member profile, `<aside>` for quick feedback, `<footer>` for closing links, and `<address>` for contact details."* |
 | **3** | **Member 3 — Rose Nyabuto** (Secretary) | `about.html` — Mission, jump menu, one profile, footer | *"Our headings run in order from `<h1>` down to `<h6>`: `<h2>` for sections, `<h3>` for subsections and member names, `<h4>` for About Me and Skills, and `<h5>`–`<h6>` in the footer. Our mission uses `<blockquote>`, details use `<br>`, profiles are separated by `<hr>`, and entities like `&amp;` display reserved characters safely."* |
 | **4** | **Member 4 — Samuel Ogachi** (Treasurer) | Home *Group at a Glance* → About *Goals* & *Core Values* | *"We demonstrate all main list types: a description list `<dl>` of `<dt>` terms and `<dd>` descriptions for group facts, an ordered list `<ol>` for our four goals, unordered lists `<ul>` for activities and skills, and nested `<ul>` lists inside `<li>` items for our core values."* |
-| **5** | **Member 5 — Albert Wekesa** (Technical Lead) | Home Membership Directory + `timetable.html` | *"For tabular data we use `<table>` with `border="1"`, `cellpadding="8"` and `cellspacing="0"` so it displays cleanly in pure HTML. Our Membership Directory has a `<caption>` and `<thead>`, `<tbody>` and `<tfoot>` groups; `<th scope="col">` labels its six columns and `scope="row"` labels each member number. In the footer, `colspan="5"` merges five columns for Total Members and the sixth cell holds 8. Our study timetable is a second table."* |
-| **6** | **Member 6 (Humphrey Amuko)** (Media Lead) | Home group photo + thumbnails → *View Profile* → `mailto:` & W3Schools links | *"Our homepage shows one group photo inside `<figure>` and `<figcaption>` from `images/group.jpg`, plus member portraits that are reused in the directory at width 70 and on About at width 180, keeping natural proportions. All 17 images have `alt` text. For links we use internal pages, same-page `#top` and `#member` anchors, cross-page `about.html#memberX` View Profile links, `mailto:`, `tel:`, and external learning links opened safely with `target="_blank"` and `rel='noopener noreferrer'`."* |
+| **5** | **Member 5 — Albert Wekesa** (Technical Lead) | Home Membership Directory + `timetable.html` | *"For tabular data we use `<table>` with `border="1"`, `cellpadding="8"` and `cellspacing="0"`, enhanced with collapsed borders, styled headers and a `.table-wrap` container so all six columns swipe sideways on a phone instead of overflowing the page. Our Membership Directory has a `<caption>` and `<thead>`, `<tbody>` and `<tfoot>` groups; `<th scope="col">` labels its six columns and `scope="row"` labels each member number. In the footer, `colspan="5"` merges five columns for Total Members and the sixth cell holds 8. Our study timetable is a second table."* |
+| **6** | **Member 6 (Humphrey Amuko)** (Media Lead) | Home group photo + thumbnails → *View Profile* → `mailto:` & W3Schools links | *"Our homepage shows one group photo inside `<figure>` and `<figcaption>` from `images/group.jpg`, plus member portraits that are reused in the directory at width 70 and on About at width 180; inline `max-width:100%` and `height:auto` keep them proportional on any screen size. All 17 images have `alt` text. For links we use internal pages, same-page `#top` and `#member` anchors, cross-page `about.html#memberX` View Profile links, `mailto:`, `tel:`, and external learning links opened safely with `target="_blank"` and `rel='noopener noreferrer'`."* |
 | **7** | **Member 7 — Beldine Akoth** (Research Coordinator) | Contact form structure + **Quick Feedback** GET demo | *"Our contact form groups fields with `<fieldset>` and `<legend>` and connects labels to inputs using `for` and `id`, while `name` submits each value. It uses `method="post"` so message details are not placed in the URL. By contrast, our Quick Feedback form uses `method="get"` — when I submit it, notice `?heard_from=…` appear in the address bar."* |
 | **8** | **Member 8 (Alfred Nyongesa)** (Welfare Lead) | Live form validation + `<iframe>` timetable → close | *"The browser validates our form natively: clicking Send with empty fields triggers `required`, `type="email"` checks email format, and `minlength` checks text length; valid entries open an email draft via `mailto:`. Radios share one `name` for a single choice while checkboxes allow several. Finally, `<iframe src="timetable.html">` embeds our fourth page right inside Contact. Thank you — we welcome your questions."* |
 
@@ -175,8 +183,8 @@ Open **`Group_M_Portfolio/index.html`** in a browser before starting. Each membe
 
 ## 8. Quick Class Q&A (Short Answers)
 
-**Q1. Why no CSS or JavaScript?**  
-The CAT 2 objective is to demonstrate fundamental HTML tags and document structure. Keeping it pure HTML proves that structure, links, tables, images, validation and framing all work natively.
+**Q1. How is CSS included, and why no JavaScript or external stylesheet?**  
+All structure, meaning, links, tables, native validation and framing are still pure HTML5. Styling is written directly in each page — `style="…"` attributes for colours, spacing and fluid widths, plus one small `<style>` block in `<head>` for `@media` breakpoints and focus/hover states — so the site is responsive on phones and desktops with zero external files or build steps. JavaScript is unnecessary because HTML5 validation, `mailto:` forms and `<iframe>` already work natively.
 
 **Q2. Difference between `<head>` and `<header>`?**  
 `<head>` holds invisible page metadata (charset, viewport, description, `<title>`). `<header>` is visible content inside `<body>` containing our title and menu.
@@ -188,7 +196,7 @@ Void elements have no closing tag: `<meta>`, `<img>`, `<input>`, `<br>` and `<hr
 `id` uniquely identifies a control for `<label for="…">` and anchors; `name` is the key sent when the form is submitted (and groups radio buttons).
 
 **Q5. Radio buttons vs checkboxes?**  
-Radios sharing `name="Sender_Type"` allow **one** choice; checkboxes (`name="Interest"`) allow **multiple** choices.
+Radios sharing `name="Sender_Type"` allow **one** choice; checkboxes allow **multiple** choices (each of ours has a distinct `name` such as `Interest_Web_Design` so submissions and validators stay unambiguous).
 
 **Q6. `GET` vs `POST` in our two forms?**  
 `GET` appends answers to the URL (`contact.html?heard_from=Classmate`) — visible and bookmarkable. `POST` sends data in the request body instead of the URL — used for our contact message.
@@ -209,4 +217,4 @@ HTML5 attributes (`required`, `type="email"`, `minlength`) validate first; then 
 
 ## 9. 30-Second Closing Summary
 
-> "In summary, Group M's portfolio meets every CAT 2 requirement using clean, semantic HTML5: four linked pages, logical `<h1>`–`<h6>` headings, four kinds of lists, two well-structured tables including our six-column member directory, two working forms with native validation, an embedded study-timetable `<iframe>`, and a group photo plus member portraits with internal, anchor, email, phone and external links — all running directly in the browser with no dependencies."
+> "In summary, Group M's portfolio meets every CAT 2 requirement using clean, semantic HTML5: four linked pages, logical `<h1>`–`<h6>` headings, four kinds of lists, two well-structured tables including our six-column member directory, two working forms with native validation, an embedded study-timetable `<iframe>`, and a group photo plus member portraits with internal, anchor, email, phone and external links — styled responsively with inline CSS so images, tables, forms and the timetable adapt from phone to desktop, all running directly in the browser with no external dependencies."

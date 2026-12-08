@@ -1,7 +1,7 @@
 # Group M — Teammate Guide & HTML Tag Walkthrough
 
 **Unit:** Web Technology 1 · CAT 2 (*My Digital Portfolio*)  
-**Website folder to submit:** `Group_M_Portfolio/` (4 HTML pages + `images/` folder — pure HTML only)  
+**Website folder to submit:** `Group_M_Portfolio/` (4 HTML pages with inline CSS + `images/` folder — no external CSS or JS)  
 **Purpose of this file:** Show every member what to edit (names, registration numbers, photos) and explain **every HTML tag used in our website and where it appears**, so anyone on the team can explain the code confidently.
 
 > This guide stays **outside** `Group_M_Portfolio/` and is **only for your team**. Submit **only** the `Group_M_Portfolio/` folder once you replace names and photos.
@@ -31,7 +31,7 @@ Everything in the repository is organised like this:
 
 ```text
 group4_rambs_assignment/
-├── Group_M_Portfolio/          # ✅ SUBMIT ONLY THIS FOLDER (complete pure-HTML website)
+├── Group_M_Portfolio/          # ✅ SUBMIT ONLY THIS FOLDER (complete HTML website + inline CSS)
 │   ├── index.html              # Homepage
 │   ├── about.html              # About Group M & 8 member profiles
 │   ├── contact.html            # Contacts, interests, iframe timetable & forms
@@ -68,10 +68,10 @@ The fastest way is **Find and Replace** in VS Code:
 | 4 | Already set: **Samuel Ogachi** | `SIT/B/01-60213/2026` | `member4@example.com` *(update email)* | Treasurer |
 | 5 | Already set: **Albert Wekesa** | `SIT/B/01-60123/2026` | `albertnamasaka73@gmail.com` | Technical Lead |
 | 6 | Already set: **Humphrey Amuko** | `SIT/B/01-60122/2026` | `humphreybruton9@gmail.com` | Communications & Media Lead |
-| 7 | Already set: **Beldine Akoth** | `SIT/B/01-60122/2026` *(confirm — matches #6)* | `member7@example.com` *(update email)* | Research Coordinator |
+| 7 | Already set: **Beldine Akoth** | `[Confirm Reg No.]` *(awaiting her number)* | `member7@example.com` *(update email)* | Research Coordinator |
 | 8 | Already set: **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About: `SIT/B/01-60173/2026` — confirm)* | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
 
-All **8 member names and registration numbers are now filled** across Home, About and Contact. Still update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]`, bios/skills, and confirm Rose's (`01-60099` vs `01-60100`), Beldine's (`01-60122` currently same as Humphrey) and Alfred's (`BIT/` vs `SIT/`) registration numbers.
+All **8 member names** are filled across Home, About and Contact, and no two members share a registration number. Still update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]`, bios/skills, fill Beldine's `[Confirm Reg No.]`, and confirm Rose's (`01-60099` vs `01-60100`) and Alfred's (`BIT/` vs `SIT/`) registration numbers.
 
 ### 2.2 Personal Bios & Skills (`about.html`)
 
@@ -88,7 +88,7 @@ Each member's profile is marked with comments in `about.html`:
 
 | Placeholder | Where it appears | Replace with |
 | :--- | :--- | :--- |
-| `Masinde Muliro University of Sciance and Technology` | Header of `index.html`, `about.html`, `contact.html`; group facts on `index.html`; `address` on `contact.html` | Your university/college name |
+| `Masinde Muliro University of Science and Technology` | Header of `index.html`, `about.html`, `contact.html`; group facts on `index.html`; `address` on `contact.html` | Your university/college name |
 | `[Lecturer Name]` | `index.html` (*Group at a Glance*) | Your lecturer's name |
 | `groupm@example.com` | `contact.html` (`mailto:` link and form `action`) | Group leader's real email |
 | `+254 700 000 000` / `tel:+254700000000` | `contact.html` | Leader's phone (`tel:` must have **no spaces**, e.g. `tel:+254712345678`) |
@@ -276,7 +276,7 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 | Tag / Attribute | Purpose |
 | :--- | :--- |
 | `<table>` | Container for rows and columns of tabular data. |
-| `border="1"` | Draws visible grid lines around cells in pure HTML (without CSS). |
+| `border="1"` | HTML fallback for visible grid lines; refined by the in-page table styles (`border-collapse: collapse`, subtle `#cbd7e6` cell borders). |
 | `cellpadding="8"` / `cellspacing="0"` | `cellpadding` = space **inside** each cell around text; `cellspacing` = gap **between** cells (`0` joins borders). |
 | `<caption>` | Accessible title displayed directly above the table. |
 | `<thead>` / `<tbody>` / `<tfoot>` | Groups header rows, body data rows, and footer summary row. |
@@ -291,7 +291,7 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 
 | Tag | Attributes we use | Where it appears |
 | :--- | :--- | :--- |
-| `<img>` | `src` (file path), `alt` (alternative text for screen readers / broken images), `width` (display width in pixels: `700` for group photo, `70` for homepage thumbnails, `180` for About profiles) | 17 images total: `images/group.jpg` on Home; `images/member1.jpg` … `Alfred.jpg` on Home and About |
+| `<img>` | `src` (file path), `alt` (alternative text for screen readers / broken images), `width` (HTML width hint: `700` for group photo, `70` for homepage thumbnails, `180` for About profiles) + inline `style` (`max-width:100%; height:auto`) so images shrink fluidly on narrow screens | 17 images total: `images/group.jpg` on Home; `images/member1.jpg` … `Alfred.jpg` on Home and About |
 | `<figure>` + `<figcaption>` | Wraps an image together with its visible caption | Group photo on `index.html` (lines ~34–38) |
 
 `<img>` is a **void element** (no `</img>`). Paths like `images/member1.jpg` are **relative paths** — they start from the folder containing `index.html` and look inside `images/`.
@@ -335,8 +335,8 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 | `<input type="email">` | Email Address (`required`) | Browser checks for a valid `@` email format |
 | `<input type="tel">` | Phone Number (optional) | Telephone field (shows number keypad on phones) |
 | `<input type="radio">` | `name="Sender_Type"` (Student / Lecturer / Collaborator / Other) | **Only one** option selectable because all share the same `name`; `checked` pre-selects *Student* |
-| `<input type="checkbox">` | `name="Interest"` (Web Design, Group Study, Project Collaboration, Tech Events) | **Multiple** options can be ticked |
-| `<select>` + `<optgroup>` + `<option>` | Recipient dropdown grouped into *General* and *Individual Members*; Quick Feedback dropdown | Drop-down list; `value` is what gets submitted; `selected` sets the default option |
+| `<input type="checkbox">` | `name="Interest_Web_Design"`, `Interest_Group_Study`, `Interest_Project_Collaboration`, `Interest_Tech_Events` | **Multiple** options can be ticked; unique `name`s keep plain-text email output clear and avoid duplicate-name warnings |
+| `<select>` + `<optgroup>` + `<option>` | Recipient dropdown grouped into *General* and *Individual Members* (real names, with each member's email in `value`); Quick Feedback dropdown | Drop-down list; `value` is what gets submitted; `selected` sets the default option |
 | `<textarea rows="6" cols="50">` | Message (`required minlength="10"`) | Multi-line message box (`rows` = height in lines, `cols` = width in characters); requires closing `</textarea>` |
 | `<button type="submit">` | *Send Message* / *Submit* | Validates required fields, then submits the form |
 | `<button type="reset">` | *Clear Form* | Clears typed input back to defaults |
@@ -350,10 +350,32 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 ```
 
 - **`<iframe>` (inline frame)** displays one complete HTML page (`timetable.html`) **inside another page** (`contact.html`).
-- `src` = page to embed; `title` = accessible name for screen readers; `width` / `height` = frame size in pixels.
+- `src` = page to embed; `title` = accessible name for screen readers; `width` / `height` = HTML size hints. In our page, inline `style="width:100%; max-width:100%"` + `.timetable-frame` make the frame fluid (`380px` tall on desktop, `420px` on phones).
 - `<iframe>` has a separate closing `</iframe>`.
 - Old `<frameset>`/`<frame>` tags are **obsolete in HTML5**; `<iframe>` is the modern frame element.
 - We embed our own local `timetable.html` so the frame works offline (many external sites block embedding for security).
+
+---
+
+### Bonus Walkthrough — Inline CSS & Responsive Design (No External `.css`, No JS)
+
+Every page still works from its original semantic HTML tags and attributes. Styling lives **inside each `.html` file** in two places:
+1. **Inline `style="…"` attributes** on elements (colours, borders, rounded corners, shadows, spacing with `clamp()`, and fluid widths such as `width:100%; max-width:700px; height:auto`).
+2. **One small `<style>` block in `<head>`** for the things a `style="…"` attribute cannot express: `@media` breakpoints, `:hover` / `:focus-visible` states, `box-sizing: border-box`, zebra table rows, flex wrapping, and desktop-only portrait floating.
+
+| Responsive technique | Where it is used | What it prevents on a phone |
+| :--- | :--- | :--- |
+| `<meta name="viewport" content="width=device-width, initial-scale=1.0">` | `<head>` of all 4 pages | Stops mobile browsers from zooming out to a tiny desktop canvas |
+| Fluid container (`max-width:980px; margin:0 auto`) + `clamp()` padding/headings | `<header>`, `<main>`, sections, `<footer>` | Content centres on wide monitors and breathes comfortably on small screens |
+| `max-width:100%; height:auto` on `<img>` | `group.jpg` (`700`) and About portraits (`180`) | Images scale down with their container without distortion |
+| `.table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch }` + mobile `min-width` | Home Membership Directory (`620px`) & Study Timetable (`470px`) under `700px` | Keeps all 6 columns and `colspan="5"` intact; table swipes sideways instead of breaking page width |
+| `fieldset { min-width:0 }` + `width:100%; max-width:480px` inputs / `max-width:100%` select & textarea | Contact form (`size="40"`, `cols="50"`) | Overrides `<fieldset>`'s default `min-content` width so long inputs never overflow |
+| `.site-nav` & `.choice-list` flex wrap + `min-height:42–44px` buttons | Top menu, radio/checkbox chips, form buttons | Tap-friendly targets that wrap onto multiple rows instead of squeezing |
+| `.facts-grid` two-column CSS grid → one column under `520px` | Home *Group at a Glance* (`<dl>`) | Labels and values stack cleanly on narrow phones |
+| `.profile-card` (`display:flow-root`) + portrait float only `≥641px` | About member `<article>` cards | Side-by-side photo & bio on desktop, stacked card on mobile with no float spill |
+| `.timetable-frame` fluid `width:100%`, `380px` → `420px` height under `640px` | Embedded `timetable.html` | Frame fits Contact's width; embedded page applies its own mobile rules inside the frame |
+
+**Do not** delete `width`, `border`, `cellpadding` or `colspan` attributes when editing text/photos — they document the HTML requirements, while CSS only enhances presentation.
 
 ---
 
@@ -398,13 +420,13 @@ Put the inner `<ul>` or `<ol>` **inside an `<li>`** before closing that `</li>` 
 `<th>` is a header cell; `<td>` is a data cell. `scope="col"` / `scope="row"` tells screen readers whether a header labels a column or row. `colspan="5"` stretches one cell across five columns (our *Total Members* footer cell).
 
 **Q8. Why are `border`, `cellpadding` and `cellspacing` on `<table>`?**  
-In a pure-HTML assignment without CSS, `border="1"` shows table grid lines, `cellpadding="8"` adds breathing room inside cells, and `cellspacing="0"` removes gaps between cell borders. (In larger production sites, CSS handles these styles.)
+`border="1"`, `cellpadding="8"` and `cellspacing="0"` keep the table readable even as plain HTML attributes and show the required table attributes directly in source. On top of them, our inline CSS / `<style>` rules set `border-collapse: collapse`, padding, header colours and zebra rows for a cleaner look, while `.table-wrap` lets wide tables scroll sideways on phones.
 
 **Q9. Difference between `id` and `name` on form inputs?**  
 `id` uniquely identifies an element on the page for `<label for="…">` and anchor links. `name` is the key used when form data is submitted (and groups radio buttons).
 
 **Q10. Radio buttons vs checkboxes?**  
-Radio buttons sharing `name="Sender_Type"` allow **only one** selection. Checkboxes (`name="Interest"`) are independent and allow **multiple** selections.
+Radio buttons sharing `name="Sender_Type"` allow **only one** selection. Checkboxes (`Interest_Web_Design`, `Interest_Group_Study`, etc.) are independent and allow **multiple** selections.
 
 **Q11. `method="get"` vs `method="post"` in your site?**  
 `get` appends answers to the URL after `?` (our *Quick Feedback* form shows `?heard_from=Classmate`). `post` sends data in the request body instead of the URL (our main *Contact Form*).
@@ -423,16 +445,22 @@ HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields i
 
 ---
 
+**Q16. How did you make the site responsive without an external stylesheet or JavaScript?**  
+Each page keeps its HTML structure and uses inline `style` attributes for fluid sizing (`width:100%`, `max-width`, `height:auto`, `clamp()`), plus an in-page `<style>` block for `@media` queries: navigation and option chips wrap with flexbox, tables scroll inside `.table-wrap`, form controls fill their fieldsets (`min-width:0`), and the `<iframe>` scales to `width:100%`.
+
+---
+
 ## 8. Final Checklist Before Submission
 
 - [x] Search `Group_M_Portfolio/*.html` for `[Member` → **0 results** (all 8 names entered).
-- [x] Search `Group_M_Portfolio/*.html` for `REG/2026/` → **0 results** (all 8 registration numbers entered; confirm Rose, Beldine & Alfred below).
-- [ ] Confirm Rose (`SIT/B/01-60099/2026` vs `01-60100`) and Beldine (`SIT/B/01-60122/2026` currently same as Humphrey) registration numbers.
-- [ ] `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
+- [x] Search `Group_M_Portfolio/*.html` for `REG/2026/` → **0 results**; no two members share a reg number.
+- [ ] Replace Beldine's `[Confirm Reg No.]` with her real number; confirm Rose (`SIT/B/01-60099/2026` vs `01-60100`).
+- [ ] `Masinde Muliro University of Science and Technology`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
 - [ ] `groupm@example.com`, `member1@example.com` … `member8@example.com`, and phone number updated in `contact.html` (and `about.html`).
 - [ ] Real `group.jpg` and `member1.jpg` … `Alfred.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).
 - [ ] Open `Group_M_Portfolio/index.html` and click every menu link, all 8 *View Profile* links, and *Back to top*.
 - [ ] Scroll `contact.html` to confirm the timetable appears inside the `<iframe>`.
+- [x] Responsive layout: fluid images, wrapping menu/chips, `min-width:0` fieldsets, full-width inputs/select/textarea, fluid `<iframe>`, and `.table-wrap` sideways scroll on screens under `700px` (no external `.css` or JS).
 - [ ] Test the contact form: empty submit shows validation; valid submit opens email app.
 - [ ] Alfred (Member 8) confirms his registration prefix (`BIT/B/01-60173/2026` on Home vs `SIT/B/01-60173/2026` on About) so both pages match.
 - [ ] Merge final changes to `main` → confirm your **Vercel** site redeploys from `Group_M_Portfolio/`.

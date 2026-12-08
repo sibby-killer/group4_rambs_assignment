@@ -1,6 +1,6 @@
 # Group M — Digital Portfolio (Web Technology 1 · CAT 2)
 
-A complete **pure HTML** group portfolio website for **8 members** — no CSS, no JavaScript, no installation and no internet needed to view it.
+A complete **HTML5 group portfolio website for 8 members**, styled with **inline CSS** (`style="…"` attributes plus a small in-page `<style>` block for `@media` rules) and **responsive on phones, tablets and desktops** — no external CSS files, no JavaScript, no installation and no internet needed to view it.
 
 ## 🌐 Live Website (Vercel)
 
@@ -31,8 +31,8 @@ Open **`Group_M_Portfolio/`** and double-click **`index.html`** in any browser.
 
 ## Before Submitting — Edit Details & Drop Photos
 
-1. **Names & registration numbers:** All **8** filled — **#1 Joy Akoli**, **#2 Brenda Amondi**, **#3 Rose Nyabuto**, **#4 Samuel Ogachi**, **#5 Albert Wekesa**, **#6 Humphrey Amuko**, **#7 Beldine Akoth**, **#8 Alfred Nyongesa**. Update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]` & bios; confirm Rose's (`01-60099` vs `01-60100`), Beldine's (`01-60122` currently same as Humphrey), and Alfred's (`BIT/` vs `SIT/`) registration numbers.
-3. **Group details:** Replace `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, `[Degree Programme]`, `groupm@example.com`, `+254 700 000 000`, and `member1@example.com` … `member8@example.com`.
+1. **Names & registration numbers:** All **8** filled — **#1 Joy Akoli**, **#2 Brenda Amondi**, **#3 Rose Nyabuto**, **#4 Samuel Ogachi**, **#5 Albert Wekesa**, **#6 Humphrey Amuko**, **#7 Beldine Akoth**, **#8 Alfred Nyongesa**. Update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]` & bios; fill Beldine's `[Confirm Reg No.]` (duplicate of Humphrey's removed), and confirm Rose's (`01-60099` vs `01-60100`) and Alfred's (`BIT/` vs `SIT/`) registration numbers.
+3. **Group details:** University name (`Masinde Muliro University of Science and Technology`) and location (`Kakamega, Kenya`) are set; still replace `[Degree Programme]`, `groupm@example.com`, `+254 700 000 000`, and `member1@example.com` … `member4@example.com` / `member7@example.com`, and confirm lecturer spelling (`Dr.Rambim` on Home).
 4. **Photos:** Drop real photos into **`Group_M_Portfolio/images/`** and overwrite the placeholders using these **exact lowercase `.jpg` names** (no HTML edits needed):
    - Group photo → `group.jpg` *(currently an anime group stand-in — overwrite with your real group photo anytime)*
    - Members 1–8 → `member1.jpg`, `member2.jpg`, `member3.jpg`, `member4.jpg` *(anime stand-ins for Joy, Brenda, Rose & Samuel)*, `albert.jpg` *(Albert's real photo)*, `Spydah.jpg` *(Humphrey's real photo)*, `member7.jpg` *(anime stand-in for Beldine — Ochaco Uraraka)*, `Alfred.jpg` *(Alfred's real photo)*

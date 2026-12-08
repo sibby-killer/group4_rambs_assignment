@@ -5,15 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Group M weekly study timetable.">
   <title>Group M | Weekly Study Timetable</title>
+  <!-- Inline style attributes set colours, spacing and fluid sizes; this in-page
+       <style> block adds hover/focus states and @media rules that style="" cannot express.
+       No external stylesheet and no JavaScript are used. -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+    }
+    body { overflow-wrap: break-word; }
+    img { max-width: 100%; height: auto; }
+    p, li, dd, dt, td, th, address, figcaption { overflow-wrap: anywhere; }
+    a { color: #0b57a4; text-underline-offset: 2px; }
+    a:hover { color: #083d75; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid #d97706; outline-offset: 2px;
+    }
+    button:hover { filter: brightness(0.94); }
+    button:active { filter: brightness(0.88); }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .site-nav a {
+      display: inline-flex; align-items: center; min-height: 42px; padding: 8px 14px;
+      border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.38);
+      background: rgba(255, 255, 255, 0.14); color: #ffffff; text-decoration: none; font-weight: 500;
+    }
+    .site-nav a:hover, .site-nav a:focus-visible { background: rgba(255, 255, 255, 0.24); color: #ffffff; }
+    .site-nav a[aria-current="page"] { background: #ffffff; color: #16294d; font-weight: 700; }
+    .table-wrap table { margin: 0; border: 0; }
+    .table-wrap th, .table-wrap td { border: 1px solid #cbd7e6; padding: 8px 10px; text-align: left; vertical-align: middle; }
+    .table-wrap thead th { background: #16294d; color: #ffffff; border-color: #16294d; white-space: nowrap; }
+    .table-wrap th[scope="row"] { background: #eef4fc; color: #16294d; }
+    .table-wrap tbody tr:nth-child(even) td { background: #f7fafd; }
+    .table-wrap tbody tr:hover td, .table-wrap tbody tr:hover th[scope="row"] { background: #e8f1fc; }
+    .table-wrap tfoot td { background: #e3edf9; color: #16294d; }
+    .swipe-hint { display: none; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 4px 20px; padding-left: 18px; margin: 8px 0; }
+    .schedule-table th[scope="row"] { white-space: nowrap; }
+    @media (max-width: 700px) {
+      .site-nav a { flex: 1 1 auto; justify-content: center; text-align: center; }
+      .swipe-hint { display: block; margin: 0 0 8px; color: #475569; }
+      .table-wrap .schedule-table { min-width: 470px; }
+    }
+  </style>
 </head>
-<body>
+<body style="margin:0; padding:0 16px 24px; font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size:16px; line-height:1.6; color:#1f2937; background:#eef2f7;">
 
-  <main>
-    <h1>Group M Study Timetable</h1>
-    <p>Our regular peer-learning sessions for the semester:</p>
+  <main style="max-width:860px; margin:12px auto; padding:clamp(14px, 3vw, 24px); background:#ffffff; border:1px solid #dfe7f2; border-radius:12px; box-shadow:0 1px 3px rgba(15,35,65,.05);">
+    <h1 style="margin:0 0 6px; color:#16294d; font-size:clamp(1.3rem, 3.5vw, 1.75rem); line-height:1.25;">Group M Study Timetable</h1>
+    <p style="margin:0 0 14px; color:#475569;">Our regular peer-learning sessions for the semester:</p>
+
+    <p class="swipe-hint"><small>Swipe the table sideways on a small screen &rarr;</small></p>
+    <div class="table-wrap" style="width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; border-radius:10px; border:1px solid #cbd7e6;">
 
     <!-- EDIT: Adjust days, times and venues to match your group's real schedule -->
-    <table border="1" cellpadding="6" cellspacing="0">
+    <table class="schedule-table" border="1" cellpadding="6" cellspacing="0" style="width:100%; border-collapse:collapse; background:#ffffff; font-size:0.95rem;">
       <thead>
         <tr>
           <th scope="col">Day</th>
@@ -49,8 +95,9 @@
         </tr>
       </tbody>
     </table>
+    </div>
 
-    <p>
+    <p style="margin:14px 0 0;">
       <a href="index.html">Group M Home</a> &middot;
       <a href="timetable.html" target="_blank" rel="noopener">Open in new tab</a>
     </p>

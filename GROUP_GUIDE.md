@@ -68,10 +68,10 @@ The fastest way is **Find and Replace** in VS Code:
 | 4 | Already set: **Samuel Ogachi** | `SIT/B/01-60213/2026` | `member4@example.com` *(update email)* | Treasurer |
 | 5 | Already set: **Albert Wekesa** | `SIT/B/01-60123/2026` | `albertnamasaka73@gmail.com` | Technical Lead |
 | 6 | Already set: **Humphrey Amuko** | `SIT/B/01-60122/2026` | `humphreybruton9@gmail.com` | Communications & Media Lead |
-| 7 | Already set: **Beldine Akoth** | `SIT/B/01-60122/2026` *(confirm — matches #6)* | `member7@example.com` *(update email)* | Research Coordinator |
+| 7 | Already set: **Beldine Akoth** | `[Confirm Reg No.]` *(awaiting her number)* | `member7@example.com` *(update email)* | Research Coordinator |
 | 8 | Already set: **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About: `SIT/B/01-60173/2026` — confirm)* | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
 
-All **8 member names and registration numbers are now filled** across Home, About and Contact. Still update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]`, bios/skills, and confirm Rose's (`01-60099` vs `01-60100`), Beldine's (`01-60122` currently same as Humphrey) and Alfred's (`BIT/` vs `SIT/`) registration numbers.
+All **8 member names** are filled across Home, About and Contact, and no two members share a registration number. Still update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]`, bios/skills, fill Beldine's `[Confirm Reg No.]`, and confirm Rose's (`01-60099` vs `01-60100`) and Alfred's (`BIT/` vs `SIT/`) registration numbers.
 
 ### 2.2 Personal Bios & Skills (`about.html`)
 
@@ -335,8 +335,8 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 | `<input type="email">` | Email Address (`required`) | Browser checks for a valid `@` email format |
 | `<input type="tel">` | Phone Number (optional) | Telephone field (shows number keypad on phones) |
 | `<input type="radio">` | `name="Sender_Type"` (Student / Lecturer / Collaborator / Other) | **Only one** option selectable because all share the same `name`; `checked` pre-selects *Student* |
-| `<input type="checkbox">` | `name="Interest"` (Web Design, Group Study, Project Collaboration, Tech Events) | **Multiple** options can be ticked |
-| `<select>` + `<optgroup>` + `<option>` | Recipient dropdown grouped into *General* and *Individual Members*; Quick Feedback dropdown | Drop-down list; `value` is what gets submitted; `selected` sets the default option |
+| `<input type="checkbox">` | `name="Interest_Web_Design"`, `Interest_Group_Study`, `Interest_Project_Collaboration`, `Interest_Tech_Events` | **Multiple** options can be ticked; unique `name`s keep plain-text email output clear and avoid duplicate-name warnings |
+| `<select>` + `<optgroup>` + `<option>` | Recipient dropdown grouped into *General* and *Individual Members* (real names, with each member's email in `value`); Quick Feedback dropdown | Drop-down list; `value` is what gets submitted; `selected` sets the default option |
 | `<textarea rows="6" cols="50">` | Message (`required minlength="10"`) | Multi-line message box (`rows` = height in lines, `cols` = width in characters); requires closing `</textarea>` |
 | `<button type="submit">` | *Send Message* / *Submit* | Validates required fields, then submits the form |
 | `<button type="reset">` | *Clear Form* | Clears typed input back to defaults |
@@ -404,7 +404,7 @@ In a pure-HTML assignment without CSS, `border="1"` shows table grid lines, `cel
 `id` uniquely identifies an element on the page for `<label for="…">` and anchor links. `name` is the key used when form data is submitted (and groups radio buttons).
 
 **Q10. Radio buttons vs checkboxes?**  
-Radio buttons sharing `name="Sender_Type"` allow **only one** selection. Checkboxes (`name="Interest"`) are independent and allow **multiple** selections.
+Radio buttons sharing `name="Sender_Type"` allow **only one** selection. Checkboxes (`Interest_Web_Design`, `Interest_Group_Study`, etc.) are independent and allow **multiple** selections.
 
 **Q11. `method="get"` vs `method="post"` in your site?**  
 `get` appends answers to the URL after `?` (our *Quick Feedback* form shows `?heard_from=Classmate`). `post` sends data in the request body instead of the URL (our main *Contact Form*).
@@ -426,8 +426,8 @@ HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields i
 ## 8. Final Checklist Before Submission
 
 - [x] Search `Group_M_Portfolio/*.html` for `[Member` → **0 results** (all 8 names entered).
-- [x] Search `Group_M_Portfolio/*.html` for `REG/2026/` → **0 results** (all 8 registration numbers entered; confirm Rose, Beldine & Alfred below).
-- [ ] Confirm Rose (`SIT/B/01-60099/2026` vs `01-60100`) and Beldine (`SIT/B/01-60122/2026` currently same as Humphrey) registration numbers.
+- [x] Search `Group_M_Portfolio/*.html` for `REG/2026/` → **0 results**; no two members share a reg number.
+- [ ] Replace Beldine's `[Confirm Reg No.]` with her real number; confirm Rose (`SIT/B/01-60099/2026` vs `01-60100`).
 - [ ] `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
 - [ ] `groupm@example.com`, `member1@example.com` … `member8@example.com`, and phone number updated in `contact.html` (and `about.html`).
 - [ ] Real `group.jpg` and `member1.jpg` … `Alfred.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).

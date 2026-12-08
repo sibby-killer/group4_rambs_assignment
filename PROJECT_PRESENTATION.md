@@ -32,7 +32,7 @@ Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser 
 | 4 | **Samuel Ogachi** | `SIT/B/01-60213/2026` | Treasurer |
 | 5 | **Albert Wekesa** | `SIT/B/01-60123/2026` | Technical Lead |
 | 6 | **Humphrey Amuko** | `SIT/B/01-60122/2026` | Communications & Media Lead |
-| 7 | **Beldine Akoth** | `SIT/B/01-60122/2026` *(confirm — matches #6 on `main`)* | Research Coordinator |
+| 7 | **Beldine Akoth** | `[Confirm Reg No.]` *(awaiting her number — removed copy of #6's)* | Research Coordinator |
 | 8 | **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About page: `SIT/B/01-60173/2026` — confirm prefix)* | Social & Welfare Coordinator |
 
 ---
@@ -89,7 +89,7 @@ Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser 
 - **Shared Interests (`<ul>`):** Web design, hackathons, AI & data science, cybersecurity, and hobbies.
 - **Websites We Learn From:** External links to W3Schools, MDN Web Docs and freeCodeCamp using `target="_blank"` with `rel="noopener noreferrer"`.
 - **Weekly Study Timetable (`<iframe>`):** Embeds our fourth page, `timetable.html`, directly inside `contact.html`, with an *Open timetable in a new tab* link.
-- **Send Us a Message (`<form method="post">`):** Two `<fieldset>` groups (*Your Details* and *Your Message*) with labels, text/email/tel inputs, grouped `<select>` recipient list (`<optgroup>`), radio buttons, checkboxes, subject, `<textarea>`, and **Send** / **Clear** buttons, plus a `<small>` note explaining email delivery.
+- **Send Us a Message (`<form method="post">`):** Two `<fieldset>` groups (*Your Details* and *Your Message*) with labels, text/email/tel inputs, grouped `<select>` recipient list (`<optgroup>`) showing each member's real name and email, radio buttons, uniquely named checkboxes, subject, `<textarea>`, and **Send** / **Clear** buttons, plus `<small>` notes explaining email delivery.
 - **Quick Feedback (`<aside>` + `<form method="get">`):** Small *How did you hear about Group M?* form that shows its answer in the URL query string.
 
 ### 3.4 `timetable.html` — Weekly Study Timetable (Embedded Page)
@@ -117,7 +117,7 @@ All pictures are local files inside `Group_M_Portfolio/images/`:
 ### 4.3 Contact Form Without a Backend (Pure HTML)
 - **Built-in HTML5 validation:** `required` blocks empty mandatory fields, `type="email"` checks for `@` format, and `minlength` checks minimum text length (`2` for full name, `10` for the message) — all handled by the browser without JavaScript.
 - **Sending:** Once valid, `action="mailto:groupm@example.com"` with `method="post"` and `enctype="text/plain"` opens the visitor's email application with their answers formatted as plain text ready to send.
-- **Radio vs checkbox:** The four *I am a* radios share `name="Sender_Type"`, so **only one** can be picked; the interest checkboxes (`name="Interest"`) allow **multiple** selections.
+- **Radio vs checkbox:** The four *I am a* radios share `name="Sender_Type"`, so **only one** can be picked; the interest checkboxes allow **multiple** selections and each has its own `name` (`Interest_Web_Design`, `Interest_Group_Study`, `Interest_Project_Collaboration`, `Interest_Tech_Events`) so every ticked topic submits as a clear readable line without duplicate-name warnings.
 - **GET comparison:** The *Quick Feedback* form uses `method="get"` on `contact.html`, so submitting appends `?heard_from=Classmate` to the address bar — a live visual contrast with `post`.
 
 ### 4.4 Embedded Frame (`<iframe>`)
@@ -188,7 +188,7 @@ Void elements have no closing tag: `<meta>`, `<img>`, `<input>`, `<br>` and `<hr
 `id` uniquely identifies a control for `<label for="…">` and anchors; `name` is the key sent when the form is submitted (and groups radio buttons).
 
 **Q5. Radio buttons vs checkboxes?**  
-Radios sharing `name="Sender_Type"` allow **one** choice; checkboxes (`name="Interest"`) allow **multiple** choices.
+Radios sharing `name="Sender_Type"` allow **one** choice; checkboxes allow **multiple** choices (each of ours has a distinct `name` such as `Interest_Web_Design` so submissions and validators stay unambiguous).
 
 **Q6. `GET` vs `POST` in our two forms?**  
 `GET` appends answers to the URL (`contact.html?heard_from=Classmate`) — visible and bookmarkable. `POST` sends data in the request body instead of the URL — used for our contact message.

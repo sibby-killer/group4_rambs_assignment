@@ -68,7 +68,7 @@ The fastest way is **Find and Replace** in VS Code:
 | 4 | Already set: **Samuel Ogachi** | `SIT/B/01-60213/2026` | `member4@example.com` *(update email)* | Treasurer |
 | 5 | Already set: **Albert Wekesa** | `SIT/B/01-60123/2026` | `albertnamasaka73@gmail.com` | Technical Lead |
 | 6 | Already set: **Humphrey Amuko** | `SIT/B/01-60122/2026` | `humphreybruton9@gmail.com` | Communications & Media Lead |
-| 7 | Already set: **Beldine Okoth** | `SIT/B/01-60122/2026` *(confirm — matches #6)* | `member7@example.com` *(update email)* | Research Coordinator |
+| 7 | Already set: **Beldine Akoth** | `SIT/B/01-60122/2026` *(confirm — matches #6)* | `member7@example.com` *(update email)* | Research Coordinator |
 | 8 | Already set: **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About: `SIT/B/01-60173/2026` — confirm)* | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
 
 All **8 member names and registration numbers are now filled** across Home, About and Contact. Still update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]`, bios/skills, and confirm Rose's (`01-60099` vs `01-60100`), Beldine's (`01-60122` currently same as Humphrey) and Alfred's (`BIT/` vs `SIT/`) registration numbers.
@@ -99,7 +99,7 @@ Each member's profile is marked with comments in `about.html`:
 
 ## 3. Adding Real Photos (`Group_M_Portfolio/images/` Folder)
 
-The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **You do NOT need to edit any `<img>` code** — just overwrite the files with real photos using the **exact same file names**. Members 1–4, Member 7 (`member7.jpg`) and `group.jpg` currently contain placeholder/anime stand-in images you can overwrite anytime; Albert (`albert.jpg`), Humphrey (`Spydah.jpg`) and Alfred (`Alfred.jpg`) already use their real photos.
+The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **You do NOT need to edit any `<img>` code** — just overwrite the files with real photos using the **exact same file names**. Members 1–4, Member 7 (`member7.jpg`, Ochaco Uraraka stand-in) and `group.jpg` currently contain anime stand-in images you can overwrite anytime; Albert (`albert.jpg`), Humphrey (`Spydah.jpg`) and Alfred (`Alfred.jpg`) already use their real photos.
 
 ### 3.1 Exact File Names to Use
 

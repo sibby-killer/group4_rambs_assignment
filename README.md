@@ -31,11 +31,11 @@ Open **`Group_M_Portfolio/`** and double-click **`index.html`** in any browser.
 
 ## Before Submitting — Edit Details & Drop Photos
 
-1. **Names & registration numbers:** Filled for **#1 Joy Akoli**, **#2 Brenda Amondi**, **#3 Rose Nyabuto**, **#4 Samuel Ogachi**, **#6 Humphrey Amuko** and **#8 Alfred Nyongesa**. Only **#5 & #7** still have `[Member X Full Name]` / `REG/2026/00X` placeholders. Update personal emails (`member1@example.com`…), `[Degree Programme]` & bios; confirm Alfred's `BIT/` vs `SIT/` prefix on Home vs About.
+1. **Names & registration numbers:** All **8** filled — **#1 Joy Akoli**, **#2 Brenda Amondi**, **#3 Rose Nyabuto**, **#4 Samuel Ogachi**, **#5 Albert Wekesa**, **#6 Humphrey Amuko**, **#7 Beldine Okoth**, **#8 Alfred Nyongesa**. Update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]` & bios; confirm Rose's (`01-60099` vs `01-60100`), Beldine's (`01-60122` currently same as Humphrey), and Alfred's (`BIT/` vs `SIT/`) registration numbers.
 3. **Group details:** Replace `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, `[Degree Programme]`, `groupm@example.com`, `+254 700 000 000`, and `member1@example.com` … `member8@example.com`.
 4. **Photos:** Drop real photos into **`Group_M_Portfolio/images/`** and overwrite the placeholders using these **exact lowercase `.jpg` names** (no HTML edits needed):
    - Group photo → `group.jpg` *(currently an anime group stand-in — overwrite with your real group photo anytime)*
-   - Members 1–8 → `member1.jpg`, `member2.jpg`, `member3.jpg`, `member4.jpg` *(anime stand-ins for Joy, Brenda, Rose & Samuel)*, `member5.jpg`, `Spydah.jpg` *(Humphrey's real photo)*, `member7.jpg`, `Alfred.jpg` *(Alfred's real photo)*
+   - Members 1–8 → `member1.jpg`, `member2.jpg`, `member3.jpg`, `member4.jpg` *(anime stand-ins for Joy, Brenda, Rose & Samuel)*, `albert.jpg` *(Albert's real photo)*, `Spydah.jpg` *(Humphrey's real photo)*, `member7.jpg` *(Beldine placeholder)*, `Alfred.jpg` *(Alfred's real photo)*
 
 > Full instructions and tag-by-tag explanations: **[`GROUP_GUIDE.md`](GROUP_GUIDE.md)** / **`Group_M_Member_Guide.docx`**.  
 > Project-only explanation for your members and the class: **[`PROJECT_PRESENTATION.md`](PROJECT_PRESENTATION.md)** / **`PROJECT_PRESENTATION.docx`**.  

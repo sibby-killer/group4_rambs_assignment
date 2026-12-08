@@ -28,11 +28,11 @@ Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser 
 | :-: | :--- | :--- | :--- |
 | 1 | **Joy Akoli** | `SIT/B/01-04413/2025` | Group Leader |
 | 2 | **Brenda Amondi** | `SIT/B/01-04458/2025` | Assistant Group Leader |
-| 3 | **Rose Nyabuto** | `SIT/B/01-60099/2026` | Secretary |
+| 3 | **Rose Nyabuto** | `SIT/B/01-60099/2026` *(an earlier `main` edit had `01-60100` — confirm)* | Secretary |
 | 4 | **Samuel Ogachi** | `SIT/B/01-60213/2026` | Treasurer |
-| 5 | `[Member 5 Full Name]` | `REG/2026/005` | Technical Lead |
+| 5 | **Albert Wekesa** | `SIT/B/01-60123/2026` | Technical Lead |
 | 6 | **Humphrey Amuko** | `SIT/B/01-60122/2026` | Communications & Media Lead |
-| 7 | `[Member 7 Full Name]` | `REG/2026/007` | Research Coordinator |
+| 7 | **Beldine Okoth** | `SIT/B/01-60122/2026` *(confirm — matches #6 on `main`)* | Research Coordinator |
 | 8 | **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About page: `SIT/B/01-60173/2026` — confirm prefix)* | Social & Welfare Coordinator |
 
 ---
@@ -104,8 +104,8 @@ Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser 
 All pictures are local files inside `Group_M_Portfolio/images/`:
 - **Group photo:** `images/group.jpg` is shown once on the homepage inside `<figure>` at `width="700"` (landscape works best). Replacing that one file changes the group picture — no HTML edit needed.
 - **Member portraits:** Each member's file is reused in **two** places — the homepage directory's `Photo` column (`width="70"`) and their About profile (`width="180"`):
-  - Members 1–5 & 7: `member1.jpg`, `member2.jpg`, `member3.jpg`, `member4.jpg`, `member5.jpg`, `member7.jpg`
-  - Member 6 (Humphrey): `Spydah.jpg` · Member 8 (Alfred): `Alfred.jpg`
+  - Members 1–4 & 7: `member1.jpg`, `member2.jpg`, `member3.jpg`, `member4.jpg`, `member7.jpg`
+  - Member 5 (Albert): `albert.jpg` · Member 6 (Humphrey): `Spydah.jpg` · Member 8 (Alfred): `Alfred.jpg`
   - Members 1–4 and `group.jpg` currently use **anime stand-in images** (Tohru Honda, Mio Akiyama, Sailor Mercury, Kiyotaka Ayanokoji, and a multi-character anime group illustration); overwriting any file with a real photo of the same name swaps it in without touching HTML.
 - Only `width` is set on `<img>` (never both fixed `width` and `height`), so the browser keeps every photo's natural aspect ratio without stretching it.
 
@@ -166,9 +166,9 @@ Open **`Group_M_Portfolio/index.html`** in a browser before starting. Each membe
 | **2** | **Member 2 — Brenda Amondi** (Assistant Leader) | Top menu → click **About** → **Contact** → **Home** | *"We organised each page with semantic HTML5 landmarks: `<header>` for our banner, `<nav>` for the shared menu, `<main>` for unique content, `<section>` for topics, `<article>` for each member profile, `<aside>` for quick feedback, `<footer>` for closing links, and `<address>` for contact details."* |
 | **3** | **Member 3 — Rose Nyabuto** (Secretary) | `about.html` — Mission, jump menu, one profile, footer | *"Our headings run in order from `<h1>` down to `<h6>`: `<h2>` for sections, `<h3>` for subsections and member names, `<h4>` for About Me and Skills, and `<h5>`–`<h6>` in the footer. Our mission uses `<blockquote>`, details use `<br>`, profiles are separated by `<hr>`, and entities like `&amp;` display reserved characters safely."* |
 | **4** | **Member 4 — Samuel Ogachi** (Treasurer) | Home *Group at a Glance* → About *Goals* & *Core Values* | *"We demonstrate all main list types: a description list `<dl>` of `<dt>` terms and `<dd>` descriptions for group facts, an ordered list `<ol>` for our four goals, unordered lists `<ul>` for activities and skills, and nested `<ul>` lists inside `<li>` items for our core values."* |
-| **5** | **Member 5** (Technical Lead) | Home Membership Directory + `timetable.html` | *"For tabular data we use `<table>` with `border="1"`, `cellpadding="8"` and `cellspacing="0"` so it displays cleanly in pure HTML. Our Membership Directory has a `<caption>` and `<thead>`, `<tbody>` and `<tfoot>` groups; `<th scope="col">` labels its six columns and `scope="row"` labels each member number. In the footer, `colspan="5"` merges five columns for Total Members and the sixth cell holds 8. Our study timetable is a second table."* |
+| **5** | **Member 5 — Albert Wekesa** (Technical Lead) | Home Membership Directory + `timetable.html` | *"For tabular data we use `<table>` with `border="1"`, `cellpadding="8"` and `cellspacing="0"` so it displays cleanly in pure HTML. Our Membership Directory has a `<caption>` and `<thead>`, `<tbody>` and `<tfoot>` groups; `<th scope="col">` labels its six columns and `scope="row"` labels each member number. In the footer, `colspan="5"` merges five columns for Total Members and the sixth cell holds 8. Our study timetable is a second table."* |
 | **6** | **Member 6 (Humphrey Amuko)** (Media Lead) | Home group photo + thumbnails → *View Profile* → `mailto:` & W3Schools links | *"Our homepage shows one group photo inside `<figure>` and `<figcaption>` from `images/group.jpg`, plus member portraits that are reused in the directory at width 70 and on About at width 180, keeping natural proportions. All 17 images have `alt` text. For links we use internal pages, same-page `#top` and `#member` anchors, cross-page `about.html#memberX` View Profile links, `mailto:`, `tel:`, and external learning links opened safely with `target="_blank"` and `rel='noopener noreferrer'`."* |
-| **7** | **Member 7** (Research Coordinator) | Contact form structure + **Quick Feedback** GET demo | *"Our contact form groups fields with `<fieldset>` and `<legend>` and connects labels to inputs using `for` and `id`, while `name` submits each value. It uses `method="post"` so message details are not placed in the URL. By contrast, our Quick Feedback form uses `method="get"` — when I submit it, notice `?heard_from=…` appear in the address bar."* |
+| **7** | **Member 7 — Beldine Okoth** (Research Coordinator) | Contact form structure + **Quick Feedback** GET demo | *"Our contact form groups fields with `<fieldset>` and `<legend>` and connects labels to inputs using `for` and `id`, while `name` submits each value. It uses `method="post"` so message details are not placed in the URL. By contrast, our Quick Feedback form uses `method="get"` — when I submit it, notice `?heard_from=…` appear in the address bar."* |
 | **8** | **Member 8 (Alfred Nyongesa)** (Welfare Lead) | Live form validation + `<iframe>` timetable → close | *"The browser validates our form natively: clicking Send with empty fields triggers `required`, `type="email"` checks email format, and `minlength` checks text length; valid entries open an email draft via `mailto:`. Radios share one `name` for a single choice while checkboxes allow several. Finally, `<iframe src="timetable.html">` embeds our fourth page right inside Contact. Thank you — we welcome your questions."* |
 
 ---

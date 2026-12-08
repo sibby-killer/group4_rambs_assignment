@@ -64,14 +64,14 @@ The fastest way is **Find and Replace** in VS Code:
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | Already set: **Joy Akoli** | `SIT/B/01-04413/2025` | `member1@example.com` *(update email)* | Group Leader |
 | 2 | Already set: **Brenda Amondi** | `SIT/B/01-04458/2025` | `member2@example.com` *(update email)* | Assistant Group Leader |
-| 3 | Already set: **Rose Nyabuto** | `SIT/B/01-60099/2026` | `member3@example.com` *(update email)* | Secretary |
+| 3 | Already set: **Rose Nyabuto** | `SIT/B/01-60099/2026` *(confirm vs `01-60100`)* | `member3@example.com` *(update email)* | Secretary |
 | 4 | Already set: **Samuel Ogachi** | `SIT/B/01-60213/2026` | `member4@example.com` *(update email)* | Treasurer |
-| 5 | `[Member 5 Full Name]` | `REG/2026/005` | `member5@example.com` | Technical Lead |
+| 5 | Already set: **Albert Wekesa** | `SIT/B/01-60123/2026` | `albertnamasaka73@gmail.com` | Technical Lead |
 | 6 | Already set: **Humphrey Amuko** | `SIT/B/01-60122/2026` | `humphreybruton9@gmail.com` | Communications & Media Lead |
-| 7 | `[Member 7 Full Name]` | `REG/2026/007` | `member7@example.com` | Research Coordinator |
+| 7 | Already set: **Beldine Okoth** | `SIT/B/01-60122/2026` *(confirm — matches #6)* | `member7@example.com` *(update email)* | Research Coordinator |
 | 8 | Already set: **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About: `SIT/B/01-60173/2026` — confirm)* | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
 
-For remaining Members **5** and **7**, replacing `[Member 5 Full Name]` / `[Member 7 Full Name]` automatically updates the homepage table, the About profile heading, the image `alt` text, and the Contact page email list.
+All **8 member names and registration numbers are now filled** across Home, About and Contact. Still update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]`, bios/skills, and confirm Rose's (`01-60099` vs `01-60100`), Beldine's (`01-60122` currently same as Humphrey) and Alfred's (`BIT/` vs `SIT/`) registration numbers.
 
 ### 2.2 Personal Bios & Skills (`about.html`)
 
@@ -99,7 +99,7 @@ Each member's profile is marked with comments in `about.html`:
 
 ## 3. Adding Real Photos (`Group_M_Portfolio/images/` Folder)
 
-The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **You do NOT need to edit any `<img>` code** — just overwrite the files with real photos using the **exact same file names**. Members 1–4 and `group.jpg` currently contain **anime stand-in images** you can overwrite anytime; Humphrey (`Spydah.jpg`) and Alfred (`Alfred.jpg`) already use their real photos.
+The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **You do NOT need to edit any `<img>` code** — just overwrite the files with real photos using the **exact same file names**. Members 1–4, Member 7 (`member7.jpg`) and `group.jpg` currently contain placeholder/anime stand-in images you can overwrite anytime; Albert (`albert.jpg`), Humphrey (`Spydah.jpg`) and Alfred (`Alfred.jpg`) already use their real photos.
 
 ### 3.1 Exact File Names to Use
 
@@ -110,7 +110,7 @@ The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **Yo
 | Member 2 headshot | **`member2.jpg`** | Homepage table + About profile 2 |
 | Member 3 headshot | **`member3.jpg`** | Homepage table + About profile 3 |
 | Member 4 headshot | **`member4.jpg`** | Homepage table + About profile 4 |
-| Member 5 headshot | **`member5.jpg`** | Homepage table + About profile 5 |
+| Member 5 headshot | **`albert.jpg`** *(Albert's real photo already here)* | Homepage table + About profile 5 |
 | Member 6 headshot | **`Spydah.jpg`** | Homepage table + About profile 6 |
 | Member 7 headshot | **`member7.jpg`** | Homepage table + About profile 7 |
 | Member 8 headshot | **`Alfred.jpg`** | Homepage table + About profile 8 |
@@ -425,8 +425,9 @@ HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields i
 
 ## 8. Final Checklist Before Submission
 
-- [ ] Search for `[Member` → **0 results** (all 8 real names entered).
-- [ ] Search for `REG/2026/` → **0 results** (all 8 real registration numbers entered).
+- [x] Search `Group_M_Portfolio/*.html` for `[Member` → **0 results** (all 8 names entered).
+- [x] Search `Group_M_Portfolio/*.html` for `REG/2026/` → **0 results** (all 8 registration numbers entered; confirm Rose, Beldine & Alfred below).
+- [ ] Confirm Rose (`SIT/B/01-60099/2026` vs `01-60100`) and Beldine (`SIT/B/01-60122/2026` currently same as Humphrey) registration numbers.
 - [ ] `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
 - [ ] `groupm@example.com`, `member1@example.com` … `member8@example.com`, and phone number updated in `contact.html` (and `about.html`).
 - [ ] Real `group.jpg` and `member1.jpg` … `Alfred.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).

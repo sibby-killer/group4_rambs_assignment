@@ -1,14 +1,14 @@
 # Group M — Teammate Guide & HTML Tag Walkthrough
 
 **Unit:** Web Technology 1 · CAT 2 (*My Digital Portfolio*)  
-**Website folder to submit & deploy:** `Group_M_Portfolio/` (4 HTML pages + `images/` — pure HTML only)  
-**Purpose of this file:** Show every member how to update **only** their details/photo, and explain **every HTML tag used in our website and where it appears**.
+**Website folder to submit:** `Group_M_Portfolio/` (4 HTML pages + `images/` folder — pure HTML only)  
+**Purpose of this file:** Show every member what to edit (names, registration numbers, photos) and explain **every HTML tag used in our website and where it appears**, so anyone on the team can explain the code confidently.
 
-> This guide stays at the repository root **outside** `Group_M_Portfolio/` and is **only for your team**. Submit **only** the `Group_M_Portfolio/` folder for offline upload.
+> This guide stays **outside** `Group_M_Portfolio/` and is **only for your team**. Submit **only** the `Group_M_Portfolio/` folder once you replace names and photos.
 >
-> **Hosting (Vercel):** The site is deployed on **Vercel** from the **`Group_M_Portfolio/`** folder (Vercel **Project Settings → General → Root Directory = `Group_M_Portfolio`**). Keep this folder structure unchanged; merging to `main` triggers Vercel to redeploy your existing site URL automatically.
+> **Hosting (Vercel):** Deployed on **Vercel** from **`Group_M_Portfolio/`** (Vercel **Project Settings → General → Root Directory = `Group_M_Portfolio`**). Keep this folder layout unchanged; merging to `main` redeploys your existing Vercel URL automatically.
 >
-> **Presenting to the class?** Use our single project-only script: **[`PROJECT_PRESENTATION.md`](PROJECT_PRESENTATION.md)** (or **`PROJECT_PRESENTATION.docx`**).
+> **Presenting to the class?** Use the single project-only doc: **[`PROJECT_PRESENTATION.md`](PROJECT_PRESENTATION.md)** (or **`PROJECT_PRESENTATION.docx`**).
 
 ---
 
@@ -16,7 +16,7 @@
 
 1. [How to Open the Website](#1-how-to-open-the-website)
 2. [Editing Names, Registration Numbers & Group Details](#2-editing-names-registration-numbers--group-details)
-3. [Adding Real Photos (`Group_M_Portfolio/images/` — Auto-Updating Wall)](#3-adding-real-photos-group_m_portfolioimages---auto-updating-wall)
+3. [Adding Real Photos (`Group_M_Portfolio/images/` Folder)](#3-adding-real-photos-group_m_portfolioimages-folder)
 4. [What Each Page Contains & How Pages Link Together](#4-what-each-page-contains--how-pages-link-together)
 5. [Every HTML Tag Used in Our Website (Grouped into 8 Lessons)](#5-every-html-tag-used-in-our-website-grouped-into-8-lessons)
 6. [Dividing the Explanation Among All 8 Members](#6-dividing-the-explanation-among-all-8-members)
@@ -31,53 +31,32 @@ Everything in the repository is organised like this:
 
 ```text
 group4_rambs_assignment/
-├── Group_M_Portfolio/          # ✅ WEBSITE FOLDER (Vercel Root Directory; submit only this folder)
-│   ├── index.html              # Homepage: welcome + auto-updating 8-photo wall + directory + activities
-│   ├── about.html              # About Group M & all 8 member profiles
-│   ├── contact.html            # Contacts, interests, <iframe> timetable & forms
-│   ├── timetable.html          # Study timetable embedded inside contact.html
-│   └── images/                 # member1.jpg … member8.jpg (real photos overwrite these exact names)
+├── Group_M_Portfolio/          # ✅ SUBMIT ONLY THIS FOLDER (complete pure-HTML website)
+│   ├── index.html              # Homepage
+│   ├── about.html              # About Group M & 8 member profiles
+│   ├── contact.html            # Contacts, interests, iframe timetable & forms
+│   ├── timetable.html          # Study timetable page embedded in contact.html
+│   └── images/                 # group.jpg + member1.jpg … Alfred.jpg
 ├── README.md                   # Short repo overview (do NOT submit)
-├── PROJECT_PRESENTATION.md     # Single project-only explanation for members & class (do NOT submit)
+├── PROJECT_PRESENTATION.md     # Project-only explanation for members & class (do NOT submit)
 ├── PROJECT_PRESENTATION.docx   # Word copy of the project presentation doc (do NOT submit)
-├── GROUP_GUIDE.md              # This teammate editing & tag guide (do NOT submit)
+├── GROUP_GUIDE.md              # This teammate guide (do NOT submit)
 ├── Group_M_Member_Guide.docx   # Word copy of this guide for WhatsApp (do NOT submit)
 └── Web Design Assignment.docx  # Original CAT 2 brief (do NOT submit)
 ```
 
-- **To view:** Open `Group_M_Portfolio/` and double-click **`index.html`** (or open your Vercel site URL).
-- **To edit:** Open the repo folder in **VS Code** (or Notepad++/Notepad). Edit text between tags, save (`Ctrl + S`), then refresh the browser (`Ctrl + F5`).
-- **Important:** Keep all 4 `.html` files together inside `Group_M_Portfolio/`, and keep all photos inside `Group_M_Portfolio/images/`. Do not rename HTML files, move the folder, or rename `memberX.jpg` slots.
-- **Offline submission zip:** Right-click **`Group_M_Portfolio/`** → **Send to → Compressed (zipped) folder**. Keep all root guides and `README.md` outside.
-
-### Quick VS Code Team Workflow (Edit Only Your Slot)
-
-```bash
-git clone https://github.com/sibby-killer/group4_rambs_assignment.git   # first time only
-cd group4_rambs_assignment
-code .
-
-# Before EVERY editing session (VS Code terminal: Ctrl + `):
-git checkout main
-git pull origin main
-
-# ...overwrite Group_M_Portfolio/images/memberX.jpg + your details (Sections 2 & 3), save & test...
-
-git add Group_M_Portfolio
-git commit -m "Member X: add my details and photo"
-git pull origin main --rebase
-git push origin main
-```
-*(Work one member at a time, or push to `member-X-details` and open a Pull Request on GitHub so the leader merges without conflicts. Direct pushes require the leader to add you under **Settings → Collaborators**.)*
+- **To view:** Open `Group_M_Portfolio/` and double-click **`index.html`**. It opens in Chrome, Edge, Firefox or Safari. No internet or installation is needed.
+- **To edit:** Open the `.html` files inside `Group_M_Portfolio/` in **VS Code**, **Notepad++**, **Sublime Text**, or Windows **Notepad**. Edit text between tags, save (`Ctrl + S`), then refresh the browser (`F5` or `Ctrl + F5`).
+- **Important:** Keep all 4 `.html` files together inside `Group_M_Portfolio/`, and keep all photos inside `Group_M_Portfolio/images/`. Do not rename the HTML files because the menu links point to those exact names.
 
 ---
 
 ## 2. Editing Names, Registration Numbers & Group Details
 
 The fastest way is **Find and Replace** in VS Code:
-1. Open the **`Group_M_Portfolio/`** folder in VS Code (or open the repo root and set **files to include** to **`Group_M_Portfolio/*.html`**).
-2. Press **`Ctrl + Shift + H`** (Replace in Files) so replacements only touch website pages, never these docs.
-3. Type your placeholder in **Find**, type your real detail in **Replace**, and click **Replace All**.
+1. Open the **`Group_M_Portfolio/`** folder in VS Code.
+2. Press **`Ctrl + Shift + H`** (Replace in Files).
+3. Type the placeholder in **Find**, type the real detail in **Replace**, and click **Replace All**.
 
 ### 2.1 Member Placeholders (Do This for Members 1 to 8)
 
@@ -92,7 +71,7 @@ The fastest way is **Find and Replace** in VS Code:
 | 7 | `[Member 7 Full Name]` | `REG/2026/007` | `member7@example.com` | Research Coordinator |
 | 8 | Already set: **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About: `SIT/B/01-60173/2026` — confirm)* | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
 
-Replacing `[Member 1 Full Name]` across `Group_M_Portfolio/*.html` automatically updates the homepage **photo-wall tile and `alt` text**, homepage directory row, About profile heading and `alt` text, and Contact page email list.
+Replacing `[Member 1 Full Name]` automatically updates the homepage table, the About profile heading, the image `alt` text, and the Contact page email list.
 
 ### 2.2 Personal Bios & Skills (`about.html`)
 
@@ -103,13 +82,13 @@ Each member's profile is marked with comments in `about.html`:
   - Group Role (if your group uses different titles)
   - `<h4>About Me</h4>` paragraph (2–3 sentences about yourself)
   - `<h4>Skills &amp; Interests</h4>` bullet points (`<li>` items)
-- **Do NOT change `id="member1"` … `id="member8"`** — both the homepage **photo tiles** and *View Profile* buttons use those IDs to jump to your profile.
+- **Do NOT change `id="member1"` … `id="member8"`** — the homepage's *View Profile* buttons use those IDs to jump to your profile.
 
 ### 2.3 Group-Wide Details
 
 | Placeholder | Where it appears | Replace with |
 | :--- | :--- | :--- |
-| `Masinde Muliro University of Science and Technology` | Already filled in headers, Home facts, About intro & Contact `address` | Edit only if campus/location wording should change |
+| `Masinde Muliro University of Sciance and Technology` | Header of `index.html`, `about.html`, `contact.html`; group facts on `index.html`; `address` on `contact.html` | Your university/college name |
 | `[Lecturer Name]` | `index.html` (*Group at a Glance*) | Your lecturer's name |
 | `groupm@example.com` | `contact.html` (`mailto:` link and form `action`) | Group leader's real email |
 | `+254 700 000 000` / `tel:+254700000000` | `contact.html` | Leader's phone (`tel:` must have **no spaces**, e.g. `tel:+254712345678`) |
@@ -118,25 +97,23 @@ Each member's profile is marked with comments in `about.html`:
 
 ---
 
-## 3. Adding Real Photos (`Group_M_Portfolio/images/` — Auto-Updating Wall)
+## 3. Adding Real Photos (`Group_M_Portfolio/images/` Folder)
 
-Every member has **one fixed image file**: `images/member1.jpg` … `images/member8.jpg`.
-The homepage **group photo wall** (`index.html`) and the **About profile** (`about.html`) both load that same file, so **overwriting your one `.jpg` updates your picture everywhere automatically**. There is **no separate `group.jpg` banner** to maintain, and you **never edit `<img src>`**.
+The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **You do NOT need to edit any `<img>` code** — just overwrite the placeholder files with real photos using the **exact same file names**.
 
-> Member 6's real photo (formerly `Spydah.jpg`) is now **`member6.jpg`**, and Member 8's real photo (formerly `Alfred.jpg`) is now **`member8.jpg`** — their images are preserved; only the slot names are unified.
+### 3.1 Exact File Names to Use
 
-### 3.1 Exact File Names to Use (Inside `Group_M_Portfolio/images/`)
-
-| Member | Overwrite this file | Updates automatically in |
-| :-: | :--- | :--- |
-| 1 | **`member1.jpg`** | Homepage wall tile 1 + About profile 1 |
-| 2 | **`member2.jpg`** | Homepage wall tile 2 + About profile 2 |
-| 3 | **`member3.jpg`** | Homepage wall tile 3 + About profile 3 |
-| 4 | **`member4.jpg`** | Homepage wall tile 4 + About profile 4 |
-| 5 | **`member5.jpg`** | Homepage wall tile 5 + About profile 5 |
-| 6 | **`member6.jpg`** *(Humphrey's real photo already here)* | Homepage wall tile 6 + About profile 6 |
-| 7 | **`member7.jpg`** | Homepage wall tile 7 + About profile 7 |
-| 8 | **`member8.jpg`** *(Alfred's real photo already here)* | Homepage wall tile 8 + About profile 8 |
+| Photo | Save inside `Group_M_Portfolio/images/` as | Where it shows on the site |
+| :--- | :--- | :--- |
+| Group photo (all 8 of you) | **`group.jpg`** | Homepage (`index.html`) |
+| Member 1 headshot | **`member1.jpg`** | Homepage table + About profile 1 |
+| Member 2 headshot | **`member2.jpg`** | Homepage table + About profile 2 |
+| Member 3 headshot | **`member3.jpg`** | Homepage table + About profile 3 |
+| Member 4 headshot | **`member4.jpg`** | Homepage table + About profile 4 |
+| Member 5 headshot | **`member5.jpg`** | Homepage table + About profile 5 |
+| Member 6 headshot | **`Spydah.jpg`** | Homepage table + About profile 6 |
+| Member 7 headshot | **`member7.jpg`** | Homepage table + About profile 7 |
+| Member 8 headshot | **`Alfred.jpg`** | Homepage table + About profile 8 |
 
 ### 3.2 Photo Rules So Nothing Breaks
 
@@ -144,7 +121,7 @@ The homepage **group photo wall** (`index.html`) and the **About profile** (`abo
    - If your phone saves `.png`, `.jpeg` or `.heic`: open the photo in **Paint** (Windows) or **Preview/Photos**, choose **Save As / Export → JPEG (`.jpg`)**, and type the exact name above. On WhatsApp/Web, any free *"PNG/HEIC to JPG converter"* also works.
    - In Windows File Explorer, turn on **View → File name extensions** so you don't accidentally name a file `member1.jpg.png`.
 2. **Confirm overwrite:** When copying into `Group_M_Portfolio/images/`, choose **Replace the file in the destination**.
-3. **Orientation & size:** Portrait or square headshots look best. Only `width` is set in the HTML (`110` in the wall, `180` on About), so the browser keeps your photo's natural proportions (no stretching). Resize very large phone photos to around 800–1200 px wide so pages load fast.
+3. **Orientation & size:** Portrait or square headshots look best for members; landscape looks best for `group.jpg`. Only `width` is set in the HTML, so the browser keeps your photo's natural proportions (no stretching). Resize very large phone photos to around 800–1200 px wide so pages load fast.
 4. **Refresh:** Press `Ctrl + F5` in the browser after replacing a photo to bypass the cached placeholder.
 
 ---
@@ -168,10 +145,10 @@ timetable.html (Weekly Study Timetable — shown INSIDE contact.html)
 
 | Page | Sections on the page | Main HTML requirements demonstrated |
 | :--- | :--- | :--- |
-| **`index.html`** | Header & nav; Welcome + `<figure>` 8-photo wall table; Group at a Glance (`<dl>`); Membership Directory table; Group Activities (`<ul>`); Footer | Document structure, `h1`–`h3`, `h5`–`h6`, images & image links, description list, unordered list, full table (`thead`/`tbody`/`tfoot`/`colspan="4"`), internal & cross-page anchor links |
+| **`index.html`** | Header & nav; Welcome + group `<figure>` photo; Group at a Glance (`<dl>`); Membership Directory table (8 rows + photos); Group Activities (`<ul>`); Footer | Document structure, `h1`–`h3`, `h5`–`h6`, image, description list, unordered list, full table (`thead`/`tbody`/`tfoot`/`colspan`), internal & cross-page anchor links |
 | **`about.html`** | Who We Are; Mission (`<blockquote>`); Goals (`<ol>`); Core Values (nested `<ul>`); 8 member `<article>` profiles with photos, bios, skills & emails; Footer | Blockquote, ordered list, nested list, `<article>` + `id` anchors, `h3`/`h4`, `<br>`, `<hr>`, `mailto:` links |
 | **`contact.html`** | `<address>` contact block; member email `<ol>`; Shared Interests `<ul>`; External learning links; `<iframe>` timetable; Main contact `<form>`; Quick Feedback `<form>` | `address`, external links (`target="_blank"`), `<iframe>`, forms (`post` and `get`), `fieldset`, `legend`, `label`, all input types, `select`/`optgroup`, `textarea`, `button`, `<aside>` |
-| **`timetable.html`** | Study Timetable table + links | Standalone HTML page embedded via `<iframe>`, third `<table>` example |
+| **`timetable.html`** | Study Timetable table + links | Standalone HTML page embedded via `<iframe>`, second `<table>` example |
 
 ---
 
@@ -229,7 +206,7 @@ Every HTML page (`index.html`, `about.html`, `contact.html`, `timetable.html`) u
 | :--- | :-: | :--- |
 | `<h1>` | 4 (**1 per page**) | Main page title: *Group M Digital Portfolio*, *About Group M*, *Contact Group M & Our Interests*, *Group M Study Timetable* |
 | `<h2>` | 10 | Major section titles: *Welcome to Group M*, *Our Members*, *Meet Our Members*, *Send Us a Message*, etc. |
-| `<h3>` | 17 | Subsections and member names (*Our Group in Pictures*, *Our Mission*, *Membership Directory*, *1. [Member 1 Full Name]*) |
+| `<h3>` | 16 | Subsections and member names (*Our Mission*, *Membership Directory*, *1. [Member 1 Full Name]*) |
 | `<h4>` | 16 | Sub-headings inside each member profile: *About Me* and *Skills & Interests* |
 | `<h5>` | 3 | Footer heading: *Quick Links* |
 | `<h6>` | 3 | Smallest heading: *Web Technology 1 · Group M Portfolio* in the footer |
@@ -240,7 +217,7 @@ Every HTML page (`index.html`, `about.html`, `contact.html`, `timetable.html`) u
 | `<br>` | many | Single line break inside member details (`Reg No` / `Role` / `Programme` / `Email`) and between form fields. Void tag. |
 | `<hr>` | many | Horizontal rule separating header, sections, and member profiles. Void tag. |
 
-**HTML character entities used:** `&amp;` (`&`), `&middot;` (`·`), `&nbsp;` (non-breaking space, keeps menu separators/phone number together), `&mdash;` (`—`), `&ndash;` (`–`), `&quot;` (`"`), `&#8217;` (`’`), `&copy;` (`©`), and `&lt;` / `&gt;` (`<` / `>` when writing tags as text).
+**HTML character entities used:** `&amp;` (`&`), `&middot;` (`·`), `&nbsp;` (non-breaking space, keeps menu separators/phone number together), `&mdash;` (`—`), `&ndash;` (`–`), `&quot;` (`"`), `&copy;` (`©`), and `&lt;` / `&gt;` (`<` / `>` when writing tags as text).
 
 ### Lesson 4 — Lists (Unordered, Ordered, Nested & Description)
 
@@ -249,7 +226,7 @@ Every HTML page (`index.html`, `about.html`, `contact.html`, `timetable.html`) u
 | `<ul>` + `<li>` | **Unordered (bulleted) list** — order does not matter. | Group Activities on `index.html`; Core Values, member Skills & Interests on `about.html`; Shared Interests & Footer Quick Links |
 | `<ol>` + `<li>` | **Ordered (numbered) list** — sequence/priority matters. | *Our Goals* on `about.html` (line ~41); *Contact a Member Directly* (1–8) on `contact.html` (line ~37) |
 | **Nested `<ul>`** | A `<ul>` placed **inside an `<li>`** creates sub-bullets. | *Our Core Values* on `about.html` (lines ~50–72): Teamwork, Integrity and Continuous Learning each have 2 sub-bullets |
-| `<dl>`, `<dt>`, `<dd>` | **Description list**: `<dt>` = term (bold label), `<dd>` = description (indented). | *Group at a Glance* on `index.html` (lines ~106–120): Course, Group Name, Members, Lecturer, Institution, Location |
+| `<dl>`, `<dt>`, `<dd>` | **Description list**: `<dt>` = term (bold label), `<dd>` = description (indented). | *Group at a Glance* on `index.html` (lines ~44–60): Course, Group Name, Members, Lecturer, Institution, Location |
 
 ```html
 <!-- Nested list rule: inner <ul> goes INSIDE <li> before </li> -->
@@ -265,36 +242,31 @@ Every HTML page (`index.html`, `about.html`, `contact.html`, `timetable.html`) u
 
 ### Lesson 5 — Tables
 
-We have **three tables**:
-1. **Group photo wall** on `index.html` (around line 42) — 4 × 2 grid of clickable `member1.jpg` … `member8.jpg` tiles.
-2. **Membership Directory** on `index.html` (around line 131) — shown below.
-3. **Study Timetable** on `timetable.html` (around line 16).
+We have **two tables**: the Membership Directory on `index.html` (line ~69) and the Study Timetable on `timetable.html` (line ~16).
 
 ```html
 <table border="1" cellpadding="8" cellspacing="0">
   <caption><strong>Group M Membership List</strong></caption>
   <thead>
     <tr>
+      <th scope="col">Photo</th>
       <th scope="col">#</th>
       <th scope="col">Full Name</th>
-      <th scope="col">Registration Number</th>
-      <th scope="col">Group Role</th>
-      <th scope="col">Profile</th>
+      ...
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td><img src="images/member1.jpg" alt="Photo of Member 1" width="70"></td>
       <th scope="row">1</th>
       <td>[Member 1 Full Name]</td>
       <td>REG/2026/001</td>
-      <td>Group Leader</td>
-      <td><a href="about.html#member1">View Profile</a></td>
+      ...
     </tr>
-    <!-- rows 2–8 … -->
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="4"><strong>Total Members</strong></td>
+      <td colspan="5"><strong>Total Members</strong></td>
       <td><strong>8</strong></td>
     </tr>
   </tfoot>
@@ -311,7 +283,7 @@ We have **three tables**:
 | `<tr>` | Table row. |
 | `<th>` | Header cell (bold & centered). `scope="col"` marks a column heading; `scope="row"` marks a row heading (member numbers `1`–`8`, days of the week). |
 | `<td>` | Standard data cell. |
-| `colspan="4"` | Merges one cell **horizontally across 4 columns** in `<tfoot>` (*Total Members* spans 4 columns + the 5th cell holds `8` = 5 columns total). `rowspan` merges vertically (not needed here, but know it). |
+| `colspan="5"` | Merges one cell **horizontally across 5 columns** in `<tfoot>` (*Total Members* spans 5 columns + the 6th cell holds `8` = 6 columns total). `rowspan` merges vertically (not needed here, but know it). |
 
 ### Lesson 6 — Images & Links
 
@@ -319,23 +291,22 @@ We have **three tables**:
 
 | Tag | Attributes we use | Where it appears |
 | :--- | :--- | :--- |
-| `<img>` | `src` (file path), `alt` (alternative text for screen readers / broken images), `width` (display width in pixels: `110` for wall tiles, `180` for About portraits) | **16 images total**: 8 wall photos on `index.html` + 8 portraits on `about.html` — all loading `images/member1.jpg` … `member8.jpg` |
-| `<figure>` + `<figcaption>` | Groups the photo-wall table with its visible caption | *Our Group in Pictures* on `index.html` (around lines 41–71) |
+| `<img>` | `src` (file path), `alt` (alternative text for screen readers / broken images), `width` (display width in pixels: `700` for group photo, `70` for homepage thumbnails, `180` for About profiles) | 17 images total: `images/group.jpg` on Home; `images/member1.jpg` … `Alfred.jpg` on Home and About |
+| `<figure>` + `<figcaption>` | Wraps an image together with its visible caption | Group photo on `index.html` (lines ~34–38) |
 
-`<img>` is a **void element** (no `</img>`). Paths like `images/member1.jpg` are **relative paths** — they start from the `.html` file inside `Group_M_Portfolio/` and look inside `images/`.
+`<img>` is a **void element** (no `</img>`). Paths like `images/member1.jpg` are **relative paths** — they start from the folder containing `index.html` and look inside `images/`.
 
-#### B. Links (`<a href="…"> … </a>`) — All 8 Types We Use
+#### B. Links (`<a href="…"> … </a>`) — All 7 Types We Use
 
 | Link type | Real example from our code |
 | :--- | :--- |
 | 1. Internal page link | `<a href="about.html">About Us &amp; Members</a>` (top menu) |
 | 2. Same-page anchor link | `<a href="#top">Back to top</a>` → jumps to `<body id="top">`; `<a href="#member1">1</a>` on `about.html` |
 | 3. Cross-page anchor link | `<a href="about.html#member1">View Profile</a>` on `index.html` → opens About **and** scrolls to `id="member1"` |
-| 4. Image link | `<a href="about.html#member1"><img src="images/member1.jpg" alt="…" width="110"><br>1. …</a>` (clickable photo-wall tile) |
-| 5. Email link | `<a href="mailto:member1@example.com">member1@example.com</a>` → opens email app |
-| 6. Telephone link | `<a href="tel:+254700000000">+254 700 000 000</a>` → starts a call on phones (no spaces in `tel:`) |
-| 7. External link (new tab) | `<a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a>` → `target="_blank"` opens a new tab; `rel="noopener noreferrer"` protects our original tab |
-| 8. Frame page link (new tab) | `<a href="timetable.html" target="_blank" rel="noopener">Open timetable in a new tab</a>` |
+| 4. Email link | `<a href="mailto:member1@example.com">member1@example.com</a>` → opens email app |
+| 5. Telephone link | `<a href="tel:+254700000000">+254 700 000 000</a>` → starts a call on phones (no spaces in `tel:`) |
+| 6. External link (new tab) | `<a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a>` → `target="_blank"` opens a new tab; `rel="noopener noreferrer"` protects our original tab |
+| 7. Frame page link (new tab) | `<a href="timetable.html" target="_blank" rel="noopener">Open timetable in a new tab</a>` |
 
 ### Lesson 7 — Forms: Structure, Labels & Methods
 
@@ -396,8 +367,8 @@ Each member learns **one lesson above** and shows where it appears on screen (~1
 | **Member 2** | **Lesson 2** (Layout tags: `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`, `address`) | Click through the top menu; scroll to `<address>` on Contact and `<article>` profiles on About |
 | **Member 3** | **Lesson 3** (Headings `h1`–`h6`, `p`, `strong`, `blockquote`, `small`, `br`, `hr`, entities) | Show single `h1` per page, Mission `<blockquote>`, member detail line breaks, footer `h5`/`h6` |
 | **Member 4** | **Lesson 4** (Lists: `ul`, `ol`, nested `ul`, `dl`/`dt`/`dd`) | *Group at a Glance* (`dl`) on Home; *Goals* (`ol`) & nested *Core Values* on About |
-| **Member 5** | **Lesson 5** (Tables: `table`, `border`, `cellpadding`, `caption`, `thead`/`tbody`/`tfoot`, `th scope`, `td`, `colspan`) | Photo-wall table & Membership Directory on Home + Study Timetable; point out *Total Members* `colspan="4"` |
-| **Member 6** | **Lesson 6** (Images `img`/`figure`/`figcaption`, auto-updating wall & all 8 link types) | Click a homepage **photo-wall image link** to `about.html#memberX`, then show a `mailto:` link and an external W3Schools link |
+| **Member 5** | **Lesson 5** (Tables: `table`, `border`, `cellpadding`, `caption`, `thead`/`tbody`/`tfoot`, `th scope`, `td`, `colspan`) | Membership Directory on Home + Study Timetable; point out *Total Members* `colspan="5"` |
+| **Member 6** | **Lesson 6** (Images `img`/`figure`/`figcaption` & all 7 link types) | Group photo & thumbnails; click a *View Profile* anchor, a `mailto:` link, and an external W3Schools link |
 | **Member 7** | **Lesson 7** (Forms: `form`, `action`, `method` GET vs POST, `enctype`, `fieldset`/`legend`, `label for`/`id`, `name`) | Contact form boxes; submit **Quick Feedback** to show `?heard_from=…` appear in the URL |
 | **Member 8** | **Lesson 8** (Input types, radio vs checkbox, `select`/`optgroup`, `textarea`, validation, `<iframe>`) + close | Click *Send Message* on empty form to show `required` validation; fill valid sample & send; scroll inside the timetable `<iframe>` |
 
@@ -424,7 +395,7 @@ Exactly one per page — all four pages (`index.html`, `about.html`, `contact.ht
 Put the inner `<ul>` or `<ol>` **inside an `<li>`** before closing that `</li>` — shown in *Our Core Values* on `about.html`.
 
 **Q7. Difference between `<th>` and `<td>`? What do `scope` and `colspan` do?**  
-`<th>` is a header cell; `<td>` is a data cell. `scope="col"` / `scope="row"` tells screen readers whether a header labels a column or row. `colspan="4"` stretches one cell across four columns (our *Total Members* footer cell, followed by the fifth cell holding `8`).
+`<th>` is a header cell; `<td>` is a data cell. `scope="col"` / `scope="row"` tells screen readers whether a header labels a column or row. `colspan="5"` stretches one cell across five columns (our *Total Members* footer cell).
 
 **Q8. Why are `border`, `cellpadding` and `cellspacing` on `<table>`?**  
 In a pure-HTML assignment without CSS, `border="1"` shows table grid lines, `cellpadding="8"` adds breathing room inside cells, and `cellspacing="0"` removes gaps between cell borders. (In larger production sites, CSS handles these styles.)
@@ -456,12 +427,12 @@ HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields i
 
 - [ ] Search for `[Member` → **0 results** (all 8 real names entered).
 - [ ] Search for `REG/2026/` → **0 results** (all 8 real registration numbers entered).
-- [ ] `[Lecturer Name]` and each member's `[Degree Programme]` replaced (university name MMUST is already filled).
-- [ ] `groupm@example.com`, remaining `memberX@example.com` emails, and phone number updated in `contact.html` (and `about.html`).
-- [ ] Alfred (Member 8) confirms his registration prefix (`BIT/B/01-60173/2026` on Home vs `SIT/B/01-60173/2026` on About) so both match.
-- [ ] Real `member1.jpg` … `member8.jpg` in `Group_M_Portfolio/images/` (lowercase `.jpg`; Members 6 & 8 already added) — check the homepage **photo wall** updated automatically.
-- [ ] Open `Group_M_Portfolio/index.html` and click every menu link, all 8 photo-wall tiles / *View Profile* links, and *Back to top*.
-- [ ] Scroll `contact.html` to confirm `timetable.html` appears inside the `<iframe>`.
-- [ ] Test the contact form: empty submit shows validation; valid submit opens email app; Quick Feedback shows `?heard_from=…` in the URL.
-- [ ] Merge final changes to `main` → verify your **Vercel** site redeploys from `Group_M_Portfolio/` and shows the updated wall.
-- [ ] For offline upload: right-click **`Group_M_Portfolio/`** → **Send to → Compressed (zipped) folder** (it holds only the 4 `.html` files + `images/`). Keep all root docs outside.
+- [ ] `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
+- [ ] `groupm@example.com`, `member1@example.com` … `member8@example.com`, and phone number updated in `contact.html` (and `about.html`).
+- [ ] Real `group.jpg` and `member1.jpg` … `Alfred.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).
+- [ ] Open `Group_M_Portfolio/index.html` and click every menu link, all 8 *View Profile* links, and *Back to top*.
+- [ ] Scroll `contact.html` to confirm the timetable appears inside the `<iframe>`.
+- [ ] Test the contact form: empty submit shows validation; valid submit opens email app.
+- [ ] Alfred (Member 8) confirms his registration prefix (`BIT/B/01-60173/2026` on Home vs `SIT/B/01-60173/2026` on About) so both pages match.
+- [ ] Merge final changes to `main` → confirm your **Vercel** site redeploys from `Group_M_Portfolio/`.
+- [ ] Submit **only the `Group_M_Portfolio/` folder** (it holds the 4 `.html` files + `images/`). Right-click `Group_M_Portfolio` → **Send to → Compressed (zipped) folder** if uploading. Keep this guide, `PROJECT_PRESENTATION.*` and `README.md` outside.

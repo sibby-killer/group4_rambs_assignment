@@ -1,12 +1,12 @@
 # Group M — Teammate Guide & HTML Tag Walkthrough
 
 **Unit:** Web Technology 1 · CAT 2 (*My Digital Portfolio*)  
-**Website files (repo root):** `index.html`, `about.html`, `contact.html`, `timetable.html` + `images/` — pure HTML only  
+**Website folder to submit & deploy:** `Group_M_Portfolio/` (4 HTML pages + `images/` — pure HTML only)  
 **Purpose of this file:** Show every member how to update **only** their details/photo, and explain **every HTML tag used in our website and where it appears**.
 
-> This guide lives in **`docs/`** and is **only for your team** — do not include `docs/` or `README.md` when zipping the website for offline submission.
+> This guide stays at the repository root **outside** `Group_M_Portfolio/` and is **only for your team**. Submit **only** the `Group_M_Portfolio/` folder for offline upload.
 >
-> **Live website:** [https://sibby-killer.github.io/group4_rambs_assignment/](https://sibby-killer.github.io/group4_rambs_assignment/) — `index.html` now sits at the repository root, so GitHub Pages (`main` / `/ (root)`) opens the portfolio directly at this URL after changes merge to `main`.
+> **Hosting (Vercel):** The site is deployed on **Vercel** from the **`Group_M_Portfolio/`** folder (Vercel **Project Settings → General → Root Directory = `Group_M_Portfolio`**). Keep this folder structure unchanged; merging to `main` triggers Vercel to redeploy your existing site URL automatically.
 >
 > **Presenting to the class?** Use our single project-only script: **[`PROJECT_PRESENTATION.md`](PROJECT_PRESENTATION.md)** (or **`PROJECT_PRESENTATION.docx`**).
 
@@ -16,7 +16,7 @@
 
 1. [How to Open the Website](#1-how-to-open-the-website)
 2. [Editing Names, Registration Numbers & Group Details](#2-editing-names-registration-numbers--group-details)
-3. [Adding Real Photos (`images/` Folder — Auto-Updating Wall)](#3-adding-real-photos-images-folder--auto-updating-wall)
+3. [Adding Real Photos (`Group_M_Portfolio/images/` — Auto-Updating Wall)](#3-adding-real-photos-group_m_portfolioimages---auto-updating-wall)
 4. [What Each Page Contains & How Pages Link Together](#4-what-each-page-contains--how-pages-link-together)
 5. [Every HTML Tag Used in Our Website (Grouped into 8 Lessons)](#5-every-html-tag-used-in-our-website-grouped-into-8-lessons)
 6. [Dividing the Explanation Among All 8 Members](#6-dividing-the-explanation-among-all-8-members)
@@ -31,23 +31,24 @@ Everything in the repository is organised like this:
 
 ```text
 group4_rambs_assignment/
-├── index.html                  # ✅ Homepage (welcome + auto-updating 8-photo wall + directory + activities)
-├── about.html                  # ✅ About Group M & all 8 member profiles
-├── contact.html                # ✅ Contacts, interests, <iframe> timetable & forms
-├── timetable.html              # ✅ Study timetable embedded inside contact.html
-├── images/                     # ✅ member1.jpg … member8.jpg (real photos overwrite these exact names)
-├── .nojekyll                   # Tells GitHub Pages to serve static files as-is (hosting only)
-├── README.md                   # Repo front page: live link & quick start (do NOT include in offline zip)
-└── docs/                       # All documentation (do NOT include in offline zip)
-    ├── PROJECT_PRESENTATION.md / .docx   # Single project explanation for members & class
-    ├── GROUP_GUIDE.md / Group_M_Member_Guide.docx  # This editing & tag walkthrough guide
-    └── Web Design Assignment.docx        # Original CAT 2 brief
+├── Group_M_Portfolio/          # ✅ WEBSITE FOLDER (Vercel Root Directory; submit only this folder)
+│   ├── index.html              # Homepage: welcome + auto-updating 8-photo wall + directory + activities
+│   ├── about.html              # About Group M & all 8 member profiles
+│   ├── contact.html            # Contacts, interests, <iframe> timetable & forms
+│   ├── timetable.html          # Study timetable embedded inside contact.html
+│   └── images/                 # member1.jpg … member8.jpg (real photos overwrite these exact names)
+├── README.md                   # Short repo overview (do NOT submit)
+├── PROJECT_PRESENTATION.md     # Single project-only explanation for members & class (do NOT submit)
+├── PROJECT_PRESENTATION.docx   # Word copy of the project presentation doc (do NOT submit)
+├── GROUP_GUIDE.md              # This teammate editing & tag guide (do NOT submit)
+├── Group_M_Member_Guide.docx   # Word copy of this guide for WhatsApp (do NOT submit)
+└── Web Design Assignment.docx  # Original CAT 2 brief (do NOT submit)
 ```
 
-- **To view:** Double-click **`index.html`** in the repo root (or open the live URL above).
+- **To view:** Open `Group_M_Portfolio/` and double-click **`index.html`** (or open your Vercel site URL).
 - **To edit:** Open the repo folder in **VS Code** (or Notepad++/Notepad). Edit text between tags, save (`Ctrl + S`), then refresh the browser (`Ctrl + F5`).
-- **Important:** Keep all 4 `.html` files together at root, and keep photos inside `images/`. Do not rename HTML files or `memberX.jpg` slots.
-- **Offline submission zip:** Select **only** `index.html`, `about.html`, `contact.html`, `timetable.html` **and** the `images/` folder → right-click → **Send to → Compressed (zipped) folder**. Leave out `README.md`, `.nojekyll` and `docs/`.
+- **Important:** Keep all 4 `.html` files together inside `Group_M_Portfolio/`, and keep all photos inside `Group_M_Portfolio/images/`. Do not rename HTML files, move the folder, or rename `memberX.jpg` slots.
+- **Offline submission zip:** Right-click **`Group_M_Portfolio/`** → **Send to → Compressed (zipped) folder**. Keep all root guides and `README.md` outside.
 
 ### Quick VS Code Team Workflow (Edit Only Your Slot)
 
@@ -60,9 +61,9 @@ code .
 git checkout main
 git pull origin main
 
-# ...replace images/memberX.jpg + your name/reg/email/bio (Sections 2 & 3), save & test...
+# ...overwrite Group_M_Portfolio/images/memberX.jpg + your details (Sections 2 & 3), save & test...
 
-git add index.html about.html contact.html images
+git add Group_M_Portfolio
 git commit -m "Member X: add my details and photo"
 git pull origin main --rebase
 git push origin main
@@ -74,8 +75,8 @@ git push origin main
 ## 2. Editing Names, Registration Numbers & Group Details
 
 The fastest way is **Find and Replace** in VS Code:
-1. Open the **repo root folder** in VS Code.
-2. Press **`Ctrl + Shift + H`** (Replace in Files) and set **files to include** to **`*.html`** so replacements only touch website pages, never these docs.
+1. Open the **`Group_M_Portfolio/`** folder in VS Code (or open the repo root and set **files to include** to **`Group_M_Portfolio/*.html`**).
+2. Press **`Ctrl + Shift + H`** (Replace in Files) so replacements only touch website pages, never these docs.
 3. Type your placeholder in **Find**, type your real detail in **Replace**, and click **Replace All**.
 
 ### 2.1 Member Placeholders (Do This for Members 1 to 8)
@@ -91,7 +92,7 @@ The fastest way is **Find and Replace** in VS Code:
 | 7 | `[Member 7 Full Name]` | `REG/2026/007` | `member7@example.com` | Research Coordinator |
 | 8 | Already set: **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About: `SIT/B/01-60173/2026` — confirm)* | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
 
-Replacing `[Member 1 Full Name]` across `*.html` automatically updates the homepage **photo-wall tile and `alt` text**, homepage directory row, About profile heading and `alt` text, and Contact page email list.
+Replacing `[Member 1 Full Name]` across `Group_M_Portfolio/*.html` automatically updates the homepage **photo-wall tile and `alt` text**, homepage directory row, About profile heading and `alt` text, and Contact page email list.
 
 ### 2.2 Personal Bios & Skills (`about.html`)
 
@@ -117,14 +118,14 @@ Each member's profile is marked with comments in `about.html`:
 
 ---
 
-## 3. Adding Real Photos (`images/` Folder — Auto-Updating Wall)
+## 3. Adding Real Photos (`Group_M_Portfolio/images/` — Auto-Updating Wall)
 
 Every member has **one fixed image file**: `images/member1.jpg` … `images/member8.jpg`.
 The homepage **group photo wall** (`index.html`) and the **About profile** (`about.html`) both load that same file, so **overwriting your one `.jpg` updates your picture everywhere automatically**. There is **no separate `group.jpg` banner** to maintain, and you **never edit `<img src>`**.
 
 > Member 6's real photo (formerly `Spydah.jpg`) is now **`member6.jpg`**, and Member 8's real photo (formerly `Alfred.jpg`) is now **`member8.jpg`** — their images are preserved; only the slot names are unified.
 
-### 3.1 Exact File Names to Use (Inside `images/`)
+### 3.1 Exact File Names to Use (Inside `Group_M_Portfolio/images/`)
 
 | Member | Overwrite this file | Updates automatically in |
 | :-: | :--- | :--- |
@@ -142,7 +143,7 @@ The homepage **group photo wall** (`index.html`) and the **About profile** (`abo
 1. **Use lowercase `.jpg`:** `member1.jpg` works; `Member1.JPG` or `member1.png` will **not** match `src="images/member1.jpg"`.
    - If your phone saves `.png`, `.jpeg` or `.heic`: open the photo in **Paint** (Windows) or **Preview/Photos**, choose **Save As / Export → JPEG (`.jpg`)**, and type the exact name above. On WhatsApp/Web, any free *"PNG/HEIC to JPG converter"* also works.
    - In Windows File Explorer, turn on **View → File name extensions** so you don't accidentally name a file `member1.jpg.png`.
-2. **Confirm overwrite:** When copying into `images/`, choose **Replace the file in the destination**.
+2. **Confirm overwrite:** When copying into `Group_M_Portfolio/images/`, choose **Replace the file in the destination**.
 3. **Orientation & size:** Portrait or square headshots look best. Only `width` is set in the HTML (`110` in the wall, `180` on About), so the browser keeps your photo's natural proportions (no stretching). Resize very large phone photos to around 800–1200 px wide so pages load fast.
 4. **Refresh:** Press `Ctrl + F5` in the browser after replacing a photo to bypass the cached placeholder.
 
@@ -321,7 +322,7 @@ We have **three tables**:
 | `<img>` | `src` (file path), `alt` (alternative text for screen readers / broken images), `width` (display width in pixels: `110` for wall tiles, `180` for About portraits) | **16 images total**: 8 wall photos on `index.html` + 8 portraits on `about.html` — all loading `images/member1.jpg` … `member8.jpg` |
 | `<figure>` + `<figcaption>` | Groups the photo-wall table with its visible caption | *Our Group in Pictures* on `index.html` (around lines 41–71) |
 
-`<img>` is a **void element** (no `</img>`). Paths like `images/member1.jpg` are **relative paths** — they start from the root `.html` file and look inside `images/`.
+`<img>` is a **void element** (no `</img>`). Paths like `images/member1.jpg` are **relative paths** — they start from the `.html` file inside `Group_M_Portfolio/` and look inside `images/`.
 
 #### B. Links (`<a href="…"> … </a>`) — All 8 Types We Use
 
@@ -458,9 +459,9 @@ HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields i
 - [ ] `[Lecturer Name]` and each member's `[Degree Programme]` replaced (university name MMUST is already filled).
 - [ ] `groupm@example.com`, remaining `memberX@example.com` emails, and phone number updated in `contact.html` (and `about.html`).
 - [ ] Alfred (Member 8) confirms his registration prefix (`BIT/B/01-60173/2026` on Home vs `SIT/B/01-60173/2026` on About) so both match.
-- [ ] Real `member1.jpg` … `member8.jpg` in `images/` (lowercase `.jpg`; Members 6 & 8 already added) — check the homepage **photo wall** updated automatically.
-- [ ] Open root `index.html` and click every menu link, all 8 photo-wall tiles / *View Profile* links, and *Back to top*.
+- [ ] Real `member1.jpg` … `member8.jpg` in `Group_M_Portfolio/images/` (lowercase `.jpg`; Members 6 & 8 already added) — check the homepage **photo wall** updated automatically.
+- [ ] Open `Group_M_Portfolio/index.html` and click every menu link, all 8 photo-wall tiles / *View Profile* links, and *Back to top*.
 - [ ] Scroll `contact.html` to confirm `timetable.html` appears inside the `<iframe>`.
 - [ ] Test the contact form: empty submit shows validation; valid submit opens email app; Quick Feedback shows `?heard_from=…` in the URL.
-- [ ] Merge final changes to `main` → verify **https://sibby-killer.github.io/group4_rambs_assignment/** opens the portfolio directly.
-- [ ] For offline upload: zip **only** `index.html`, `about.html`, `contact.html`, `timetable.html` **+ `images/`** (exclude `README.md`, `.nojekyll` and `docs/`).
+- [ ] Merge final changes to `main` → verify your **Vercel** site redeploys from `Group_M_Portfolio/` and shows the updated wall.
+- [ ] For offline upload: right-click **`Group_M_Portfolio/`** → **Send to → Compressed (zipped) folder** (it holds only the 4 `.html` files + `images/`). Keep all root docs outside.

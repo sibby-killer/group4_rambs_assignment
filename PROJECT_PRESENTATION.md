@@ -3,8 +3,8 @@
 **Unit:** Web Technology 1 · CAT 2 (*"My Digital Portfolio"*)  
 **Institution:** Masinde Muliro University of Science and Technology  
 **Group:** Group M — **8 Members**  
-**Live website:** [https://sibby-killer.github.io/group4_rambs_assignment/](https://sibby-killer.github.io/group4_rambs_assignment/)  
-**Technology:** **Pure HTML5 only** (4 HTML pages + local `images/` folder; no CSS, no JavaScript, no frameworks)
+**Website folder & hosting:** `Group_M_Portfolio/` — deployed on **Vercel** (Root Directory: `Group_M_Portfolio`; share your Vercel site link)  
+**Technology:** **Pure HTML5 only** (4 HTML pages + local `Group_M_Portfolio/images/` folder; no CSS, no JavaScript, no frameworks)
 
 > **Use this one document** to understand the project and present it to the class. It explains what the website does, how each page and feature works, where every CAT 2 requirement is demonstrated, and what each of the 8 members says during the presentation.
 

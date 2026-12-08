@@ -1,55 +1,51 @@
-# Group M — Digital Portfolio (Web Technology 1 · CAT 2)
+# Group M — Digital Group Portfolio (Web Technology 1 · CAT 2)
 
-A complete **pure HTML** group portfolio website for **8 members** — no CSS, no JavaScript, no installation and no internet needed to view it.
+Pure-HTML5 digital portfolio for **Group M (8 members)**, **Masinde Muliro University of Science and Technology**.  
+Built directly from `Web Design Assignment.docx` (*"My Digital Portfolio"* — headings, lists, tables, forms, frame, images and links) with **no CSS, no JavaScript, and no external dependencies**.
 
-## 🌐 Live Website (GitHub Pages)
+## Live Website (Vercel)
 
-**Live link:** **[https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/](https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/)**
-
-All website files are already on `main` inside `Group_M_Portfolio/`, and every internal link/image uses relative paths, so **no build step or workflow file is needed**.
-
-### Turn on hosting (one-time, ~30 seconds — repo owner)
-> GitHub blocks automation tokens without Pages administration access from flipping this switch (`403 Resource not accessible by integration`), so do this once while signed in to GitHub:
-
-1. Open **[Settings → Pages](https://github.com/sibby-killer/group4_rambs_assignment/settings/pages)**.
-2. Under **Build and deployment → Source**, select **Deploy from a branch**.
-3. Under **Branch**, select **`main`** and folder **`/ (root)`**, then click **Save**.
-4. Wait ~1 minute, then open **https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/** (check **[Actions](https://github.com/sibby-killer/group4_rambs_assignment/actions)** for the `pages build and deployment` run).
-
-After that, every push or merged PR to `main` updates the live site automatically.
-
-### Show the live link in the repo's "About" box (one-time)
-On the [repository page](https://github.com/sibby-killer/group4_rambs_assignment), click the **⚙️ next to About** (top-right), paste the URL below into **Website**, and click **Save changes**:
-```text
-https://sibby-killer.github.io/group4_rambs_assignment/Group_M_Portfolio/
-```
+The website lives in **`Group_M_Portfolio/`** and is deployed on **Vercel** with **Root Directory = `Group_M_Portfolio`** (Vercel **Project Settings → General → Root Directory**).  
+Keep this folder layout unchanged — merging updates into `main` redeploys your existing Vercel site URL automatically.
 
 ## Repository Layout
 
 ```text
 group4_rambs_assignment/
-├── Group_M_Portfolio/          # ✅ SUBMIT ONLY THIS FOLDER
-│   ├── index.html              # Homepage: welcome, group photo, group facts, member directory table
-│   ├── about.html              # About Group M: mission, goals, values & all 8 member profiles
-│   ├── contact.html            # Contacts, shared interests, <iframe> timetable & forms
-│   ├── timetable.html          # Weekly study timetable (shown inside contact.html)
-│   └── images/                 # group.jpg + member1.jpg … Alfred.jpg
-├── README.md                   # This file — live link & quick overview (outside the submission folder)
-├── GROUP_GUIDE.md              # Teammate guide: editing steps + every HTML tag explained
-├── Group_M_Member_Guide.docx   # Word copy of the guide (share on WhatsApp / print)
+├── Group_M_Portfolio/          # Complete pure-HTML website (Vercel root; submit only this folder)
+│   ├── index.html              # Homepage: welcome, auto-updating 8-photo wall, facts (<dl>), directory table, activities
+│   ├── about.html              # About Group M: mission, goals (<ol>), nested values, 8 member profiles (<article id="member1..8">)
+│   ├── contact.html            # Contacts (<address>), shared interests, <iframe> timetable, POST contact form & GET feedback form
+│   ├── timetable.html          # Weekly study timetable displayed inside contact.html via <iframe>
+│   └── images/
+│       ├── member1.jpg … member5.jpg
+│       ├── member6.jpg         # Humphrey Amuko (real photo)
+│       ├── member7.jpg
+│       └── member8.jpg         # Alfred Nyongesa (real photo)
+├── README.md                   # This file
+├── PROJECT_PRESENTATION.md     # Single project-only explanation for members & class
+├── PROJECT_PRESENTATION.docx   # Word copy of the project presentation doc
+├── GROUP_GUIDE.md              # Teammate editing guide + full HTML tag walkthrough + Q&A
+├── Group_M_Member_Guide.docx   # Word copy of GROUP_GUIDE.md
 └── Web Design Assignment.docx  # Original CAT 2 assignment brief
 ```
 
-## How to Open
-Open **`Group_M_Portfolio/`** and double-click **`index.html`** in any browser.
+## Viewing Locally
 
-## Before Submitting — Edit Details & Drop Photos
+Open `Group_M_Portfolio/` and double-click **`index.html`** (or run `python3 -m http.server 8000` inside `Group_M_Portfolio/` and open `http://localhost:8000`). Keep all four `.html` files together with `images/` inside `Group_M_Portfolio/`.
 
-1. **Names:** Replace `[Member 1 Full Name]` … `[Member 8 Full Name]`.
-2. **Registration numbers:** Replace `REG/2026/001` … `REG/2026/008`.
-3. **Group details:** Replace `Masinde Muliro University of Sciance and Technology`, `[Lecturer Name]`, `[Degree Programme]`, `groupm@example.com`, `+254 700 000 000`, and `member1@example.com` … `member8@example.com`.
-4. **Photos:** Drop real photos into **`Group_M_Portfolio/images/`** and overwrite the placeholders using these **exact lowercase `.jpg` names** (no HTML edits needed):
-   - Group photo → `group.jpg`
-   - Members 1–8 → `member1.jpg`, `member2.jpg`, `member3.jpg`, `member4.jpg`, `member5.jpg`, `Spydah.jpg`, `member7.jpg`, `Alfred.jpg`
+## One-Edit Member Updates
 
-> Full instructions and tag-by-tag explanations are in **[`GROUP_GUIDE.md`](GROUP_GUIDE.md)** (and **`Group_M_Member_Guide.docx`**). Keep those guide files outside — submit **only `Group_M_Portfolio/`**.
+1. **Photo:** Overwrite **only** `Group_M_Portfolio/images/memberX.jpg` (`X` = your member number `1`–`8`, lowercase `.jpg`). Both the **homepage group photo wall** and your **About profile** load that same file, so your picture updates everywhere automatically — no separate group banner and no `<img src>` edits.
+2. **Details:** Open `Group_M_Portfolio/` in VS Code (or set *files to include* to **`Group_M_Portfolio/*.html`**), press **`Ctrl + Shift + H`**, and replace `[Member X Full Name]`, your reg number and email. Personalise your `<!-- MEMBER X START -->` block in `Group_M_Portfolio/about.html` (programme, bio, skills). Keep `id="memberX"` unchanged so homepage tiles and *View Profile* links still jump to you.
+
+Full step-by-step instructions and Git commands: [`GROUP_GUIDE.md`](GROUP_GUIDE.md) / [`Group_M_Member_Guide.docx`](Group_M_Member_Guide.docx).  
+Class presentation script & feature explanation: [`PROJECT_PRESENTATION.md`](PROJECT_PRESENTATION.md) / [`PROJECT_PRESENTATION.docx`](PROJECT_PRESENTATION.docx).
+
+## Before Final Submission
+
+- Replace remaining placeholders: Members **1–5 & 7** details, `[Lecturer Name]`, `[Degree Programme]`, group email and phone.
+- Confirm **Member 8 (Alfred)**'s registration prefix (`BIT/B/01-60173/2026` on Home vs `SIT/B/01-60173/2026` on About) so both pages match.
+- Click through the menu, all 8 photo tiles / *View Profile* links, the embedded timetable `<iframe>`, and test form validation.
+- **Live submission:** share your **Vercel** deployment URL.
+- **Offline `.zip` upload:** right-click **`Group_M_Portfolio/`** → *Send to → Compressed (zipped) folder*. Keep `README.md` and all root guides/brief outside the zip.

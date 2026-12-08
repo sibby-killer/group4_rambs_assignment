@@ -1,4 +1,4 @@
-# Group M — Teammate Guide & HTML Tag Walkthrough
+# Winners — Teammate Guide & HTML Tag Walkthrough
 
 **Unit:** Web Technology 1 · CAT 2 (*My Digital Portfolio*)  
 **Website folder to submit:** `Group_M_Portfolio/` (4 HTML pages with inline CSS + `images/` folder — no external CSS or JS)  
@@ -33,9 +33,10 @@ Everything in the repository is organised like this:
 group4_rambs_assignment/
 ├── Group_M_Portfolio/          # ✅ SUBMIT ONLY THIS FOLDER (complete HTML website + inline CSS)
 │   ├── index.html              # Homepage
-│   ├── about.html              # About Group M & 8 member profiles
+│   ├── about.html              # About Winners & 8 member profiles
 │   ├── contact.html            # Contacts, interests, iframe timetable & forms
 │   ├── timetable.html          # Study timetable page embedded in contact.html
+│   ├── README.md               # Brief submission overview + all 8 names & reg numbers
 │   └── images/                 # group.jpg + member1.jpg … Alfred.jpg
 ├── README.md                   # Short repo overview (do NOT submit)
 ├── PROJECT_PRESENTATION.md     # Project-only explanation for members & class (do NOT submit)
@@ -75,8 +76,8 @@ All **8 member names** are filled across Home, About and Contact, and no two mem
 
 ### 2.2 Personal Bios & Skills (`about.html`)
 
-Each member's profile is marked with comments in `about.html`:
-- Search **`MEMBER 1 START`** (around line 93) through **`MEMBER 8 START`** (around line 276).
+Each member's profile is marked with a short developer comment in `about.html`:
+- Search **`<!-- Profile 1:`** (`id="member1"`) through **`<!-- Profile 8:`** (`id="member8"`), around lines 144–320. Comments describe what each block does (no `EDIT:` prompts remain in the site code).
 - Inside your `<article>` block you can personalise:
   - `[Degree Programme]` → e.g. `BSc. Computer Science`
   - Group Role (if your group uses different titles)
@@ -89,11 +90,11 @@ Each member's profile is marked with comments in `about.html`:
 | Placeholder | Where it appears | Replace with |
 | :--- | :--- | :--- |
 | `Masinde Muliro University of Science and Technology` | Header of `index.html`, `about.html`, `contact.html`; group facts on `index.html`; `address` on `contact.html` | Your university/college name |
-| `[Lecturer Name]` | `index.html` (*Group at a Glance*) | Your lecturer's name |
-| `groupm@example.com` | `contact.html` (`mailto:` link and form `action`) | Group leader's real email |
-| `+254 700 000 000` / `tel:+254700000000` | `contact.html` | Leader's phone (`tel:` must have **no spaces**, e.g. `tel:+254712345678`) |
+| `Dr.Rambim` | `index.html` (*Group at a Glance*) | Already entered; adjust spacing/title if your lecturer prefers |
+| `winners@gmail.com` | `contact.html` (`mailto:` link, form `action`, Whole Group option) | Set as the **test group email**; replace only if you get an official group inbox |
+| `+254 710 101 010` / `tel:+254710101010` | `contact.html` (`<address>`) | Normalized from `+25471010101010` (extra `10`); confirm the real phone (`tel:` has no spaces, 9 digits after `+254`) |
 | Timetable days/times/venues | `timetable.html` | Your real group study times (optional) |
-| `Group M` | All pages | Only change if your official group name/number differs |
+| `Winners` | All pages + `Group_M_Portfolio/README.md` | Official group name (folder stays `Group_M_Portfolio/` for Vercel) |
 
 ---
 
@@ -164,8 +165,8 @@ Every HTML page (`index.html`, `about.html`, `contact.html`, `timetable.html`) u
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Group M digital portfolio — Web Technology 1 group website.">
-  <title>Group M | Home</title>
+  <meta name="description" content="Winners digital portfolio — Web Technology 1 group website.">
+  <title>Winners | Home</title>
 </head>
 <body id="top">
   <!-- visible page content goes here -->
@@ -181,9 +182,9 @@ Every HTML page (`index.html`, `about.html`, `contact.html`, `timetable.html`) u
 | `<meta charset="UTF-8">` | Sets character encoding so symbols like `©`, `—`, `·` and international characters display properly. Void tag (no closing tag). | `<head>` of all 4 pages |
 | `<meta name="viewport" content="width=device-width, initial-scale=1.0">` | Makes the page match phone screen width instead of shrinking desktop width on mobile. | `<head>` of all 4 pages |
 | `<meta name="description" content="…">` | Short summary of the page used by search engines. | `<head>` of all 4 pages |
-| `<title>` … `</title>` | Sets the text on the **browser tab** and bookmark name (each page has its own title, e.g. `Group M \| Home`). | `<head>` of all 4 pages |
+| `<title>` … `</title>` | Sets the text on the **browser tab** and bookmark name (each page has its own title, e.g. `Winners \| Home`). | `<head>` of all 4 pages |
 | `<body id="top">` … `</body>` | Contains **everything visible** on the page. `id="top"` is the target for the *Back to top* link. | Every page |
-| `<!-- comment -->` | HTML comment — visible only in code, ignored by the browser. | Marks sections like `<!-- MEMBER 1 -->` and `<!-- ===== MEMBER 1 START … ===== -->` to make editing easy |
+| `<!-- comment -->` | HTML comment — visible only in code, ignored by the browser. | Concise developer notes explaining what each block does, e.g. `<!-- 1. Joy Akoli — Group Leader -->` and `<!-- Profile 1: Joy Akoli — Group Leader (#member1) -->` |
 
 ### Lesson 2 — Page Layout / Semantic Sectioning Tags
 
@@ -204,14 +205,14 @@ Every HTML page (`index.html`, `about.html`, `contact.html`, `timetable.html`) u
 
 | Tag | Count in our site | How we use it |
 | :--- | :-: | :--- |
-| `<h1>` | 4 (**1 per page**) | Main page title: *Group M Digital Portfolio*, *About Group M*, *Contact Group M & Our Interests*, *Group M Study Timetable* |
-| `<h2>` | 10 | Major section titles: *Welcome to Group M*, *Our Members*, *Meet Our Members*, *Send Us a Message*, etc. |
+| `<h1>` | 4 (**1 per page**) | Main page title: *Winners Digital Portfolio*, *About Winners*, *Contact Winners & Our Interests*, *Winners Study Timetable* |
+| `<h2>` | 10 | Major section titles: *Welcome to Winners*, *Our Members*, *Meet Our Members*, *Send Us a Message*, etc. |
 | `<h3>` | 16 | Subsections and member names (*Our Mission*, *Membership Directory*, *1. Joy Akoli*) |
 | `<h4>` | 16 | Sub-headings inside each member profile: *About Me* and *Skills & Interests* |
 | `<h5>` | 3 | Footer heading: *Quick Links* |
-| `<h6>` | 3 | Smallest heading: *Web Technology 1 · Group M Portfolio* in the footer |
+| `<h6>` | 3 | Smallest heading: *Web Technology 1 · Winners Portfolio* in the footer |
 | `<p>` | 45 | Paragraphs of text (welcome text, bios, instructions) |
-| `<strong>` | many | Marks important text in bold (`<strong>Group M</strong>`, `<strong>Registration Number:</strong>`) |
+| `<strong>` | many | Marks important text in bold (`<strong>Winners</strong>`, `<strong>Registration Number:</strong>`) |
 | `<blockquote>` | 1 | Indented quotation for our **Mission** statement on `about.html` (line ~34) |
 | `<small>` | 1 | Fine-print note under the contact form explaining that Send opens the email app |
 | `<br>` | many | Single line break inside member details (`Reg No` / `Role` / `Programme` / `Email`) and between form fields. Void tag. |
@@ -246,7 +247,7 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 
 ```html
 <table border="1" cellpadding="8" cellspacing="0">
-  <caption><strong>Group M Membership List</strong></caption>
+  <caption><strong>Winners Membership List</strong></caption>
   <thead>
     <tr>
       <th scope="col">Photo</th>
@@ -311,13 +312,13 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 ### Lesson 7 — Forms: Structure, Labels & Methods
 
 `contact.html` has **two forms**:
-1. **Main Contact Form** (line ~90): `<form action="mailto:groupm@example.com" method="post" enctype="text/plain">`
+1. **Main Contact Form** (line ~90): `<form action="mailto:winners@gmail.com" method="post" enctype="text/plain">`
 2. **Quick Feedback Form** (line ~163): `<form action="contact.html" method="get">`
 
 | Tag / Attribute | What it does in our forms |
 | :--- | :--- |
 | `<form>` | Wraps all input controls and buttons that are submitted together. |
-| `action` | Destination for the data. `mailto:groupm@example.com` opens the visitor's email app with the answers (pure HTML needs no server); `contact.html` reloads the same page for the GET demo. |
+| `action` | Destination for the data. `mailto:winners@gmail.com` opens the visitor's email app with the answers (pure HTML needs no server); `contact.html` reloads the same page for the GET demo. |
 | `method="post"` | Sends form data in the request body — **not visible in the URL**. Used for personal messages. |
 | `method="get"` | Appends data to the URL after `?` — submit *Quick Feedback* and watch the address bar become `contact.html?heard_from=Classmate`. |
 | `enctype="text/plain"` | Formats a `mailto:` form submission as readable plain text lines (`Full_Name=Jane`) in the email body. |
@@ -346,7 +347,7 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
 #### B. Frame (`<iframe>`) — `contact.html` line ~78
 
 ```html
-<iframe src="timetable.html" title="Group M Weekly Study Timetable" width="700" height="380"></iframe>
+<iframe src="timetable.html" title="Winners Weekly Study Timetable" width="700" height="380"></iframe>
 ```
 
 - **`<iframe>` (inline frame)** displays one complete HTML page (`timetable.html`) **inside another page** (`contact.html`).
@@ -432,7 +433,7 @@ Radio buttons sharing `name="Sender_Type"` allow **only one** selection. Checkbo
 `get` appends answers to the URL after `?` (our *Quick Feedback* form shows `?heard_from=Classmate`). `post` sends data in the request body instead of the URL (our main *Contact Form*).
 
 **Q12. How does your contact form work without JavaScript or a backend?**  
-HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields in the browser. Once valid, `action="mailto:groupm@example.com"` with `enctype="text/plain"` opens the visitor's email client with the form answers ready to send.
+HTML5 attributes (`required`, `type="email"`, `minlength`) validate the fields in the browser. Once valid, `action="mailto:winners@gmail.com"` with `enctype="text/plain"` opens the visitor's email client with the form answers ready to send.
 
 **Q13. What is `<iframe>` and why not `<frameset>`?**  
 `<iframe>` embeds another HTML document (`timetable.html`) inside a normal page. `<frameset>` and `<frame>` are obsolete in HTML5 because they broke bookmarking and accessibility.
@@ -452,11 +453,14 @@ Each page keeps its HTML structure and uses inline `style` attributes for fluid 
 
 ## 8. Final Checklist Before Submission
 
+- [x] Group renamed to **Winners** across all 4 pages; `Group_M_Portfolio/README.md` added with brief overview + all 8 names & reg numbers.
+- [x] Broken `<title Winners | Home</title>` from `e35d118` fixed to `<title>Winners | Home</title>` (restores rendering; previously swallowed the body and showed a blank page).
+- [x] Template `EDIT:` / `MEMBER n START` comments replaced with developer comments explaining what the code does.
 - [x] Search `Group_M_Portfolio/*.html` for `[Member` → **0 results** (all 8 names entered).
 - [x] Search `Group_M_Portfolio/*.html` for `REG/2026/` → **0 results**; no two members share a reg number.
 - [ ] Replace Beldine's `[Confirm Reg No.]` with her real number; confirm Rose (`SIT/B/01-60099/2026` vs `01-60100`).
-- [ ] `Masinde Muliro University of Science and Technology`, `[Lecturer Name]`, and `[Degree Programme]` replaced.
-- [ ] `groupm@example.com`, `member1@example.com` … `member8@example.com`, and phone number updated in `contact.html` (and `about.html`).
+- [x] `Masinde Muliro University of Science and Technology`, lecturer name, and `winners@gmail.com` (test email) set; `[Degree Programme]` still to personalise.
+- [ ] Confirm phone `+254 710 101 010` (`tel:+254710101010`); replace `member1@example.com`–`member4@example.com` and `member7@example.com` in `contact.html` and `about.html`.
 - [ ] Real `group.jpg` and `member1.jpg` … `Alfred.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).
 - [ ] Open `Group_M_Portfolio/index.html` and click every menu link, all 8 *View Profile* links, and *Back to top*.
 - [ ] Scroll `contact.html` to confirm the timetable appears inside the `<iframe>`.

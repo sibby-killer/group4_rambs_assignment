@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contact Group M, see our shared interests, weekly study timetable and send us a message.">
-  <title>Group M | Contact &amp; Interests</title>
-  <!-- Inline style attributes set colours, spacing and fluid sizes; this in-page
-       <style> block adds hover/focus states and @media rules that style="" cannot express.
-       No external stylesheet and no JavaScript are used. -->
+  <meta name="description" content="Contact Winners, see our shared interests, weekly study timetable and send us a message.">
+  <title>Winners | Contact &amp; Interests</title>
+  <!-- Presentation layer: inline style attributes handle component styling and fluid
+       sizing; this block adds @media breakpoints, hover and keyboard-focus states.
+       Self-contained per page: no external stylesheet or JavaScript. -->
   <style>
     *, *::before, *::after { box-sizing: border-box; }
     html { color-scheme: light; -webkit-text-size-adjust: 100%; }
@@ -64,9 +64,9 @@
 </head>
 <body id="top" style="margin:0; padding:0 16px 24px; font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size:16px; line-height:1.6; color:#1f2937; background:#eef2f7;">
 
-  <!-- ================= HEADER & NAVIGATION ================= -->
+  <!-- Site header, unit/institution line, and primary navigation -->
   <header style="max-width:980px; margin:16px auto 0; padding:clamp(16px, 3.5vw, 26px); background:linear-gradient(135deg, #16294d, #0b57a4); color:#ffffff; border-radius:14px; box-shadow:0 4px 14px rgba(22,41,77,.14);">
-    <h1 style="margin:0 0 6px; font-size:clamp(1.45rem, 4vw, 2.05rem); line-height:1.25; letter-spacing:-0.01em;">Contact Group M &amp; Our Interests</h1>
+    <h1 style="margin:0 0 6px; font-size:clamp(1.45rem, 4vw, 2.05rem); line-height:1.25; letter-spacing:-0.01em;">Contact Winners &amp; Our Interests</h1>
     <p style="margin:0 0 16px; color:#dbe7fa; font-size:0.98rem;"><strong>Web Technology 1</strong> &middot; Masinde Muliro University of Science and Technology</p>
     <nav class="site-nav" aria-label="Primary" style="display:flex; flex-wrap:wrap; gap:8px;">
       <a href="index.html">Home</a>
@@ -77,15 +77,15 @@
   </header>
 
   <main style="max-width:980px; margin:0 auto;">
-    <!-- ================= GROUP CONTACT DETAILS ================= -->
+    <!-- Group contact address and direct per-member mailto: list -->
     <section id="contact-details" style="margin:16px 0; padding:clamp(16px, 3vw, 24px); background:#ffffff; border:1px solid #dfe7f2; border-radius:12px; box-shadow:0 1px 3px rgba(15,35,65,.05);">
       <h2 style="margin:0 0 12px; color:#16294d; font-size:clamp(1.2rem, 2.6vw, 1.45rem); line-height:1.3;">Reach Us</h2>
-      <!-- EDIT: Replace group email, phone and university below -->
+      <!-- Semantic contact block with email and click-to-call links -->
       <address style="font-style:normal; margin:0 0 16px; padding:14px 16px; background:#f4f8fd; border-left:4px solid #0b57a4; border-radius:0 8px 8px 0;">
-        <strong>Group M — Web Technology 1</strong><br>
+        <strong>Winners — Web Technology 1</strong><br>
         Masinde Muliro University of Science and Technology, Kakamega, Kenya<br>
         Email: <a href="mailto:winners@gmail.com">winners@gmail.com</a><br>
-        Phone / WhatsApp: <a href="tel:+25471010101010">+254&nbsp;700&nbsp;000&nbsp;000</a><br>
+        Phone / WhatsApp: <a href="tel:+254710101010">+254&nbsp;710&nbsp;101&nbsp;010</a><br>
         Available: Monday to Friday, 14:00 &ndash; 17:00
       </address>
 
@@ -104,10 +104,10 @@
 
     <hr style="border:0; height:0; margin:0;">
 
-    <!-- ================= SHARED INTERESTS & EXTERNAL LINKS ================= -->
+    <!-- Shared interests and rel="noopener noreferrer" external learning links -->
     <section id="interests" style="margin:16px 0; padding:clamp(16px, 3vw, 24px); background:#ffffff; border:1px solid #dfe7f2; border-radius:12px; box-shadow:0 1px 3px rgba(15,35,65,.05);">
       <h2 style="margin:0 0 12px; color:#16294d; font-size:clamp(1.2rem, 2.6vw, 1.45rem); line-height:1.3;">Our Shared Interests</h2>
-      <p>When we are not working on class tasks, Group M members enjoy:</p>
+      <p>When we are not working on class tasks, Winners members enjoy:</p>
       <ul>
         <li>Web design and building small websites</li>
         <li>Campus hackathons, coding clubs and tech meetups</li>
@@ -126,24 +126,24 @@
 
     <hr style="border:0; height:0; margin:0;">
 
-    <!-- ================= EMBEDDED FRAME (IFRAME) ================= -->
+    <!-- Fluid <iframe> embedding timetable.html (lazy-loaded, accessible title) -->
     <section id="study-timetable" style="margin:16px 0; padding:clamp(16px, 3vw, 24px); background:#ffffff; border:1px solid #dfe7f2; border-radius:12px; box-shadow:0 1px 3px rgba(15,35,65,.05);">
       <h2 style="margin:0 0 12px; color:#16294d; font-size:clamp(1.2rem, 2.6vw, 1.45rem); line-height:1.3;">Our Weekly Study Timetable</h2>
       <p>Below is our regular group study schedule, displayed inside this page:</p>
 
-      <iframe class="timetable-frame" src="timetable.html" title="Group M Weekly Study Timetable" width="700" height="380" loading="lazy" style="display:block; width:100%; max-width:100%; border:1px solid #cbd7e6; border-radius:10px; background:#ffffff;"></iframe>
+      <iframe class="timetable-frame" src="timetable.html" title="Winners Weekly Study Timetable" width="700" height="380" loading="lazy" style="display:block; width:100%; max-width:100%; border:1px solid #cbd7e6; border-radius:10px; background:#ffffff;"></iframe>
       <p><a href="timetable.html" target="_blank" rel="noopener">Open timetable in a new tab</a></p>
     </section>
 
     <hr style="border:0; height:0; margin:0;">
 
-    <!-- ================= CONTACT FORM ================= -->
+    <!-- Main contact form (POST) and Quick Feedback demo (GET) -->
     <section id="contact-form" style="margin:16px 0; padding:clamp(16px, 3vw, 24px); background:#ffffff; border:1px solid #dfe7f2; border-radius:12px; box-shadow:0 1px 3px rgba(15,35,65,.05);">
       <h2 style="margin:0 0 12px; color:#16294d; font-size:clamp(1.2rem, 2.6vw, 1.45rem); line-height:1.3;">Send Us a Message</h2>
       <p>Fields marked with * must be filled in before sending.</p>
 
-      <!-- Pure HTML form: validates in the browser, then opens the visitor's email app -->
-      <form action="mailto:groupm@example.com" method="post" enctype="text/plain" style="margin:0; display:grid; gap:14px;">
+      <!-- Native HTML5 constraint validation; enctype="text/plain" sends name=value lines to the visitor's mail client -->
+      <form action="mailto:winners@gmail.com" method="post" enctype="text/plain" style="margin:0; display:grid; gap:14px;">
         <fieldset style="min-width:0; margin:0; padding:clamp(14px, 2.5vw, 20px); border:1px solid #cbd7e6; border-radius:10px; background:#f9fbfe;">
           <legend style="padding:0 6px; color:#16294d;"><strong>Your Details</strong></legend>
 
@@ -159,7 +159,7 @@
 
           <div class="form-row" style="margin-bottom:0;">
             <label for="phone">Phone Number (optional):</label>
-            <input type="tel" id="phone" name="Phone" size="40" placeholder="+254 700 000 000" style="display:block; width:100%; max-width:480px; padding:10px 12px; border:1px solid #b8c6d9; border-radius:8px; background:#ffffff; color:#1f2937; font:inherit;">
+            <input type="tel" id="phone" name="Phone" size="40" placeholder="e.g. +254 712 345 678" style="display:block; width:100%; max-width:480px; padding:10px 12px; border:1px solid #b8c6d9; border-radius:8px; background:#ffffff; color:#1f2937; font:inherit;">
           </div>
         </fieldset>
 
@@ -170,7 +170,7 @@
             <label for="recipient">Who would you like to contact?</label>
             <select id="recipient" name="Recipient" style="display:block; width:100%; max-width:100%; padding:10px 12px; border:1px solid #b8c6d9; border-radius:8px; background:#ffffff; color:#1f2937; font:inherit;">
               <optgroup label="General">
-                <option value="Whole Group (Group M) &lt;groupm@example.com&gt;" selected>Whole Group (Group M)</option>
+                <option value="Whole Group (Winners) &lt;winners@gmail.com&gt;" selected>Whole Group (Winners)</option>
               </optgroup>
               <optgroup label="Individual Members">
                 <option value="Joy Akoli &lt;member1@example.com&gt;">Joy Akoli — Group Leader</option>
@@ -218,15 +218,15 @@
           <button type="reset" style="min-height:44px; padding:10px 18px; border:1px solid #b8c6d9; border-radius:8px; background:#ffffff; color:#16294d; font:inherit; font-weight:600; cursor:pointer;">Clear Form</button>
         </div>
       </form>
-      <p><small>Clicking <strong>Send Message</strong> checks your entries and opens your email application with the message ready to send to Group M.</small></p>
+      <p><small>Clicking <strong>Send Message</strong> checks your entries and opens your email application with the message ready to send to Winners.</small></p>
     </section>
 
     <hr style="border:0; height:0; margin:0;">
 
-    <!-- ================= QUICK FEEDBACK FORM (GET) ================= -->
+    <!-- GET form demo: submits ?heard_from=... back to contact.html -->
     <aside id="quick-feedback" style="margin:16px 0; padding:clamp(16px, 3vw, 24px); background:#ffffff; border:1px solid #dfe7f2; border-radius:12px; box-shadow:0 1px 3px rgba(15,35,65,.05); background:#f4f8fd; border-color:#c8d8ec;">
       <h3 style="margin:0 0 8px; color:#16294d; font-size:1.1rem;">Quick Feedback</h3>
-      <p style="margin:0 0 12px;">How did you hear about Group M?</p>
+      <p style="margin:0 0 12px;">How did you hear about Winners?</p>
       <form class="feedback-form" action="contact.html" method="get" style="margin:0;">
         <div class="feedback-field">
           <label for="source" class="field-label">Select one option:</label>
@@ -243,17 +243,17 @@
     </aside>
   </main>
 
-  <!-- ================= FOOTER ================= -->
+  <!-- Footer quick links and back-to-top anchor -->
   <footer style="max-width:980px; margin:16px auto 0; padding:14px clamp(16px, 3vw, 24px); background:#ffffff; border:1px solid #dfe7f2; border-radius:12px; color:#475569; font-size:0.92rem;">
     <hr style="border:0; height:0; margin:0;">
     <h5 style="margin:0 0 4px; color:#16294d; font-size:0.95rem;">Quick Links</h5>
     <ul class="footer-links">
       <li><a href="index.html">Homepage</a></li>
-      <li><a href="about.html">About Group M</a></li>
+      <li><a href="about.html">About Winners</a></li>
       <li><a href="timetable.html" target="_blank" rel="noopener">Weekly Study Timetable</a></li>
     </ul>
-    <h6 style="margin:12px 0 4px; color:#16294d; font-size:0.85rem; font-weight:600;">Web Technology 1 &middot; Group M Portfolio</h6>
-    <p style="margin:4px 0 0;">&copy; 2026 Group M &middot; <a href="#top">Back to top</a></p>
+    <h6 style="margin:12px 0 4px; color:#16294d; font-size:0.85rem; font-weight:600;">Web Technology 1 &middot; Winners Portfolio</h6>
+    <p style="margin:4px 0 0;">&copy; 2026 Winners &middot; <a href="#top">Back to top</a></p>
   </footer>
 
 </body>

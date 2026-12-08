@@ -62,16 +62,16 @@ The fastest way is **Find and Replace** in VS Code:
 
 | Member | Find (Name) | Find (Reg. No.) | Find (Email) | Default Group Role (editable) |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | `[Member 1 Full Name]` | `REG/2026/001` | `member1@example.com` | Group Leader |
-| 2 | `[Member 2 Full Name]` | `REG/2026/002` | `member2@example.com` | Assistant Group Leader |
-| 3 | `[Member 3 Full Name]` | `REG/2026/003` | `member3@example.com` | Secretary |
-| 4 | `[Member 4 Full Name]` | `REG/2026/004` | `member4@example.com` | Treasurer |
+| 1 | Already set: **Joy Akoli** | `SIT/B/01-04413/2025` | `member1@example.com` *(update email)* | Group Leader |
+| 2 | Already set: **Brenda Amondi** | `SIT/B/01-04458/2025` | `member2@example.com` *(update email)* | Assistant Group Leader |
+| 3 | Already set: **Rose Nyabuto** | `SIT/B/01-60099/2026` | `member3@example.com` *(update email)* | Secretary |
+| 4 | Already set: **Samuel Ogachi** | `SIT/B/01-60213/2026` | `member4@example.com` *(update email)* | Treasurer |
 | 5 | `[Member 5 Full Name]` | `REG/2026/005` | `member5@example.com` | Technical Lead |
 | 6 | Already set: **Humphrey Amuko** | `SIT/B/01-60122/2026` | `humphreybruton9@gmail.com` | Communications & Media Lead |
 | 7 | `[Member 7 Full Name]` | `REG/2026/007` | `member7@example.com` | Research Coordinator |
 | 8 | Already set: **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About: `SIT/B/01-60173/2026` — confirm)* | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
 
-Replacing `[Member 1 Full Name]` automatically updates the homepage table, the About profile heading, the image `alt` text, and the Contact page email list.
+For remaining Members **5** and **7**, replacing `[Member 5 Full Name]` / `[Member 7 Full Name]` automatically updates the homepage table, the About profile heading, the image `alt` text, and the Contact page email list.
 
 ### 2.2 Personal Bios & Skills (`about.html`)
 
@@ -99,7 +99,7 @@ Each member's profile is marked with comments in `about.html`:
 
 ## 3. Adding Real Photos (`Group_M_Portfolio/images/` Folder)
 
-The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **You do NOT need to edit any `<img>` code** — just overwrite the placeholder files with real photos using the **exact same file names**.
+The HTML already points to `.jpg` files inside `Group_M_Portfolio/images/`. **You do NOT need to edit any `<img>` code** — just overwrite the files with real photos using the **exact same file names**. Members 1–4 and `group.jpg` currently contain **anime stand-in images** you can overwrite anytime; Humphrey (`Spydah.jpg`) and Alfred (`Alfred.jpg`) already use their real photos.
 
 ### 3.1 Exact File Names to Use
 
@@ -206,7 +206,7 @@ Every HTML page (`index.html`, `about.html`, `contact.html`, `timetable.html`) u
 | :--- | :-: | :--- |
 | `<h1>` | 4 (**1 per page**) | Main page title: *Group M Digital Portfolio*, *About Group M*, *Contact Group M & Our Interests*, *Group M Study Timetable* |
 | `<h2>` | 10 | Major section titles: *Welcome to Group M*, *Our Members*, *Meet Our Members*, *Send Us a Message*, etc. |
-| `<h3>` | 16 | Subsections and member names (*Our Mission*, *Membership Directory*, *1. [Member 1 Full Name]*) |
+| `<h3>` | 16 | Subsections and member names (*Our Mission*, *Membership Directory*, *1. Joy Akoli*) |
 | `<h4>` | 16 | Sub-headings inside each member profile: *About Me* and *Skills & Interests* |
 | `<h5>` | 3 | Footer heading: *Quick Links* |
 | `<h6>` | 3 | Smallest heading: *Web Technology 1 · Group M Portfolio* in the footer |
@@ -259,8 +259,8 @@ We have **two tables**: the Membership Directory on `index.html` (line ~69) and 
     <tr>
       <td><img src="images/member1.jpg" alt="Photo of Member 1" width="70"></td>
       <th scope="row">1</th>
-      <td>[Member 1 Full Name]</td>
-      <td>REG/2026/001</td>
+      <td>Joy Akoli</td>
+      <td>SIT/B/01-04413/2025</td>
       ...
     </tr>
   </tbody>

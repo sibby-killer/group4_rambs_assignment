@@ -65,21 +65,21 @@ The fastest way is **Find and Replace** in VS Code:
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | Already set: **Joy Akoli** | `SIT/B/01-04413/2025` | `member1@example.com` *(update email)* | Group Leader |
 | 2 | Already set: **Brenda Amondi** | `SIT/B/01-04458/2025` | `member2@example.com` *(update email)* | Assistant Group Leader |
-| 3 | Already set: **Rose Nyabuto** | `SIT/B/01-60099/2026` *(confirm vs `01-60100`)* | `member3@example.com` *(update email)* | Secretary |
+| 3 | Already set: **Rose Nyabuto** | `SIT/B/01-60099/2026` | `member3@example.com` *(update email)* | Secretary |
 | 4 | Already set: **Samuel Ogachi** | `SIT/B/01-60213/2026` | `member4@example.com` *(update email)* | Treasurer |
 | 5 | Already set: **Albert Wekesa** | `SIT/B/01-60123/2026` | `albertnamasaka73@gmail.com` | Technical Lead |
 | 6 | Already set: **Humphrey Amuko** | `SIT/B/01-60122/2026` | `humphreybruton9@gmail.com` | Communications & Media Lead |
-| 7 | Already set: **Beldine Akoth** | `[Confirm Reg No.]` *(awaiting her number)* | `member7@example.com` *(update email)* | Research Coordinator |
-| 8 | Already set: **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About: `SIT/B/01-60173/2026` — confirm)* | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
+| 7 | Already set: **Beldine Akoth** | `SIT/B/01-60100/2026` | `member7@example.com` *(update email)* | Research Coordinator |
+| 8 | Already set: **Alfred Nyongesa** | `SIT/B/01-60173/2026` | `alfred.dev8@gmail.com` | Social & Welfare Coordinator |
 
-All **8 member names** are filled across Home, About and Contact, and no two members share a registration number. Still update personal emails (`member1`–`member4`, `member7@example.com`), `[Degree Programme]`, bios/skills, fill Beldine's `[Confirm Reg No.]`, and confirm Rose's (`01-60099` vs `01-60100`) and Alfred's (`BIT/` vs `SIT/`) registration numbers.
+All **8 member names and registration numbers** are confirmed and filled across Home, About and Contact, and no two members share a registration number. All eight are in **Bachelor in Information Technology (SIT)**. Still update personal emails (`member1`–`member4`, `member7@example.com`) and bios/skills.
 
 ### 2.2 Personal Bios & Skills (`about.html`)
 
 Each member's profile is marked with a short developer comment in `about.html`:
 - Search **`<!-- Profile 1:`** (`id="member1"`) through **`<!-- Profile 8:`** (`id="member8"`), around lines 144–320. Comments describe what each block does (no `EDIT:` prompts remain in the site code).
 - Inside your `<article>` block you can personalise:
-  - `[Degree Programme]` → e.g. `BSc. Computer Science`
+  - `Programme:` is set to **Bachelor in Information Technology (SIT)** for all 8 members (no change needed unless your group programme differs)
   - Group Role (if your group uses different titles)
   - `<h4>About Me</h4>` paragraph (2–3 sentences about yourself)
   - `<h4>Skills &amp; Interests</h4>` bullet points (`<li>` items)
@@ -458,14 +458,14 @@ Each page keeps its HTML structure and uses inline `style` attributes for fluid 
 - [x] Template `EDIT:` / `MEMBER n START` comments replaced with developer comments explaining what the code does.
 - [x] Search `Group_M_Portfolio/*.html` for `[Member` → **0 results** (all 8 names entered).
 - [x] Search `Group_M_Portfolio/*.html` for `REG/2026/` → **0 results**; no two members share a reg number.
-- [ ] Replace Beldine's `[Confirm Reg No.]` with her real number; confirm Rose (`SIT/B/01-60099/2026` vs `01-60100`).
-- [x] `Masinde Muliro University of Science and Technology`, lecturer name, and `winners@gmail.com` (test email) set; `[Degree Programme]` still to personalise.
+- [x] All 8 registration numbers confirmed: Rose `SIT/B/01-60099/2026`, Beldine `SIT/B/01-60100/2026`, Alfred `SIT/B/01-60173/2026` (Home and About now match).
+- [x] `Masinde Muliro University of Science and Technology`, lecturer name, `winners@gmail.com` (test email), and degree programme **Bachelor in Information Technology (SIT)** set for all 8 members.
 - [ ] Confirm phone `+254 710 101 010` (`tel:+254710101010`); replace `member1@example.com`–`member4@example.com` and `member7@example.com` in `contact.html` and `about.html`.
 - [ ] Real `group.jpg` and `member1.jpg` … `Alfred.jpg` dropped into `Group_M_Portfolio/images/` (lowercase `.jpg`, placeholders overwritten).
 - [ ] Open `Group_M_Portfolio/index.html` and click every menu link, all 8 *View Profile* links, and *Back to top*.
 - [ ] Scroll `contact.html` to confirm the timetable appears inside the `<iframe>`.
 - [x] Responsive layout: fluid images, wrapping menu/chips, `min-width:0` fieldsets, full-width inputs/select/textarea, fluid `<iframe>`, and `.table-wrap` sideways scroll on screens under `700px` (no external `.css` or JS).
 - [ ] Test the contact form: empty submit shows validation; valid submit opens email app.
-- [ ] Alfred (Member 8) confirms his registration prefix (`BIT/B/01-60173/2026` on Home vs `SIT/B/01-60173/2026` on About) so both pages match.
+- [x] Alfred (Member 8) registration confirmed as `SIT/B/01-60173/2026` on both Home and About.
 - [ ] Merge final changes to `main` → confirm your **Vercel** site redeploys from `Group_M_Portfolio/`.
 - [ ] Submit **only the `Group_M_Portfolio/` folder** (it holds the 4 `.html` files + `images/`). Right-click `Group_M_Portfolio` → **Send to → Compressed (zipped) folder** if uploading. Keep this guide, `PROJECT_PRESENTATION.*` and `README.md` outside.

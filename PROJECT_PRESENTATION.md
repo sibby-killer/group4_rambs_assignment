@@ -2,6 +2,7 @@
 
 **Unit:** Web Technology 1 · CAT 2 (*"My Digital Portfolio"*)  
 **Institution:** Masinde Muliro University of Science and Technology  
+**Degree Programme:** Bachelor in Information Technology (SIT) — all 8 members  
 **Group:** Winners — **8 Members**  
 **Website folder & hosting:** `Group_M_Portfolio/` — deployed on **Vercel** (Root Directory: `Group_M_Portfolio`; share your Vercel site link)  
 **Technology:** **HTML5 + inline CSS** (4 HTML pages + local `Group_M_Portfolio/images/` folder; `style` attributes + an in-page `<style>` block for `@media` rules; **no external CSS files, no JavaScript, no frameworks**)
@@ -28,12 +29,12 @@ Everything runs by simply opening `Group_M_Portfolio/index.html` in any browser 
 | :-: | :--- | :--- | :--- |
 | 1 | **Joy Akoli** | `SIT/B/01-04413/2025` | Group Leader |
 | 2 | **Brenda Amondi** | `SIT/B/01-04458/2025` | Assistant Group Leader |
-| 3 | **Rose Nyabuto** | `SIT/B/01-60099/2026` *(an earlier `main` edit had `01-60100` — confirm)* | Secretary |
+| 3 | **Rose Nyabuto** | `SIT/B/01-60099/2026` | Secretary |
 | 4 | **Samuel Ogachi** | `SIT/B/01-60213/2026` | Treasurer |
 | 5 | **Albert Wekesa** | `SIT/B/01-60123/2026` | Technical Lead |
 | 6 | **Humphrey Amuko** | `SIT/B/01-60122/2026` | Communications & Media Lead |
-| 7 | **Beldine Akoth** | `[Confirm Reg No.]` *(awaiting her number — removed copy of #6's)* | Research Coordinator |
-| 8 | **Alfred Nyongesa** | `BIT/B/01-60173/2026` *(About page: `SIT/B/01-60173/2026` — confirm prefix)* | Social & Welfare Coordinator |
+| 7 | **Beldine Akoth** | `SIT/B/01-60100/2026` | Research Coordinator |
+| 8 | **Alfred Nyongesa** | `SIT/B/01-60173/2026` | Social & Welfare Coordinator |
 
 ---
 

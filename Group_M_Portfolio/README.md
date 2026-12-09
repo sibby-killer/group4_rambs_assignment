@@ -4,6 +4,7 @@
 **Institution:** Masinde Muliro University of Science and Technology, Kakamega, Kenya  
 **Degree Programme:** Bachelor in Information Technology (SIT) — all 8 members  
 **Group email (test):** [winners@gmail.com](mailto:winners@gmail.com)
+**Live Link** https://group-m-portfolio.vercel.app/
 
 ## Brief Overview
 
